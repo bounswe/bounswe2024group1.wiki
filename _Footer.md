@@ -3,7 +3,7 @@ Author: Nazire Ata
 * Name: facefusion
 * Type of software: AI, faceswap
 * Stars: 11.4k
-* Contributors: 4777
+* Contributors: 7
 * Initial commit date: Aug 13, 2023
 * Language used: Python
 * Description: Next generation face swapper and enhancer.
