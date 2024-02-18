@@ -1,9 +1,10 @@
 # Repositories that we like
 
-Here is an example repository explanation that you can use to add your own favorite repo.
+This is the list of repositories we like.
 
+Below is an example repository explanation that can be used to add your own favorite repo.
 
-Please add your own below this by clicking on the edit button on the top right.
+Please add your own at the end by clicking on the edit button on the top right.
 
 ##  [rust-lang/rust](https://github.com/rust-lang/rust) - The Rust Language
 
