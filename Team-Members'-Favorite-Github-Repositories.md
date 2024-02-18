@@ -2,6 +2,9 @@
 
 Here is an example repository explanation that you can use to add your own favorite repo.
 
+
+Please add your own below this by clicking on the edit button on the top right.
+
 ## rust-lang/rust - The Rust Language
 
 Author: _Your Name_
@@ -18,3 +21,5 @@ Author: _Your Name_
 - Some interesting facts: (optional)
   - ...
   - ...
+
+
