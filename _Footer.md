@@ -8,4 +8,4 @@ Author: Nazire Ata
 * Language used: Python
 * Description: Next generation face swapper and enhancer.
 * Things I like about the project:
-# Has a good interface
+* * Has a good interface
