@@ -5,7 +5,7 @@ Here is an example repository explanation that you can use to add your own favor
 
 Please add your own below this by clicking on the edit button on the top right.
 
-## rust-lang/rust - The Rust Language
+##  [rust-lang/rust](https://github.com/rust-lang/rust) - The Rust Language
 
 Author: _Your Name_
 - **Name:** rust
