@@ -20,7 +20,7 @@
 
 
 
-### 📌 _Desicions_
+### 📌 _Decisions_
 - 1
 - 2
 - 3
