@@ -1,4 +1,4 @@
-## :date: Date
+## 📅  Date
 ### ✔️ _Participant List_
 
 - [X] Mehmet Efe AKCA
@@ -13,14 +13,14 @@
 - [X] Ege USLU
 - [X] Atakan YASAR
 
-### :bookmark_tabs: _To-Do's_
+### 📑  _To-Do's_
 - 1
 - 2
 - 3
 
 
 
-### :pushpin:_Desicions_
+### 📌 _Desicions_
 - 1
 - 2
 - 3
