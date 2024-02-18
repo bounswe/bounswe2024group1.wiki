@@ -13,7 +13,7 @@
 - [X] Ege USLU
 - [X] Atakan YASAR
 
-### 📑  _To-Do's_
+### 📑  _Agenda_
 - 1
 - 2
 - 3
