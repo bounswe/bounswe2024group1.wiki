@@ -1,5 +1,6 @@
 ## [Welcome](https://github.com/bounswe/bounswe2024group1/wiki)
 ### [Meeting Notes](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes)
+*  [Meeting Note 1](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-1)
 ### [Assignments](https://github.com/bounswe/bounswe2024group1/wiki/Assignments)
 *  [Assignment 1](https://github.com/bounswe/bounswe2024group1/wiki/Assignment-1)
 ### [Communication Plan](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan)
