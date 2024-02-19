@@ -90,4 +90,15 @@ Author: [Enes Baser](https://github.com/EnesBaserr)
   * Huge repo for Java community. In addition to Java and related frameworks (Spring , Spring Security etc.) there are also code samples for aws, kafka,RabbitMQ etc.
   * This repo is also compatible with Baeldung which is well-known and useful blog among Java developers.
 
+## [ankitects/anki](https://github.com/ankitects/anki/tree/main)
+Author: [Ufuk Altunbulak](https://github.com/pocemucka)
+- ** Name: Ankitects/Anki
+- ** Type of software: Learning Aid Tool
+- ** Stars: 16.6K
+- ** Contributors: 133
+- ** Initial commit date: Jun 17, 2010 (look this up by going to commits, filtering by date)
+- ** Language used: Rust, Python, Svelte, TypeScript, etc.
+- ** Description: Anki is a spaced repetition program.
+- ** Things I like about the project:
+  * I find it is very helpful.
 
