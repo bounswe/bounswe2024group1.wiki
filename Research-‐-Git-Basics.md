@@ -14,3 +14,9 @@
 ### git pull/push
 
 ## Interesting Git Features and Customization
+
+## Further Resources
+
+Here are some resources that talk about git and its features.
+
+- ...
