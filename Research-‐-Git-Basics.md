@@ -56,6 +56,11 @@ The **git merge** command is used to combine the changes from multiple branches 
 
 Team members will work on different branches to develop the code during the project, after completion we can merge them into a single version of the code.
 
+**Example:**
+```bash
+git checkout main  # switch to the target branch (main)
+git merge another_branch  # merge changes from another_branch into main
+```
 How does **git merge** works ?
 
 When we try to merge two branches, git takes two commit pointers and starts searching for a common base commit in those two specified bit branches. When git finds the common base commit it simply creates a “merge commit” automatically and merges each queued merge commit sequence.
