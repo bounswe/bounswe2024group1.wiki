@@ -8,7 +8,7 @@ All meeting notes can be found listed under [Meeting Notes](https://github.com/b
 
 Personal wiki pages are created for each member of the team. They are created using the [Personal Wiki Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Wiki-Template). They are:
 
-- [...](https://example.com)
+- [TODO](https://example.com)
 
 Assignment answers can be found in [Assignments](https://github.com/bounswe/bounswe2024group1/wiki/Assignments) which serves as an index page.
 
