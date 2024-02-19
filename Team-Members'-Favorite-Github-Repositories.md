@@ -92,13 +92,13 @@ Author: [Enes Baser](https://github.com/EnesBaserr)
 
 ## [ankitects/anki](https://github.com/ankitects/anki/tree/main)
 Author: [Ufuk Altunbulak](https://github.com/pocemucka)
-- ** Name: Ankitects/Anki
-- ** Type of software: Learning Aid Tool
-- ** Stars: 16.6K
-- ** Contributors: 133
-- ** Initial commit date: Jun 17, 2010 (look this up by going to commits, filtering by date)
-- ** Language used: Rust, Python, Svelte, TypeScript, etc.
-- ** Description: Anki is a spaced repetition program.
-- ** Things I like about the project:
+* Name: Ankitects/Anki
+* Type of software: Learning Aid Tool
+* Stars: 16.6K
+* Contributors: 133
+* Initial commit date: Jun 17, 2010 (look this up by going to commits, filtering by date)
+* Language used: Rust, Python, Svelte, TypeScript, etc.
+* Description: Anki is a spaced repetition program.
+* Things I like about the project:
   * I find it is very helpful.
 
