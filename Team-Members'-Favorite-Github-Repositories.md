@@ -64,6 +64,17 @@ Author: [Çağatay Çolak](https://github.com/Cgtycolak)
 - **Things I like about the project**:
 * *  Pre-lecture and Post-lecture quizes and materials
 
-
+## [twitter/the-algorithm](https://github.com/twitter/the-algorithm)
+Author: Aslı Gök
+- **Name:** the-algorithm
+- **Type of software:** recommendation algorithm / machine learning model
+- **Stars:** 60.8k
+- **Contributors:** 3
+- **Initial commit date:** Apr 1, 2023 
+- **Language used:** Scala
+- **Description:** Twitter's Recommendation Algorithm is a set of services and jobs that are responsible for serving feeds of Tweets and other content across all Twitter product surfaces.
+- **Things I like about the project:**
+  * It was quite informative to look at the recommendation algorithm of the Twitter, which is an application that I use every day.
+  * Although the repository consists of many nested folders and hundreds of code files, readme files are clear and descriptive which I liked the most about the repository.
 
 
