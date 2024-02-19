@@ -11,7 +11,9 @@
 ### git commit
 ### git branch
 ### git checkout
-### git pull/push
+### git merge
+### git fetch/pull
+### git push
 
 ## Interesting Git Features and Customization
 
