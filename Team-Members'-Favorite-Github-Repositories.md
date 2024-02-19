@@ -8,7 +8,7 @@ Please add your own at the end by clicking on the edit button on the top right.
 
 ##  [rust-lang/rust](https://github.com/rust-lang/rust) - The Rust Language
 
-Author: _Your Name_
+Author: _Mehmet Efe Akça_
 - **Name:** rust
 - **Type of software:** Programming Language
 - **Stars:** 90.1k
@@ -18,10 +18,11 @@ Author: _Your Name_
 - **Description:** Empowering everyone to build reliable and efficient software.
 - Things I like about the project:
   * The Crab theme is cute
-  * There is an RFC procedure
+  * There is an RFC procedure that is used to discuss and introduce a new feature to the project
+  * I personally love using [Rust](https://www.rust-lang.org/) as it is a very reliable language with excellent abstractions and it is enjoyable to use.
 - Some interesting facts: (optional)
-  - ...
-  - ...
+  - They have a team writing the bots that are used to manage issues
+  - There is a [mdbook on contributing to rust](https://rustc-dev-guide.rust-lang.org/getting-started.html)
 
 ## facefusion/facefusion
 Author: Nazire Ata
