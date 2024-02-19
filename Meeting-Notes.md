@@ -3,7 +3,7 @@
 ### ✔️ _Participant List_
 
 - [X] Mehmet Efe AKCA
-- [ ] Ufuk ALTINGULAK
+- [ ] Ufuk ALTUNBULAK
 - [X] Nazire ATA
 - [X] Enes BASER
 - [ ] Cagatay COLAK
