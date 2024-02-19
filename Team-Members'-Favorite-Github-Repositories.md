@@ -77,4 +77,17 @@ Author: Aslı Gök
   * It was quite informative to look at the recommendation algorithm of the Twitter, which is an application that I use every day.
   * Although the repository consists of many nested folders and hundreds of code files, readme files are clear and descriptive which I liked the most about the repository.
 
+## [eugenp/tutorials](https://github.com/eugenp/tutorials)
+Author: [Enes Baser](https://github.com/EnesBaserr)
+- **Name:** eugenp/tutorials
+- **Type of software:** Almost all java related concepts and Dev-Ops Code samples.
+- **Stars:** 35.6 k
+- **Contributors:** 1002
+- **Initial commit date:** Nov 1, 2019
+- **Language used:** Java
+- **Description:** This project is a collection of small and focused tutorials - each covering a single and well defined area of development in the Java ecosystem. A strong focus of these is, of course, the Spring Framework - Spring, Spring Boot and Spring Security. In addition to Spring, the modules here cover a number of aspects of Java.
+- **Things I like about the project:**
+  * Huge repo for Java community. In addition to Java and related frameworks (Spring , Spring Security etc.) there are also code samples for aws, kafka,RabbitMQ etc.
+  * This repo is also compatible with Baeldung which is well-known and useful blog among Java developers.
+
 
