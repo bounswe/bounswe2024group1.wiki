@@ -96,7 +96,7 @@ Author: [Ufuk Altunbulak](https://github.com/pocemucka)
 * Type of software: Learning Aid Tool
 * Stars: 16.6K
 * Contributors: 133
-* Initial commit date: Jun 17, 2010 (look this up by going to commits, filtering by date)
+* Initial commit date: Mar 7, 2020
 * Language used: Rust, Python, Svelte, TypeScript, etc.
 * Description: Anki is a spaced repetition program.
 * Things I like about the project:
