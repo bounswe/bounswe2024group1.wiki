@@ -13,12 +13,12 @@ Author: _Your Name_
 - **Type of software:** Programming Language
 - **Stars:** 90.1k
 - **Contributors:** 4777
-- **Initial commit date:** Jun 17, 2010 (look this up by going to commits, filtering by date) 
+- **Initial commit date:** Jun 17, 2010 
 - **Language used:** Rust
 - **Description:** Empowering everyone to build reliable and efficient software.
 - Things I like about the project:
-  * ...
-  * ...
+  * The Crab theme is cute
+  * There is an RFC procedure
 - Some interesting facts: (optional)
   - ...
   - ...
