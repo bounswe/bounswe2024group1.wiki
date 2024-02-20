@@ -2,7 +2,9 @@
 
 ## About Me ℹ️
 
-[Introduction about yourself.]
+21 year old software engineer.
+
+I've been doing full-stack software engineering including mobile for 3.5 years. I have a lot of experience with Electron, a desktop application framework based on Node.js and Chromium. I'm interested in AI, computer graphics, and Rust.
 
 ## Contact Information 📞
 
@@ -10,13 +12,12 @@
 
 ## Skills 💼
 
-- [Skill 1] 
-- [Skill 2] 
-- [Skill 3] 
-- [Skill 4] 
-
-
-
+- React/React-Native
+- TypeScript
+- Rust
+- Electron
+- Tauri
+- Svelte(Kit)
 
 
 ## Interests 💡
@@ -24,9 +25,24 @@
 - Software Engineering for Distributed Systems
 - Productivity Tools
 - The Rust Programming Language
+- I like Vim
 
 
 ## Social Links 🔗
 
 - [LinkedIn Profile](https://www.linkedin.com/in/mmtf) 🔗
 - [GitHub Profile](https://github.com/mmtftr) 🔗
+
+
+## Work Done
+
+### First Week/Assignment 1
+
+* Introduced issues to the team in the meeting
+* Set up tracker issues for the research tasks
+* Created the research pages for the research tasks
+* Created the tracker issue for the research tasks and the related issues.
+* Set up the structure of the wiki by editing the Home page and the sidebar to make navigation easier.
+* Wrote the communication plan with @EnesBaserr #1
+* Filled in the Concepts section in the Git Research Page
+* Filled in my favorite repo in the Favorite Repos page.
