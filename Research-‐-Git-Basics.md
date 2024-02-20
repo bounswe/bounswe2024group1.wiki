@@ -136,7 +136,6 @@ https://git-scm.com/docs/git-merge
 References:
 - https://www.atlassian.com/git/tutorials/using-branches/git-merge
 - https://www.geeksforgeeks.org/git-merge/
-### git fetch/pull
 ### git push
 The **git push** command is used to upload local repository content to a remote repository. Pushing is how you transfer commits from your local repository to a remote repo. It's the counterpart to [git fetch](https://github.com/bounswe/bounswe2024group1/wiki/Research-%E2%80%90-Git-Basics#git-fetchpull), but whereas fetching imports commits to local branches, pushing exports commits to remote branches. Pushing has the potential to overwrite changes, caution should be taken when pushing.
 
