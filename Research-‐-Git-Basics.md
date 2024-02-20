@@ -150,4 +150,4 @@ References:
 
 Here are some resources that talk about git and its features.
 
-- [So You Think You Know Git](https://www.youtube.com/watch?v=aolI_Rz0ZqY&t=1985s&pp=ygUZZG8geW91IHRoaW5rIHlvdSBrbm93IGdpdA%3D%3D) - an excellent talk by a cocreator of GitHub
+- [So You Think You Know Git](https://www.youtube.com/watch?v=aolI_Rz0ZqY) - an excellent talk by a cocreator of GitHub
