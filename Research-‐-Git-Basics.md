@@ -65,7 +65,6 @@ The git commit command is used for changes that are staged with 'git add' to be 
 Example usage = git commit -m "Message"
 
 ### git branch
-### git checkout
 ### git merge
 The **git merge** command is used to combine the changes from multiple branches into a single branch. In other words, the concept of merging is basically to integrate multiple sequences of commits, stored in multiple branches in a unified history.
 
@@ -151,4 +150,4 @@ References:
 
 Here are some resources that talk about git and its features.
 
-- ...
+- [So You Think You Know Git](https://www.youtube.com/watch?v=aolI_Rz0ZqY&t=1985s&pp=ygUZZG8geW91IHRoaW5rIHlvdSBrbm93IGdpdA%3D%3D) - an excellent talk by a cocreator of GitHub
