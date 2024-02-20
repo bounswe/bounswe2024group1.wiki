@@ -48,6 +48,17 @@ A layer that holds the changes which will be included in the next commit. This a
 ## Common Commands
 
 ### git add
+The git add command adds a change in the working directory to the staging area. It tells Git that you want to include updates to a particular file in the next commit. However, git add doesn't really affect the repository in any significant way—changes are not actually recorded until you run **git commit**
+An example usage is:
+```bash
+git add README.md
+```
+Below is some common usages.
+```bash
+git add <path># Stage a specific directory or file
+git add .# Stage all files (that are not listed in the .gitignore) in the entire repository
+git add -p# Interactively stage hunks of changes
+```
 ### git commit
 
 The git commit command is used for changes that are staged with 'git add' to be turned into a commit. Also if you want to skip the staging part, you can add '-a' parameter to your git commit command to directly commit the changes. It is essential to use the command with a commit message using the '-m' parameter. 
