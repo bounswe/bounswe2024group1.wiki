@@ -103,3 +103,17 @@ Author: [Ufuk Altunbulak](https://github.com/pocemucka)
 * Things I like about the project:
   * I find it is very helpful.
 
+## [openai/whisper](https://github.com/openai/whisper)
+Author: Yüksel Eren Şen
+
+* Name: whisper
+* Type of software: ML models
+* Stars: 56.2k
+* Contributors: 68
+* Initial commit date: Sep 21, 2022
+* Language used: Python
+* Description: Robust Speech Recognition via Large-Scale Weak Supervision.
+* Things I like about the project:
+* * 5 different pre-trained models with all high accuracy but different depths
+* * Usage example with python
+
