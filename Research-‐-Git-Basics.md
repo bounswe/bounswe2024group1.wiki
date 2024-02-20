@@ -49,6 +49,10 @@ A layer that holds the changes which will be included in the next commit. This a
 
 ### git add
 ### git commit
+
+The git commit command is used for changes that are staged with 'git add' to be turned into a commit. Also if you want to skip the staging part, you can add '-a' parameter to your git commit command to directly commit the changes. It is essential to use the command with a commit message using the '-m' parameter. 
+Example usage = git commit -m "Message"
+
 ### git branch
 ### git checkout
 ### git merge
