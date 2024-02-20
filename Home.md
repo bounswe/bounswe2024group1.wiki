@@ -9,6 +9,10 @@ All meeting notes can be found listed under [Meeting Notes](https://github.com/b
 Personal wiki pages are created for each member of the team. They are created using the [Personal Wiki Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Wiki-Template). They are:
 
 - [Mehmet Efe Akça](https://github.com/bounswe/bounswe2024group1/wiki/Mehmet-Efe-Ak%C3%A7a)
+- [Boray Kasap](https://github.com/bounswe/bounswe2024group1/wiki/Boray-Kasap)
+- [Aslı Gök](https://github.com/bounswe/bounswe2024group1/wiki/Asl%C4%B1-G%C3%B6k)
+- [Nazire Ata](https://github.com/bounswe/bounswe2024group1/wiki/Nazire-Ata)
+- [Yüksel Eren Şen](https://github.com/bounswe/bounswe2024group1/wiki/Y%C3%BCksel-Eren-%C5%9Een)
 
 Assignment answers can be found in [Assignments](https://github.com/bounswe/bounswe2024group1/wiki/Assignments) which serves as an index page.
 
