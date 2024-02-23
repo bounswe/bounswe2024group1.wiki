@@ -14,15 +14,15 @@
 - [X] Atakan YASAR
 
 ### 📑  _Agenda_
-- 1
-- 2
-- 3
+1.
+2.
+3.
 
 
 
 ### 📌 _Decisions_
-- 1
-- 2
-- 3
+1.
+2.
+3.
 
 ### ➕ _Additional Notes_
