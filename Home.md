@@ -13,6 +13,7 @@ Personal wiki pages are created for each member of the team. They are created us
 - [Aslı Gök](https://github.com/bounswe/bounswe2024group1/wiki/Asl%C4%B1-G%C3%B6k)
 - [Nazire Ata](https://github.com/bounswe/bounswe2024group1/wiki/Nazire-Ata)
 - [Yüksel Eren Şen](https://github.com/bounswe/bounswe2024group1/wiki/Y%C3%BCksel-Eren-%C5%9Een)
+- [Enes Başer](https://github.com/bounswe/bounswe2024group1/wiki/Enes-Ba%C5%9Fer)
 
 Assignment answers can be found in [Assignments](https://github.com/bounswe/bounswe2024group1/wiki/Assignments) which serves as an index page.
 
