@@ -85,14 +85,15 @@ Author: [Enes Baser](https://github.com/EnesBaserr)
 - **Stars:** 35.6 k
 - **Contributors:** 1002
 - **Initial commit date:** Nov 1, 2019
-- **Language used:** Java
+- **Language used:** Java ☕ 
 - **Description:** This project is a collection of small and focused tutorials - each covering a single and well defined area of development in the Java ecosystem. A strong focus of these is, of course, the Spring Framework - Spring, Spring Boot and Spring Security. In addition to Spring, the modules here cover a number of aspects of Java.
 - **Things I like about the project:**
   * Huge repo for Java community. In addition to Java and related frameworks (Spring , Spring Security etc.) there are also code samples for aws, kafka,RabbitMQ etc.
-  * This repo is also compatible with Baeldung which is well-known and useful blog among Java developers.
-- **Github and git Usage:**
   * Repo uses maven build profiles to segregate the huge list of individual projects in repository.
   * The projects are broadly divided into 3 lists: first, second and heavy. Additionally, there are 2 profiles dedicated for JDK9 and above builds - which require JDK 17. There are also a parents profile to build only parent modules.Therefore, 9 profiles in total .
+  * This repo is also compatible with Baeldung which is well-known and useful blog among Java developers.
+- **Github and git Usage:**
+  
   * In home page options of build and import explained well. Anyone who wants to work spesific part of module can import and build easily.
   * Furthermore, test profiles(integration, unit etc.) are explained in order to inform one who works with that repo.
   * If one has problem with project due to unsupported version or bug can open issue and team usually give feedback and handle such problems fast.
