@@ -65,6 +65,42 @@ The git commit command is used for changes that are staged with 'git add' to be 
 Example usage = git commit -m "Message"
 
 ### git branch
+- In Git, a branch is essentially a lightweight movable pointer to a commit. When you commit changes in Git, the commit moves forward automatically, and the branch moves with it. This mechanism allows you to work on different features, bug fixes, or experiments independently of each other.
+- Git branches are used to isolate work, experiment with new features, and collaborate on different aspects of a project simultaneously. Here's a brief description and some commonly used commands <br>
+<br>
+This command lists all the branches in your repository. It's useful to see what branches currently exist and which one you are currently on.
+
+```bash
+git branch
+``` 
+This command creates a new branch with the specified name. It doesn't switch to the new branch; it simply creates it.
+```bash
+git branch [branch_name]
+``` 
+This command is used to switch between branches or to create a new branch and switch to it in a single command.
+```bash
+git checkout
+``` 
+Or to create a new branch and switch to it:
+```bash
+git checkout -b [new_branch]
+```
+This command deletes the specified branch.
+```bash
+git branch -d [branch_name] 
+```
+This command forcefully deletes the specified branch, even if it has unmerged changes.
+```bash
+git branch -D [branch_name] 
+```
+This command renames the specified branch.
+```bash 
+git branch -m [old_branch_name] [new_branch_name]
+``` 
+**References** 🔗 
+- https://www.w3schools.com/git/git_branch.asp?remote=github
+
+
 ### git merge
 The **git merge** command is used to combine the changes from multiple branches into a single branch. In other words, the concept of merging is basically to integrate multiple sequences of commits, stored in multiple branches in a unified history.
 
