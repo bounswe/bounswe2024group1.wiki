@@ -6,7 +6,7 @@ I am a CMPE-MATH student in my 7th semester. I like to have many unrelated hobbi
 
 ## Contact Information 📞
 
-- **Email:** [ nazireata@gmail.com ] 📧
+- **Email:** nazireata@gmail.com 📧
 
 ## Skills 💼
 
