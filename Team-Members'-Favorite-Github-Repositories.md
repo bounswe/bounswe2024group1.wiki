@@ -130,15 +130,15 @@ Author: Yüksel Eren Şen
 * * Usage example with python
 
 ## [microsoft/vscode](https://github.com/microsoft/vscode) Visual Studio Code
-Author: Atakan Yaşar
+**Author:** Atakan Yaşar
 
-* Name: vscode
-* Type of software: IDE
-* Stars: 156k
-* Contributors: 1990
-* Initial commit date: Nov, 2015
-* Language used: TypeScript
-* Description: Lightweight open-source code-editor.
-* Things I like about the project:
+* **Name:** vscode
+* **Type of software:** IDE
+* **Stars:** 156k
+* **Contributors:** 1990
+* **Initial commit date:** Nov, 2015
+* **Language used:** TypeScript
+* **Description:** Lightweight open-source code-editor.
+* **Things I like about the project:**
 * * The repository is well orginized. 
 * * Especially helpful for enriching '.github' folder and other github features.
