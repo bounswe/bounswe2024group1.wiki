@@ -5,13 +5,13 @@
 - [X] Ufuk ALTUNBULAK
 - [X] Nazire ATA
 - [X] Enes BASER
-- [] Cagatay COLAK
+- [ ] Cagatay COLAK
 - [X] Aslı GOK
 - [X] Boray KASAP
 - [X] Yiğit OKTAY
-- [] Yüksel Eren SEN
-- [] Ege USLU
-- [] Atakan YASAR
+- [ ] Yüksel Eren SEN
+- [ ] Ege USLU
+- [ ] Atakan YASAR
 
 ### 📑  _Agenda_
 1. Summarizing what we did last week, checking if assignments were completed
