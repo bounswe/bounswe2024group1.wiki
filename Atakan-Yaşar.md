@@ -27,3 +27,9 @@ A third-year Computer Engineering student specialized in Algorithms.
 
 - [LinkedIn Profile](https://www.linkedin.com/in/atakan-yasar/) 🔗
 - [GitHub Profile](https://github.com/atakanyasar) 🔗
+
+## Work Done
+### First Week/Assignment 1
+
+- Designed issue and pull request templates.
+- Opened pull request for [feature/templates](https://github.com/bounswe/bounswe2024group1/tree/feature/templates) branch.
