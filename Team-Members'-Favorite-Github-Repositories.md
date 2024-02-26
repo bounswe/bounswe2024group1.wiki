@@ -24,18 +24,19 @@ Author: _Mehmet Efe Akça_
   - They have a team writing the bots that are used to manage issues
   - There is a [mdbook on contributing to rust](https://rustc-dev-guide.rust-lang.org/getting-started.html)
 
-## facefusion/facefusion
-Author: Nazire Ata
+## [uber/NullAway](https://github.com/uber/NullAway/wiki)
+Author: [Nazire Ata](https://github.com/NazireAta)
 
-* Name: facefusion
-* Type of software: AI, faceswap
-* Stars: 11.4k
-* Contributors: 7
-* Initial commit date: Aug 13, 2023
-* Language used: Python
-* Description: Next generation face swapper and enhancer.
-* Things I like about the project:
-* * Has a good interface
+- **Name:** NullAway
+- **Type of software:** static code analysis
+- **Stars:**: 3.5k
+- **Contributors:** 40
+- **Initial commit date:** Sep 8, 2017
+- **Language used:** Java
+- **Description:** Fast Annotation-Based Null Checking for Java.
+- Things I like about the project:
+  * Great wiki, clear explanations, and good formatting of the example code snippets
+  * Has been open for more than 6 years, and is still being updated
 
 ## torvalds/linux
 Author: Boray Kasap \
