@@ -129,3 +129,16 @@ Author: Yüksel Eren Şen
 * * 5 different pre-trained models with all high accuracy but different depths
 * * Usage example with python
 
+## [microsoft/vscode](https://github.com/microsoft/vscode) Visual Studio Code
+Author: Atakan Yaşar
+
+* Name: vscode
+* Type of software: IDE
+* Stars: 156k
+* Contributors: 1990
+* Initial commit date: Nov, 2015
+* Language used: TypeScript
+* Description: Lightweight open-source code-editor.
+* Things I like about the project:
+* * The repository is well orginized. 
+* * Especially helpful for enriching '.github' folder and other github features.
