@@ -15,6 +15,7 @@ Personal wiki pages are created for each member of the team. They are created us
 - [Yüksel Eren Şen](https://github.com/bounswe/bounswe2024group1/wiki/Y%C3%BCksel-Eren-%C5%9Een)
 - [Enes Başer](https://github.com/bounswe/bounswe2024group1/wiki/Enes-Ba%C5%9Fer)
 - [Ufuk Altunbulak](https://github.com/bounswe/bounswe2024group1/wiki/Ufuk-Altunbulak)
+- [Atakan Yaşar](https://github.com/bounswe/bounswe2024group1/wiki/Atakan-Ya%C5%9Far)
 
 Assignment answers can be found in [Assignments](https://github.com/bounswe/bounswe2024group1/wiki/Assignments) which serves as an index page.
 
