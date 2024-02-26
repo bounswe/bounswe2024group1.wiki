@@ -1,4 +1,4 @@
-# Nazire Ata 🌟
+# Nazire Ata ☀️
 
 ## About Me ℹ️
 
