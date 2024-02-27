@@ -5,3 +5,13 @@
 ### [Assignments](https://github.com/bounswe/bounswe2024group1/wiki/Assignments)
 *  [Assignment 1](https://github.com/bounswe/bounswe2024group1/wiki/Assignment-1)
 ### [Communication Plan](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan)
+### Personal Pages
+- [Mehmet Efe Akça](https://github.com/bounswe/bounswe2024group1/wiki/Mehmet-Efe-Ak%C3%A7a)
+- [Boray Kasap](https://github.com/bounswe/bounswe2024group1/wiki/Boray-Kasap)
+- [Aslı Gök](https://github.com/bounswe/bounswe2024group1/wiki/Asl%C4%B1-G%C3%B6k)
+- [Nazire Ata](https://github.com/bounswe/bounswe2024group1/wiki/Nazire-Ata)
+- [Yüksel Eren Şen](https://github.com/bounswe/bounswe2024group1/wiki/Y%C3%BCksel-Eren-%C5%9Een)
+- [Enes Başer](https://github.com/bounswe/bounswe2024group1/wiki/Enes-Ba%C5%9Fer)
+- [Ufuk Altunbulak](https://github.com/bounswe/bounswe2024group1/wiki/Ufuk-Altunbulak)
+- [Atakan Yaşar](https://github.com/bounswe/bounswe2024group1/wiki/Atakan-Ya%C5%9Far)
+- [Yiğit Memceroktay](https://github.com/bounswe/bounswe2024group1/wiki/Yi%C4%9Fit-Memceroktay)
