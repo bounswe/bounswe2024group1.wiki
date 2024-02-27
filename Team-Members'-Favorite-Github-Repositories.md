@@ -18,11 +18,14 @@ Author: _Mehmet Efe Akça_
 - **Description:** Empowering everyone to build reliable and efficient software.
 - Things I like about the project:
   * The Crab theme is cute
-  * There is an RFC procedure that is used to discuss and introduce a new feature to the project
   * I personally love using [Rust](https://www.rust-lang.org/) as it is a very reliable language with excellent abstractions and it is enjoyable to use.
-- Some interesting facts: (optional)
+- Good aspects of Git usage:
   - They have a team writing the bots that are used to manage issues
   - There is a [mdbook on contributing to rust](https://rustc-dev-guide.rust-lang.org/getting-started.html)
+  - There is an RFC procedure that is used to discuss and introduce a new feature to the project
+  - Good variety of labels for issues.
+  - Very thorough CI and CD system including tests, coverage and performance benchmarks.
+
 
 ## [uber/NullAway](https://github.com/uber/NullAway/wiki)
 Author: [Nazire Ata](https://github.com/NazireAta)
