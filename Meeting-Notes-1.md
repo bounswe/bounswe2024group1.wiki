@@ -23,7 +23,7 @@
 
 
 
-### 📌 _Decisions_
+### 📌 _Action Items_
 1. Meeting notes template is prepared [here](https://github.com/bounswe/bounswe2024group1/issues/6)
 2. Template for personal wiki pages is prepared [here](https://github.com/bounswe/bounswe2024group1/issues/9)
 3. Communication plan is prepared [here](https://github.com/bounswe/bounswe2024group1/issues/11)
