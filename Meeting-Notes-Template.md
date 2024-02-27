@@ -20,7 +20,7 @@
 
 
 
-### 📌 _Decisions_
+### 📌 _Action Items_
 1.
 2.
 3.
