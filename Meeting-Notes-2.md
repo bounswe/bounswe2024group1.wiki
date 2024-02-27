@@ -19,7 +19,7 @@
 
 
 
-### 📌 _Decisions_
+### 📌 _Action Items_
 1. Reopen the issue about adding a favorite repo. Everyone should pick repos that present a good use of git.
 2. Add personal pages to the dropdown menu (Mehmet Efe Akca, next meeting)
 3. Prepare the meeting notes (Nazire Ata, Tuesday)
