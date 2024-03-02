@@ -6,11 +6,11 @@
 - [X] Nazire ATA
 - [X] Enes BASER
 - [X] Cagatay COLAK
-- [] Aslı GOK
+- [ ] Aslı GOK
 - [X] Boray KASAP
 - [X] Yiğit MEMCEROKTAY
-- [] Yüksel Eren SEN
-- [] Atakan YASAR
+- [ ] Yüksel Eren SEN
+- [ ] Atakan YASAR
 
 ### 📑  _Agenda_
 1. Summarizing what we did last week
