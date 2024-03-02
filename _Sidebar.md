@@ -2,6 +2,7 @@
 ### [Meeting Notes](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes)
 *  [Meeting Note 2 - 24.02.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-2)
 *  [Meeting Note 1 - 18.02.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-1)
+*  [Meeting Note 3 - 02.03.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-3)
 ### [Assignments](https://github.com/bounswe/bounswe2024group1/wiki/Assignments)
 *  [Assignment 1](https://github.com/bounswe/bounswe2024group1/wiki/Assignment-1)
 ### [Communication Plan](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan)
