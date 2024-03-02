@@ -146,3 +146,20 @@ Author: Yüksel Eren Şen
 * **Things I like about the project:**
 * * The repository is well orginized. 
 * * Especially helpful for enriching '.github' folder and other github features.
+
+## [kamranahmedse/developer-roadmap](https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file) 
+**Author:**[Yiğit Memceroktay](https://github.com/YigitMemceroktay)
+
+* **Name:** developer-roadmap
+* **Type of software:** Educational Material/Computer Science Course
+* **Stars:** 268k
+* **Contributors:** 754
+* **Initial commit date:** March, 2017
+* **Language used:** TypeScript
+* **Description:** Community driven roadmaps, articles and resources for developers
+* **Things I like about the project:** 
+* * Very informative Readme page with lots of roadmaps and tutorials for people who would like to learn software development.
+* * The page offers various roadmaps such as frontend, backend, blockchain, cybersecurity, React etc.  
+* * I like how it features the profile pictures of contributers at the bottom of the readme page.
+
+
