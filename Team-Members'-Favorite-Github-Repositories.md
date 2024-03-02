@@ -147,7 +147,7 @@ Author: Yüksel Eren Şen
 * * The repository is well orginized. 
 * * Especially helpful for enriching '.github' folder and other github features.
 
-## [kamranahmedse/developer-roadmap](https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file) 
+## [kamranahmedse/developer-roadmap](https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file)  Developer Roadmap
 **Author:**[Yiğit Memceroktay](https://github.com/YigitMemceroktay)
 
 * **Name:** developer-roadmap
