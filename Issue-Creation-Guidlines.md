@@ -37,7 +37,7 @@ Assign appropriate labels to the issue to categorize it. Common labels may inclu
 Assign the issue to the appropriate person or team responsible for addressing it. If you're unsure, you can leave it unassigned, and decide with team who will pick it  up.
 
 
-### Additional Information
+### Additional Information ➕ 
 
 Include any additional information that might be relevant to the issue, such as environment details, error messages, or related issues.
 
