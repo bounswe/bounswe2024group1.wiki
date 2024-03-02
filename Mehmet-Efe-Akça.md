@@ -37,6 +37,7 @@ I've been doing full-stack software engineering including mobile for 3.5 years. 
 ## Work Done
 
 ### First Week/Assignment 1
+<details><summary>Tasks</summary>
 
 * Introduced issues to the team in the meeting
 * Set up tracker issues for the research tasks
@@ -46,3 +47,13 @@ I've been doing full-stack software engineering including mobile for 3.5 years. 
 * Wrote the communication plan with @EnesBaserr #1
 * Filled in the Concepts section in the Git Research Page
 * Filled in my favorite repo in the Favorite Repos page.
+
+</details>
+### Second Week
+<details><summary>Tasks</summary>
+
+* Closed the tracker issue for Git research
+* Reopened and closed issue for my favorite GitHub repo.
+* Added personal pages to the sidebar
+
+</details>
