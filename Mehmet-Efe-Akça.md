@@ -49,7 +49,9 @@ I've been doing full-stack software engineering including mobile for 3.5 years. 
 * Filled in my favorite repo in the Favorite Repos page.
 
 </details>
+
 ### Second Week
+
 <details><summary>Tasks</summary>
 
 * Closed the tracker issue for Git research
