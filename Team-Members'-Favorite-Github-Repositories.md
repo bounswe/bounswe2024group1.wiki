@@ -41,9 +41,9 @@ Author: [Nazire Ata](https://github.com/NazireAta)
   * Great wiki, clear explanations, and good formatting of the example code snippets
   * Has been open for more than 6 years, and is still being updated
 
-## torvalds/linux
-Author: Boray Kasap \
-torvalds/linux
+
+## [torvalds/linux](https://github.com/torvalds/linux)
+Author: [Boray Kasap](https://github.com/boraykasap)
 
 * **Name:** linux
 * **Type of software:** Kernel
@@ -53,8 +53,9 @@ torvalds/linux
 * **Language used:** C
 * **Description:** Linux kernel source tree
 * **Things I like about the project:**
-* * It played a revolutionary role.
 * * Crazy huge repository
+* * Harmony of thousands of developers all around the world
+
 
 ## [Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners)
 
