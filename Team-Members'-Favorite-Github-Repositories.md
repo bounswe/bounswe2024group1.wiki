@@ -82,6 +82,8 @@ Author: Aslı Gök
 - **Things I like about the project:**
   * It was quite informative to look at the recommendation algorithm of the Twitter, which is an application that I use every day.
   * Although the repository consists of many nested folders and hundreds of code files, readme files are clear and descriptive which I liked the most about the repository.
+- **Git usage:**
+  * I especially liked how well that tables and diagrams in readme files explain the repository content briefly. I think that informative readme files help user to understand the project better rather than confusing source code files. I believe that visual content is another nice aspect of Github and this repository is a good demonstration of this feature.
 
 ## [eugenp/tutorials](https://github.com/eugenp/tutorials)
 Author: [Enes Baser](https://github.com/EnesBaserr)
