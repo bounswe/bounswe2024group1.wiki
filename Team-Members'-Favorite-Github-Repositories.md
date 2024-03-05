@@ -151,7 +151,7 @@ Author: Yüksel Eren Şen
 * * Especially helpful for enriching '.github' folder and other github features.
 
 ## [kamranahmedse/developer-roadmap](https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file)  Developer Roadmap
-**Author:**[Yiğit Memceroktay](https://github.com/YigitMemceroktay)
+**Author:** [Yiğit Memceroktay](https://github.com/YigitMemceroktay)
 
 * **Name:** developer-roadmap
 * **Type of software:** Educational Material/Computer Science Course
