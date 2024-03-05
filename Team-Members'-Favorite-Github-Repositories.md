@@ -161,8 +161,8 @@ Author: Yüksel Eren Şen
 * **Language used:** TypeScript
 * **Description:** Community driven roadmaps, articles and resources for developers
 * **Things I like about the project:** 
-* * Very informative Readme page with lots of roadmaps and tutorials for people who would like to learn software development.
-* * The page offers various roadmaps such as frontend, backend, blockchain, cybersecurity, React etc.  
-* * I like how it features the profile pictures of contributers at the bottom of the readme page.
-
+* * Very informative project page with lots of roadmaps and tutorials for people who would like to learn software development.
+* * Each roadmap is interactive and clicking a node shows you the specified content and also shows you aditional materials for those who would like to learn the content in more in-depth. 
+* **Github and git Usage:**
+* * I like how informative and well used the readme file is in this project. They put the link of every roadmap in the readme file therefore users can easily navigate to the roadmap they like and start learning. The readme file also features the profile pictures of the contributers which I thought was a nice touch.
 
