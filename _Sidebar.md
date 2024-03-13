@@ -6,6 +6,7 @@
 ### [Assignments](https://github.com/bounswe/bounswe2024group1/wiki/Assignments)
 *  [Assignment 1](https://github.com/bounswe/bounswe2024group1/wiki/Assignment-1)
 ### [Communication Plan](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan)
+### [Wikidata Query Service Guidlines and Resources](https://github.com/bounswe/bounswe2024group1/wiki/Wikidata-API-and-Wikidata-Query-Service-Guidlines)
 ### Personal Pages
 - [Mehmet Efe Akça](https://github.com/bounswe/bounswe2024group1/wiki/Mehmet-Efe-Ak%C3%A7a)
 - [Boray Kasap](https://github.com/bounswe/bounswe2024group1/wiki/Boray-Kasap)
