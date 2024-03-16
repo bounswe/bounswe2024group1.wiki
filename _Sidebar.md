@@ -30,3 +30,7 @@
 - [Atakan Yaşar](https://github.com/bounswe/bounswe2024group1/wiki/Atakan-Ya%C5%9Far)
 - [Yiğit Memceroktay](https://github.com/bounswe/bounswe2024group1/wiki/Yi%C4%9Fit-Memceroktay)
 - [Çağatay Çolak](https://github.com/bounswe/bounswe2024group1/wiki/%C3%87a%C4%9Fatay-%C3%87olak)
+
+## Document Templates 📂
+- [Meeting Notes Template](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-Template)
+- [Personal Wiki Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Wiki-Template)
