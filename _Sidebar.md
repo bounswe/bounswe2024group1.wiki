@@ -8,9 +8,14 @@
 ### [Assignments 📅 ](https://github.com/bounswe/bounswe2024group1/wiki/Assignments)
 *  [Assignment 1](https://github.com/bounswe/bounswe2024group1/wiki/Assignment-1)
 ### [Communication Plan ☎️ ](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan)
-### [Guidlines 🗺️ ](https://github.com/bounswe/bounswe2024group1/wiki/Guidlines-and-Resources)
+### [Guidlines and Resources 🗺️ ](https://github.com/bounswe/bounswe2024group1/wiki/Guidlines-and-Resources)
 * [Issue Creation Guidlines ❓ ](https://github.com/bounswe/bounswe2024group1/wiki/Issue-Creation-Guidlines)
 * [Wikidata Query Service Guidlines and Resources ❓](https://github.com/bounswe/bounswe2024group1/wiki/Wikidata-API-and-Wikidata-Query-Service-Guidlines)
+
+### [Researches 🌐](https://github.com/bounswe/bounswe2024group1/wiki/Researches)
+* [Research ‐ Git Basics](https://github.com/bounswe/bounswe2024group1/wiki/Research-%E2%80%90-Git-Basics)
+* [Team Members' Favorite Github Repositories](https://github.com/bounswe/bounswe2024group1/wiki/Team-Members'-Favorite-Github-Repositories)
+
 
 ### Personal Pages 🌟 
 - [Mehmet Efe Akça](https://github.com/bounswe/bounswe2024group1/wiki/Mehmet-Efe-Ak%C3%A7a)
