@@ -30,6 +30,53 @@ Emily, an avid food enthusiast with a penchant for Asian cuisine, is planning a 
 6. She is informed that she needs to be logged in to rate dishes. She is  prompted to either log in if she has an existing account or sign up if she is new to the website.
 
 # Mock-up
+
+
+
+
+
+## 2nd Use Case Scenario (Registered User):
+
+<img src="https://images.pexels.com/photos/3769999/pexels-photo-3769999.jpeg?cs=srgb&dl=pexels-andrea-piacquadio-3769999.jpg&fm=jpg&_gl=1*1bvtvst*_ga*MTcxNjkxNDA0NS4xNzEwNTg5MzU0*_ga_8JE65Q40S6*MTcxMDU5NzkzNC4zLjEuMTcxMDU5OTY2Ni4wLjAuMA.." width="500" height="300">
+
+|**Persona:**|
+|-------------|
+|**Name**: Amy Waller|
+|**Age**: 30 years old|
+|**Occupation**: English Teacher|
+|**Region**: California, USA|
+
+
+**Context:**
+
+Amy plans to organize a party for her husband’s 32nd birthday at their house and wants to make a delicious birthday cake for him. Amy aims to surprise her Bulgarian husband by attempting to prepare a traditional chocolate cake from his local cuisine and decides to search for Garash in the Semantic Information Browser (SIB) system.
+
+**User Goals:**
+
+- Amy wants to explore the Garash recipe from Bulgarian cuisine.
+
+**Pre-conditions:**
+
+- Amy is a registered user of the SIB system.
+- The SIB system has other registered users.
+
+**Actions:**
+
+1. Amy navigates to the search feature.
+2. Amy selects the Bulgarian cuisine option and applies a filter for desserts to narrow down her search.
+3. Amy searchs for "Garash cake".
+4. The SIB system displays the search results related to Garash cake within Bulgarian cuisine.
+5. Amy clicks on the result for Garash cake, which directs her to the dedicated page for this recipe.
+6. On the Garash cake page, Amy notices a post by another user who has previously tried the recipe.
+7. Intrigued, Amy goes the user's profile to explore more about their culinary experiences.
+8. Amy discovers that the user has shared several posts about Bulgarian cuisine, including recipes, cooking tips, and cultural insights.
+9. Impressed by the user's expertise in Bulgarian cuisine, Amy likes the posts related to Garash cake and other Bulgarian dishes.
+10. Amy decides to follow the user to stay updated on their future culinary adventures.
+11. As a result, Amy starts seeing the user's posts in her feed.
+
+
+# Criteria 
+
 # Persona
 
 <img src = "https://github.com/EnesBaserr/ER-Diagram-Homework/assets/126804052/5982491f-9184-4522-b24f-0bcad90d4bb5"  width="400" height="400">
@@ -64,6 +111,45 @@ Emre Yılmaz's introduction to the SIB (Semantic Info Browser) recipe web app st
 
 
 # Mock-up
+
+## 4th Use Case Scenario (Registered User):
+
+<img src="https://images.pexels.com/photos/4253312/pexels-photo-4253312.jpeg?cs=srgb&dl=pexels-cottonbro-studio-4253312.jpg&fm=jpg&_gl=1*1v6vc0b*_ga*MTcxNjkxNDA0NS4xNzEwNTg5MzU0*_ga_8JE65Q40S6*MTcxMDU5NzkzNC4zLjEuMTcxMDU5OTYxMy4wLjAuMA.." width="300" height="400">
+
+|**Persona:**|
+|--------------|
+|**Name**: Paride Sario|
+|**Age**: 28 years old|
+|**Occupation**: Photographer|
+|**Region**: Rome, Italy|
+
+**Context:**
+
+Paride loves cooking in his spare time and has a passion for exploring different cuisines. He recently attended a cooking class to enhance his culinary skills. He maintains a Whatsapp group with friends from the cooking course where they discuss local foods and cuisines. Seeking inspiration for a delicious dinner, Paride decides to explore the Semantic Information Browser (SIB) system.
+
+**User Goals:**
+
+- Paride wants to discover a recipe to try later for his dinner.
+- He aims to save the recipe by adding it to his bookmarks.
+- Paride intends to share the bookmarks link with his friends on Whatsapp.
+**Pre-conditions:**
+
+- Paride is a registered user of the SIB system.
+- The SIB system contains other registered users.
+- Paride follows one or more users in the system.
+
+**Actions:**
+
+1. Paride logs into the SIB system and checks his feed for culinary inspiration.
+2. He comes across a post featuring an enticing recipe that catches his attention.
+3. Impressed by the recipe, Paride likes the post to indicate his interest.
+4. To save the recipe for future reference, Paride selects the option to add the post to his bookmarks.
+5. Paride navigates to his bookmarks section within the SIB system to locate the saved recipe.
+6. Once he finds the recipe in his bookmarks, Paride copies the link to share it with his friends on the Whatsapp group.
+7. Paride sends the link to his friends, along with a brief message expressing his excitement to try out the recipe and inviting them to join him in exploring new culinary delights.
+
+# Criteria 
+
 # Persona
 
 <img src = "https://github.com/EnesBaserr/ER-Diagram-Homework/assets/126804052/27680b7a-7220-4e99-9bf6-594d434e4366"  width="500" height="300">
@@ -101,3 +187,41 @@ Samantha's curiosity about Balkan sweets was piqued during a recent trip where s
 
 
 # Mock-up
+
+
+## 6th Use Case Scenario (Registered User):
+
+<img src="https://images.pexels.com/photos/20459068/pexels-photo-20459068.jpeg?cs=srgb&dl=pexels-vitaly-gariev-20459068.jpg&fm=jpg&_gl=1*17aq1zd*_ga*MTcxNjkxNDA0NS4xNzEwNTg5MzU0*_ga_8JE65Q40S6*MTcxMDYwNzUyOS40LjEuMTcxMDYwODgwMC4wLjAuMA.." width="500" height="300">
+
+
+|**Persona:**|
+|--------------
+|**Name**: Celine Martin|
+|**Age**: 35 years old|
+|**Occupation**: Nurse|
+|**Region**: Marseille, France|
+
+**Context:**
+
+Celine and her colleagues engage in discussions about their dinner plans during a break at work. Emine, one of her colleagues who hails from Turkey, recommends trying Yayla soup from Turkish cuisine, praising its deliciousness, health benefits, and ease of preparation. Intrigued by Emine's suggestion, Celine decides to explore Yayla soup further when she returns home from her shift. With the help of the Semantic Information Browser (SIB) system, she aims to uncover the recipe and discover more soup options from Turkish cuisine.
+
+**User Goals:**
+
+- Celine intends to search for Yayla Soup within the SIB system.
+- She seeks to explore other soup recipes from Turkish cuisine for inspiration.
+
+**Pre-conditions:**
+
+- Celine is a registered user of the SIB system.
+
+**Actions:**
+
+1. Upon arriving home, Celine opens the SIB system on her device to begin her culinary exploration.
+2. She navigates to the search feature and selects the Turkish cuisine option, applying a filter specifically for soup recipes.
+3. Celine searches "Yayla Soup" and goes to the page for Yayla Soup.
+4. She doesn't like the recipe and scrolls down to explore the "Local Foods from the Selected Region" section.
+5. Among the suggestions, Celine notices the "Ezogelin Soup" and decides to investigate further.
+6. She clicks on the "Ezogelin Soup" option, which directs her to the dedicated page for this recipe within the SIB system.
+7. Celine carefully reads through the Ezogelin Soup recipe, taking note of the ingredients and preparation instructions.
+
+# Criteria 
