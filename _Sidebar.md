@@ -1,5 +1,6 @@
 ## [Welcome](https://github.com/bounswe/bounswe2024group1/wiki)
 ### [Meeting Notes](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes)
+*  [Meeting Note 6 - 16.03.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-6)
 *  [Meeting Note 5 - 12.03.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-5)
 *  [Meeting Note 3 - 02.03.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-3)
 *  [Meeting Note 2 - 24.02.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-2)
