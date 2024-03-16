@@ -26,7 +26,7 @@
 5. Boray will tag milestones to the issues.
 6. Boray will write the Milestone Report - Part 4: Evaluation of tools and processes. Ufuk will review it.
 7. Cagatay will write the Milestone Report - Part 1: Executive Summary. Ufuk will review it.
-8. Atakan and Ufuk will create the Project Plan for Milestone Report - Part 2 using Projectlibre and GitHub roadmap.
+8. Atakan and Ufuk will create the Project Plan for Milestone Report - Part 2 using Projectlibre or GitHub roadmap. Eren will review it. 
 
 
 ### ➕ _Additional Notes_
