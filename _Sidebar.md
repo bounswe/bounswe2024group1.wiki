@@ -8,10 +8,11 @@
 *  [Meeting Note 1 - 18.02.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-1)
 ### [Assignments ✏️  ](https://github.com/bounswe/bounswe2024group1/wiki/Assignments)
 *  [Assignment 1](https://github.com/bounswe/bounswe2024group1/wiki/Assignment-1)
-### [Communication Plan ☎️ ](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan)
 ### [Guidlines and Resources 🗺️ ](https://github.com/bounswe/bounswe2024group1/wiki/Guidlines-and-Resources)
 * [Issue Creation Guidlines ❓ ](https://github.com/bounswe/bounswe2024group1/wiki/Issue-Creation-Guidlines)
 * [Wikidata Query Service Guidlines and Resources ❓](https://github.com/bounswe/bounswe2024group1/wiki/Wikidata-API-and-Wikidata-Query-Service-Guidlines)
+### [Communication Plan ☎️ ](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan)
+
 
 ### [Researches 🌐](https://github.com/bounswe/bounswe2024group1/wiki/Researches)
 * [Research ‐ Git Basics](https://github.com/bounswe/bounswe2024group1/wiki/Research-%E2%80%90-Git-Basics)
