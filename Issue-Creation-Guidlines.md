@@ -41,6 +41,7 @@ Assign the issue to the appropriate person or team responsible for addressing it
 
 Include any additional information that might be relevant to the issue, such as environment details, error messages, or related issues.
 
+_**Prepeared by [Enes Baser](https://github.com/EnesBaserr)**_
 
 
 
