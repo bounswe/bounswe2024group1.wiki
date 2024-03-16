@@ -5,10 +5,15 @@ This is an informal draft that transcribes the discussions we've had as a team o
 
 ## Glossary
 User: Anybody who uses the system through the web or mobile interfaces.
+
 Registered Users: Users who have registered to the system or logged in through Google and whose authentication tokens have not expired.
+
 Guests: Users who aren't Registered Users.
+
 Cuisine: A grouping of food related to a region or a people.
+
 Diet: A grouping of a food that is related to a special eating routine.
+
 Food Type: TBD.
 
 ### User Registration and Authentication
