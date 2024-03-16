@@ -10,7 +10,6 @@
 - [X] Boray KASAP
 - [X] Yiğit OKTAY
 - [X] Yüksel Eren SEN
-- [X] Ege USLU
 - [X] Atakan YASAR
 
 ### 📑  _Agenda_
