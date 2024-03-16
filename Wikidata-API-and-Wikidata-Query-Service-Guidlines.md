@@ -1,4 +1,4 @@
-_Wikidata API and Query Service are powerful tools for accessing structured data from Wikidata, a collaborative knowledge base. Here's a brief explanation of each and how to use them:_
+_Wikidata API and Query Service are  powerful tools for accessing structured data from Wikidata, a collaborative knowledge base. Here's a brief explanation of each and how to use them:_
 
 ## Wikidata API 💻 
 
@@ -15,7 +15,7 @@ _Wikidata API and Query Service are powerful tools for accessing structured data
 
 * The Wikidata Query Service (WDQS) is a powerful tool that allows you to run complex queries against the Wikidata knowledge base using the SPARQL query language.
 * SPARQL (SPARQL Protocol and RDF Query Language) is a query language for querying RDF (Resource Description Framework) data.
-* With WDQS, you can retrieve structured data from Wikidata according to your specific criteria, such as retrieving all instances of a particular class, finding relationships between entities, or obtaining statistical information.
+* With WDQS, you can retrieve structured data from Wikidata according to your specific criteria, such as retrieving all instances of a particular class, finding relationships between entities, or obtaining statistical information. 
 * WDQS provides a web-based interface where you can compose and execute SPARQL queries, as well as an API endpoint for programmatic access.
 ### How to use it:
 
@@ -82,6 +82,10 @@ WHERE
 ## References 🔗 
 - https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/queries/examples
 - https://query.wikidata.org/
+
+
+_**Prepeared by [Enes Baser](https://github.com/EnesBaserr)**_
+
 
 
 
