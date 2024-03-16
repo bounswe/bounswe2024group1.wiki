@@ -5,12 +5,12 @@
 - [X] Ufuk ALTUNBULAK
 - [X] Nazire ATA
 - [X] Enes BASER
-- [] Cagatay COLAK
+- [ ] Cagatay COLAK
 - [X] Aslı GOK
 - [X] Boray KASAP
 - [X] Yiğit MEMCEROKTAY
 - [X] Yüksel Eren SEN
-- [] Atakan YASAR
+- [ ] Atakan YASAR
 
 ### 📑  _Agenda_
 1. Summarizing last week's PS session and lectures
