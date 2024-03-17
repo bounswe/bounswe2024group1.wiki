@@ -38,9 +38,17 @@ We created our [roadmap](https://github.com/orgs/bounswe/projects/54/views/4) vi
 ## 4. Contribution Table
 
 | Name    | Contributions |
-| -------- | ------- |
-| Name1  |     |
-| name2 | |
+|---------|---------------|
+| Mehmet Efe Akça|        |
+| Aslı Gök |              |
+| Atakan Yaşar|        |
+| Boray Kasap |              |
+| Enes Başer|        |
+| Nazire Ata |              |
+| Yüksel Eren Şen|        |
+| Ufuk Altunbulak |              |
+| Çağatay Çolak|        |
+| Yiğit Memceroktay |              |
 
 ## 5. Evaluation of Tools and Processes 
 ### 5.1 Evaluation of Tools
