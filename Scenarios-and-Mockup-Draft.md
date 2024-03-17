@@ -1,4 +1,4 @@
-# 1st Use Case Scenario(Non-Registered User)
+## 1st Use Case Scenario(Non-Registered User)
 
 <img src="https://github.com/EnesBaserr/ER-Diagram-Homework/assets/126804052/c0fe443e-1446-4b26-a65c-d1463574674f" width="500" height="300">
 
@@ -12,14 +12,23 @@
 
 
 Experimenting with flavors and textures, she translates her creativity from the runway to the dining table, infusing her dishes with the same innovation and flair. Emily's journey from fashion to food reflects her boundless curiosity and her relentless pursuit of excellence in all aspects of her life.
-# Context
+
+**Context:**
+
 Emily, an avid food enthusiast with a penchant for Asian cuisine, is planning a special dinner for her family. Inspired by her recent travels to Asia, she decides to surprise her loved ones with a homemade seafood dish reminiscent of her culinary adventures abroad. Despite being of European descent, Emilyis eager to explore the vibrant flavors of Asian seafood. She turns to the SIB system to discover authentic Asian seafood recipes that she can recreate in her own kitchen. With excitement and curiosity, Emily immerses herself in the world of Asian seafood, eager to create a memorable dining experience for her family that transcends cultural boundaries.
 
-# Pre-conditions
+**User Goals:**
+
+- Emily wants to delve into the world of Asian cuisine to find inspiration for her special dinner.
+- Emily aims to find authentic Asian seafood recipes that she can recreate in her own kitchen, reflecting the vibrant flavors she experienced during her travels.
+- Emily wants to provide feedback on the dish she likes by rating it. This indicates her desire to engage with the online community and contribute her opinions.
+
+**Pre-conditions**
+
 - There should be posts and other users already registered in the system.
 - She is not registered user.
 
-# Scenario
+**Actions**
 
 1. Emily access the web through browser.
 2. She navigates to Asian cuisine category to explore.
@@ -28,7 +37,7 @@ Emily, an avid food enthusiast with a penchant for Asian cuisine, is planning a 
 5. She likes the dish and wishes to rate it. However, upon trying to rate the dish, a modal window appears, prompting her to log in.
 6. She is informed that she needs to be logged in to rate dishes. She is  prompted to either log in if she has an existing account or sign up if she is new to the website.
 
-# Mock-up
+**Criteria**
 
 
 
@@ -93,12 +102,22 @@ Amy plans to organize a party for her husband’s 32nd birthday at their house a
   
 
 Emre Yılmaz is a seasoned chef based in Turkey, renowned for his expertise in Anatolian cuisine. With a career spanning over two decades, Emre has honed his skills in traditional Turkish cooking, mastering the art of blending rich flavors and aromatic spices to create unforgettable dishes. As the head chef of a popular restaurant in Istanbul, Emre is passionate about preserving and promoting Turkey's culinary heritage while infusing modern twists to delight diners from around the world.
-# Context
+
+**Context :**
+
 Emre Yılmaz's introduction to the SIB (Semantic Info Browser) recipe web app stemmed from his insatiable appetite for culinary knowledge and his desire to connect with fellow food enthusiasts. As a seasoned chef with a penchant for exploring new recipes and sharing his culinary creations, Emre was always on the lookout for innovative platforms that could facilitate recipe discovery and community engagement.One day, he first encountered the SIB platform, renowned for its intuitive interface, robust search functionalities, and vibrant community of food lovers all around the world.Emre quickly recognized the potential of the SIB platform not only as a source of inspiration for his own culinary experiments but also as a platform to share his expertise and connect with a broader audience. He was particularly drawn to the idea of contributing his Anatolian recipes, such as İçli Köfte, to the platform, knowing that they would be appreciated by fellow food enthusiasts eager to explore the rich tapestry of Turkish cuisine.
 
-# Pre-conditions
+**User Goals:**
+
+- Emre seeks to explore a wide range of recipes beyond his expertise in Anatolian cuisine, allowing him to continuously expand his culinary repertoire and find inspiration for his own creations.
+- Emre intends to contribute his own Anatolian recipes, such as İçli Köfte, to the platform, sharing his unique culinary heritage with a broader audience and showcasing the rich flavors and traditions of Turkish cuisine.
+
+**Pre-conditions:**
+
 - He is registered and logged in user.
-# Scenario
+
+**Actions :**
+
 1. Emre navigates to the "Upload Recipe" section of the system and selects "Anatolian" cuisine from the available filters. He also chooses "ground beef" as the primary ingredient and sets the cooking time to "1-2 hours," reflecting the preparation complexity of İçli Köfte.
 2. Emre begins by entering the title "İçli Köfte (Stuffed Meatballs)" and proceeds to provide detailed step-by-step instructions, carefully outlining each stage of the recipe. He includes traditional techniques for preparing the meat mixture, shaping the köfte, and stuffing them with a savory filling of ground beef, onions, and spices.
 3. Emre has captured two high-quality images of the İçli Köfte during various stages of preparation. He uploads these images to accompany the recipe, providing visual guidance to users who wish to recreate the dish at home.
@@ -107,7 +126,7 @@ Emre Yılmaz's introduction to the SIB (Semantic Info Browser) recipe web app st
 6. Satisfied with the changes, Emre saves the updated recipe.
 
 
-# Mock-up
+**Criteria :**
 
 ## 4th Use Case Scenario (Registered User):
 
@@ -159,23 +178,26 @@ Paride loves cooking in his spare time and has a passion for exploring different
 |**Occupation**: Product Manager |
 |**Region**: Ohio, US |
 
-*Name:* Samantha Miller
 
-*Age:* 29
-
-*Occupation:* Product Manager 
-
-*Location:* Ohio, US  
 
 Samantha Miller is a dynamic and driven 29-year-old professional based in Ohio, USA. With a background in product management, Samantha thrives in the fast-paced world of technology and innovation. Beyond her professional pursuits, Samantha has a deep appreciation for cultural experiences, particularly in cuisine. Her latest fascination lies in the delectable sweets of the Balkans.
-# Context
+
+**Context :**
+
 Samantha's curiosity about Balkan sweets was piqued during a recent trip where she had the opportunity to savor traditional desserts like baklava, šampita, and tulumba. Captivated by the rich flavors and unique ingredients, Samantha has made it her mission to explore and perhaps even recreate these tantalizing treats in her own kitchen.Excited to embark on her culinary journey into Balkan sweets, Samantha turns to the SIB  system, a comprehensive online platform renowned for its vast collection of authentic recipes from around the world. With its user-friendly interface and robust search capabilities, the SIB system becomes Samantha's go-to resource for uncovering traditional Balkan dessert recipes that she can recreate in her own kitchen. 
 
-# Pre-conditions
+**User Goals:**
+- Samantha is eager to recreate the tantalizing treats she experienced during her trip in her own kitchen, using the recipes she discovers on the SIB system as a guide to replicate the rich flavors and unique ingredients of traditional Balkan sweets.
+- Samantha seeks to leverage the SIB system's user-friendly interface and robust search capabilities to navigate through its vast collection of authentic recipes from around the world, with a specific focus on Balkan desserts.
+
+**Pre-conditions :**
+
 - There should be posts and other users already registered in the system.
 - She is registered user.
 - There should be at least one misleading content.
-# Scenario
+
+**Actions :**
+
 1. Samantha accesses the web through her browser.
 2. Samantha navigates to the "Balkans Cuisine" category to explore.
 3. Samantha decides to explore the "Sweets" subcategory and is presented with a range of sweet dishes from different Balkans cuisines.
@@ -188,7 +210,7 @@ Samantha's curiosity about Balkan sweets was piqued during a recent trip where s
 
 
 
-# Mock-up
+**Criteria :**
 
 
 ## 6th Use Case Scenario (Registered User):
@@ -215,6 +237,7 @@ Celine and her colleagues engage in discussions about their dinner plans during 
 **Pre-conditions:**
 
 - Celine is a registered user of the SIB system.
+
 
 **Actions:**
 
