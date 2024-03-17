@@ -46,17 +46,33 @@ Samantha's curiosity about Balkan sweets was piqued during a recent trip where s
 **Criteria :**
 
 ## Mockup
-1.Samantha accesses the web through her browser. Samantha navigates to the "Balkans Cuisine" category to explore. Samantha decides to explore the "Sweets" subcategory and is presented with a range of sweet dishes from different Balkans cuisines.
+
+1. Samantha logges into system.
+
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/46e9ece6-666a-43e2-be6d-d1568fe2cbe9"  width="300" height="600">
+
+
+2.Samantha accesses the web through her browser. Samantha navigates to the "Balkans Cuisine" category to explore. Samantha decides to explore the "Sweets" subcategory and is presented with a range of sweet dishes from different Balkans cuisines.
 
 <img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/513cd210-b2e7-41e3-a4dd-2b8d56a696f5"  width="300" height="600">
 
-2.Among the options, she finds a dish that seems promising and decides to explore it further.
+3.Among the options, she finds a dish that seems promising and decides to explore it further.
 
 <img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/e2770401-95a4-4358-97e4-c7b8540a8601"  width="300" height="600">
 
-3.As she goes through the recipe, Samantha notices that it includes ingredients,image and instructions for making pizza, which is not aligned with what she was looking for in Balkan sweets.Samantha recognizes this as potentially misleading or troll content, as it was not filtered out despite her search for Balkan sweets.
+4.As she goes through the recipe, Samantha notices that it includes ingredients,image and instructions for making pizza, which is not aligned with what she was looking for in Balkan sweets.Samantha recognizes this as potentially misleading or troll content, as it was not filtered out despite her search for Balkan sweets.
 
-![image](https://github.com/bounswe/bounswe2024group1/assets/126804052/ce394837-0f4d-4d64-852b-c9928477fa26)
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/ce394837-0f4d-4d64-852b-c9928477fa26"  width="300" height="600">
+
+5.Samantha decides to provide feedback about the dish, indicating that it's not suitable for users looking for Balkan sweets and suggests improving the filtering system to prevent such mismatches.
+
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/ea84ff25-c3b1-4820-8a81-99a737019eb9"  width="300" height="600">
+
+6.Since Samantha is logged in, the system prompts her to choose a reason for reporting the dish as misleading or inappropriate content. Samantha selects the appropriate reason and submits her report.
+
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/a1fe3241-5730-4783-b660-8ab6178382ad"  width="300" height="600">
+
+
 
 
 
