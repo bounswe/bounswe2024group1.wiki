@@ -1,4 +1,4 @@
-# Persona
+# 1st Use Case Scenario(Non-Registered User)
 
 <img src="https://github.com/EnesBaserr/ER-Diagram-Homework/assets/126804052/c0fe443e-1446-4b26-a65c-d1463574674f" width="500" height="300">
 
@@ -77,7 +77,7 @@ Amy plans to organize a party for her husband’s 32nd birthday at their house a
 
 # Criteria 
 
-# Persona
+# 3rd Use Case Scenario (Registered User)
 
 <img src = "https://github.com/EnesBaserr/ER-Diagram-Homework/assets/126804052/5982491f-9184-4522-b24f-0bcad90d4bb5"  width="400" height="400">
 
@@ -150,7 +150,7 @@ Paride loves cooking in his spare time and has a passion for exploring different
 
 # Criteria 
 
-# Persona
+# 5th Use Case Scenario (Registered User)
 
 <img src = "https://github.com/EnesBaserr/ER-Diagram-Homework/assets/126804052/27680b7a-7220-4e99-9bf6-594d434e4366"  width="500" height="300">
 
