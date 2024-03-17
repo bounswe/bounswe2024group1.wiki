@@ -57,7 +57,7 @@ Emre Yılmaz's introduction to the SIB (Semantic Info Browser) recipe web app st
 2. Emre begins by entering the title "İçli Köfte". Emre has captured high-quality image of the İçli Köfte during various stages of preparation. He uploads these image to accompany the recipe, providing visual guidance to users who wish to recreate the dish at home. After meticulously reviewing the recipe content and ensuring all details are accurately captured, Emre clicks the "Save" button. The system processes the information, and the İçli Köfte recipe is now live on the restaurant's website, ready to inspire home cooks and culinary enthusiasts alike.
 <img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/1845330d-c1f0-4789-a651-dfd5c73e145c"  width="250" height="500">
 
- 3.In a second, Emre decides to make a few adjustments to the İçli Köfte recipe based on  his evolving culinary preferences and he accesses the editing options. _**Emre adds 2 more onion in ingredients field.**_
+ 3.In a second, Emre decides to make a few adjustments _**(through edit icon top right )**_ to the İçli Köfte recipe based on  his evolving culinary preferences and he accesses the editing options. _**Emre adds 2 more onion in ingredients field.**_
 
 <img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/bdffb5ce-7a72-4321-b1c9-0806ae88c8af"  width="250" height="500">
 
