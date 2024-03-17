@@ -72,11 +72,11 @@ Amy plans to organize a party for her husband’s 32nd birthday at their house a
 
 **Actions:**
 
-1. Amy navigates to the search feature.
-2. Amy selects the Bulgarian cuisine option and applies a filter for desserts to narrow down her search.
+1. Amy wants to search a recipe in the SIB system.
+2. Amy selects the Bulgarian cuisine and applies a filter for desserts to narrow down her search.
 3. Amy searchs for "Garash cake".
 4. The SIB system displays the search results related to Garash cake within Bulgarian cuisine.
-5. Amy clicks on the result for Garash cake, which directs her to the dedicated page for this recipe.
+5. Amy goes to Garash cake page.
 6. On the Garash cake page, Amy notices a post by another user who has previously tried the recipe.
 7. Intrigued, Amy goes the user's profile to explore more about their culinary experiences.
 8. Amy discovers that the user has shared several posts about Bulgarian cuisine, including recipes, cooking tips, and cultural insights.
@@ -246,11 +246,11 @@ Celine and her colleagues engage in discussions about their dinner plans during 
 **Actions:**
 
 1. Upon arriving home, Celine opens the SIB system on her device to begin her culinary exploration.
-2. She navigates to the search feature and selects the Turkish cuisine option, applying a filter specifically for soup recipes.
+2. She selects the Turkish cuisine option, applying a filter specifically for soup recipes.
 3. Celine searches "Yayla Soup" and goes to the page for Yayla Soup.
 4. She doesn't like the recipe and scrolls down to explore the "Local Foods from the Selected Region" section.
 5. Among the suggestions, Celine notices the "Ezogelin Soup" and decides to investigate further.
-6. She clicks on the "Ezogelin Soup" option, which directs her to the dedicated page for this recipe within the SIB system.
+6. She goes to the "Ezogelin Soup" page within the SIB system.
 7. Celine carefully reads through the Ezogelin Soup recipe, taking note of the ingredients and preparation instructions.
 
 # Criteria 
