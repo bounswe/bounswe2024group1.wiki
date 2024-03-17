@@ -33,8 +33,9 @@ Hi, it's Aslı ! I am a Junior Computer Engineering student interested in Data S
 
 | Task          | Estimated Time | Duration | Issue Number | Due Date       |
 |---------------|----------------|----------|--------------|----------------|
-| Taking & uploading 5th meeting notes        |  1 hour        | 1 hour   | N/A         | 2024-03-16 / 12.00 pm |
-| Creating mock up scenarios w/Enes Başer       |         |     |          | 2024-03-18 / 23.59 pm |
+| Taking & uploading [5th meeting notes](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-5)       |  1 hour        | 1 hour   | N/A         | 2024-03-16 / 12.00 pm |
+| Creating use case scenarios for the project with Enes Başer       |  1 day      |   1 day   |   [#50](https://github.com/bounswe/bounswe2024group1/issues/50)       | 2024-03-18 / 23.59 pm |
+| Creating mockups for the scenarios with Enes Başer       |  1 day      |   1 day   |    [#55](https://github.com/bounswe/bounswe2024group1/issues/55)      | 2024-03-18 / 23.59 pm |
 
 </details>
 <details>
@@ -42,7 +43,7 @@ Hi, it's Aslı ! I am a Junior Computer Engineering student interested in Data S
 
 | Task          | Estimated Time | Duration | Issue Number | Due Date       |
 |---------------|----------------|----------|--------------|----------------|
-| Research about Wikidata API        | 1 hour        | 1.5 hour   | N/A         | 2024-03-05 / 09.00 am |
+| Research about Web development        | 1 hour        | 1.5 hour   | N/A         | 2024-03-05 / 09.00 am |
 
 
 </details>
