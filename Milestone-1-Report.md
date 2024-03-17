@@ -18,12 +18,21 @@ some description.
 ### 2.4 Challenges 
 ## 3. Project plan
 
+### 3.1 Issues
+
 | Task Name | Issue | Description |
 | -------- | ------- | ------- |
-| Name1  |     |     |
-| name2 |    |    |
+| Create the requirements document  |  [#48](https://github.com/bounswe/bounswe2024group1/issues/48)   | The requirements document should be created to be reviewed by other team members.  |
+| Create Draft for Customer Questions | [#49](https://github.com/bounswe/bounswe2024group1/issues/49)   | Identify and list questions that should be clarified by the customer regarding the features and functionalities of the project. |
+| Create Scenarios For SIB | [#50](https://github.com/bounswe/bounswe2024group1/issues/50)   |  Create scenarios and mockups for SIM. The scenarios should describe specific personas and their activities in the system. The mockups are high level drawings of envisioned interactions with the system.  |
+| Create Draft for Customer Questions |  [#51](https://github.com/bounswe/bounswe2024group1/issues/51)  | Every issue needs to be associated with a milestone.  |
+| Create Draft for Customer Questions | [#52](https://github.com/bounswe/bounswe2024group1/issues/52), [#53](https://github.com/bounswe/bounswe2024group1/issues/53), [#54](https://github.com/bounswe/bounswe2024group1/issues/54) |  Write milestone report.  |
+| Create Draft for Customer Questions |  [#55](https://github.com/bounswe/bounswe2024group1/issues/55)  | Mockups will be created to illustrate users' actions in the SIB system according to the scenarios.   |
+
+### 3.2 Roadmap
 
 We created our [roadmap](https://github.com/orgs/bounswe/projects/54/views/4) via Github Roadmap.
+
 ![image](https://github.com/bounswe/bounswe2024group1/assets/62073188/2e97903d-b1d5-4262-aa20-2596b22ce739)
 
 ## 4. Contribution Table
