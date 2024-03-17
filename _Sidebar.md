@@ -18,6 +18,8 @@
 * [Research ‐ Git Basics](https://github.com/bounswe/bounswe2024group1/wiki/Research-%E2%80%90-Git-Basics)
 * [Team Members' Favorite Github Repositories](https://github.com/bounswe/bounswe2024group1/wiki/Team-Members'-Favorite-Github-Repositories)
 
+### [Milestone Scenarios & Mockups 🖌️](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Scenarios-&-Mockups)
+
 ### [Milestone Reports 🎯](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-Report)
 * [Milestone Report 1](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-Report)
 
