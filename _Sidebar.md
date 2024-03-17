@@ -18,6 +18,8 @@
 * [Research ‐ Git Basics](https://github.com/bounswe/bounswe2024group1/wiki/Research-%E2%80%90-Git-Basics)
 * [Team Members' Favorite Github Repositories](https://github.com/bounswe/bounswe2024group1/wiki/Team-Members'-Favorite-Github-Repositories)
 
+### [Milestone Reports 🎯](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-Report)
+* [Milestone Report 1](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-Report)
 
 ### Personal Pages 🌟 
 - [Mehmet Efe Akça](https://github.com/bounswe/bounswe2024group1/wiki/Mehmet-Efe-Ak%C3%A7a)
