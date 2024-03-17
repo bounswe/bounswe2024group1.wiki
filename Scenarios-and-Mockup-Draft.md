@@ -253,6 +253,5 @@ Celine and her colleagues engage in discussions about their dinner plans during 
 4. She wants to explore the "Local Foods from the Selected Region" section.
 5. Among the suggestions, Celine notices the "Ezogelin Soup" and decides to investigate further.
 6. She goes to the "Ezogelin Soup" page within the SIB system.
-7. Celine carefully reads through the Ezogelin Soup recipe, taking note of the ingredients and preparation instructions.
 
 # Criteria 
