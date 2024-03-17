@@ -250,7 +250,7 @@ Celine and her colleagues engage in discussions about their dinner plans during 
 1. Upon arriving home, Celine opens the SIB system on her device to begin her culinary exploration.
 2. She selects the Turkish cuisine option, applying a filter specifically for soup recipes.
 3. Celine searches "Yayla Soup" and goes to the page for Yayla Soup.
-4. She doesn't like the recipe and scrolls down to explore the "Local Foods from the Selected Region" section.
+4. She wants to explore the "Local Foods from the Selected Region" section.
 5. Among the suggestions, Celine notices the "Ezogelin Soup" and decides to investigate further.
 6. She goes to the "Ezogelin Soup" page within the SIB system.
 7. Celine carefully reads through the Ezogelin Soup recipe, taking note of the ingredients and preparation instructions.
