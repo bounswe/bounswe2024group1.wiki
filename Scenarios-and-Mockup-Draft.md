@@ -161,7 +161,7 @@ Paride loves cooking in his spare time and has a passion for exploring different
 
 1. Paride logs into the SIB system and checks his feed for culinary inspiration.
 2. He comes across a post featuring an enticing recipe that catches his attention.
-3. Impressed by the recipe, Paride likes the post to indicate his interest.
+3. Impressed by the recipe, Paride wants to try it later.
 4. To save the recipe for future reference, Paride selects the option to add the post to his bookmarks.
 5. Paride navigates to his bookmarks section within the SIB system to locate the saved recipe.
 6. Once he finds the recipe in his bookmarks, Paride copies the link to share it with his friends on the Whatsapp group.
