@@ -1,32 +1,80 @@
 # Milestone 1 Report
 
-## Domain
-### 1. How we choose our domain?
+Milestone Report
+
+## 1. Table of Contents
+
+## 2. Executive Summary
+### 2.1 Summary of project and overall status
+### 2.2 List the status of deliverables
+### 2.3 Decisions and choices
+
+#### 2.3.1 How we choose our domain?
 some description.
 ![image](https://github.com/bounswe/bounswe2024group1/assets/62073188/97114281-356f-4682-befe-18bc5f4383d1)
 ![image](https://github.com/bounswe/bounswe2024group1/assets/62073188/ddad01d4-647f-494b-8d69-45ba28549630)
 
-## Tasks
+
+### 2.4 Challenges 
+## 3. Project plan
+
 | Task Name | Issue | Description |
 | -------- | ------- | ------- |
 | Name1  |     |     |
 | name2 |    |    |
 
-## Our Roadmap
 We created our [roadmap](https://github.com/orgs/bounswe/projects/54/views/4) via Github Roadmap.
 ![image](https://github.com/bounswe/bounswe2024group1/assets/62073188/2e97903d-b1d5-4262-aa20-2596b22ce739)
 
-## Deliverables
+## 4. Contribution Table
+
 | Name    | Contributions |
 | -------- | ------- |
 | Name1  |     |
 | name2 | |
 
-| Deliverable    | Description | Link |
-| -------- | ------- | ------- |
-| Name1 |     |
-| name2 | |
+## 5. Evaluation of Tools and Processes 
+### 5.1 Evaluation of Tools
 
-## Challenges
+For this project, we used many tools for different purposes in order to achieve effective contribution and efficient communication. Our communication was based on our Discord and Whatsapp groupchat, each for a different purpose. As the time passed by, we smoothly started using new tools such as Google Docs when needed. Ease of use and efficient management was important in deciding our tools
+
+#### 5.1.1 Discord
+
+We used Discord as our main communication channel. We held weekly meetings on Discord to discuss our project updates and make decisions. We shared important information with each other. Also we created polls to decide on the domain of our semantic information browser project. 
+
+#### 5.1.2 Whatsapp
+
+Whatsapp was our most active communication channel. Everyday we kept ourselves updated there and asked for help. We are all very active users of Whatsapp and therefore it provided us with faster communication than any other channel. We decided on our meeting times on Whatsapp.
+
+#### 5.1.3 In-Person Meetings
+
+When needed, we arranged in-person meetings. This was most useful when we needed to make decisions in a fast manner. For example, we could use the whiteboard to discuss the features and layout of our application.
+
+#### 5.1.4 Github
+
+We kept track of our project updates through opening issues. We also used the project milestone feature to prioritize milestone related issues.
+
+#### 5.1.5 Google Docs
+
+While writing our documents like requirements and milestone report, we heavily made use of Google Docs. We needed to be able to edit common documents and Google Docs is very suitable for this purpose and we all have experience with it.
+
+#### 5.1.6 Google Forms
+
+We needed to make a poll to decide on our project’s domain. We used Google Forms for this purpose. It was really easy to use and had a familiar interface to all of us.
+
+### 5.2 Evaluation of Processes
+
+We held weekly meetings. Almost everyone attended to those meetings. We also had inperson meetings
+
+#### 5.2.1 Team Meetings
+#### 5.2.2 Issue Management
+
+We created issues to track our progress and updates. We did a great job in that. Being able to refer to other issues made it very easy and efficient to monitor our progress.
+
+#### 5.3 Lessons Learned
+
+Although a lot of things were new to us, we handled it pretty well. However, there is a few things to be noted. First of all, we could start writing our documents earlier. This way we would have more time to review our work. Second of all, we could arrange more in-person meetings as they are more efficient for decision making.
+
+
 
 
