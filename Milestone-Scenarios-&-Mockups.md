@@ -1,1 +1,11 @@
-# Milestone Scenario & Mockups
+# Milestone Scenarios & Mockups
+
+Here is the list of 6 examples of scenarios and mockups 
+
+## Milestone-1
+* [Scenario-and-Mockup-1](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-%E2%80%90-Scenario-and-Mockup-1)
+* [Scenario-and-Mockup-2](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-%E2%80%90-Scenario-and-Mockup-2)
+* [Scenario-and-Mockup-3](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-%E2%80%90-Scenario-and-Mockup-3)
+* [Scenario-and-Mockup-4](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-%E2%80%90-Scenario-and-Mockup-4)
+* [Scenario-and-Mockup-5](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-%E2%80%90-Scenario-and-Mockup-5)
+* [Scenario-and-Mockup-6](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-%E2%80%90-Scenario-and-Mockup-6)
