@@ -2,15 +2,14 @@
 
 <img src="https://github.com/EnesBaserr/ER-Diagram-Homework/assets/126804052/c0fe443e-1446-4b26-a65c-d1463574674f" width="500" height="300">
 
+|**Persona:**|
+|-------------|
+|**Name**: Emily Patel|
+|**Age**: 59 years old|
+|**Occupation**: Fashion Designer|
+|**Region**: Berlin, DEU|
 
 
-*Name:* Emily Patel
-
-*Age:* 59 
-
-*Occupation:* Fashion Designer  
-
-*Location:* Berlin, DEU  
 
 Experimenting with flavors and textures, she translates her creativity from the runway to the dining table, infusing her dishes with the same innovation and flair. Emily's journey from fashion to food reflects her boundless curiosity and her relentless pursuit of excellence in all aspects of her life.
 # Context
@@ -83,17 +82,15 @@ Amy plans to organize a party for her husband’s 32nd birthday at their house a
 
 
 
+|**Persona:**|
+|-------------|
+|**Name**: Emre Yılmaz|
+|**Age**: 32 years old|
+|**Occupation**: Chef|
+|**Region**: Gaziantep, Turkey|
 
 
-
-
-*Name:* Emre Yılmaz
-
-*Age:* 32
-
-*Occupation:* Chef
-
-*Location:* Gaziantep, Turkey  
+  
 
 Emre Yılmaz is a seasoned chef based in Turkey, renowned for his expertise in Anatolian cuisine. With a career spanning over two decades, Emre has honed his skills in traditional Turkish cooking, mastering the art of blending rich flavors and aromatic spices to create unforgettable dishes. As the head chef of a popular restaurant in Istanbul, Emre is passionate about preserving and promoting Turkey's culinary heritage while infusing modern twists to delight diners from around the world.
 # Context
@@ -155,7 +152,12 @@ Paride loves cooking in his spare time and has a passion for exploring different
 <img src = "https://github.com/EnesBaserr/ER-Diagram-Homework/assets/126804052/27680b7a-7220-4e99-9bf6-594d434e4366"  width="500" height="300">
 
 
-
+|**Persona:**|
+|-------------|
+|**Name**: Samantha Miller|
+|**Age**: 29 years old|
+|**Occupation**: Product Manager |
+|**Region**: Ohio, US |
 
 *Name:* Samantha Miller
 
