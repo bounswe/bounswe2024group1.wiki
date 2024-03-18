@@ -15,8 +15,9 @@
 Amy plans to organize a party for her husband’s 32nd birthday at their house and wants to make a delicious birthday cake for him. Amy aims to surprise her Bulgarian husband by attempting to prepare a traditional chocolate cake from his local cuisine and decides to search for Garash in the Semantic Information Browser (SIB) system.
 
 **User Goals:**
-
-- Amy wants to explore the Garash recipe from Bulgarian cuisine.
+- Amy wants to search for Garash.
+- Amy wants to see the profile of another user and follow her.
+- Amy aims the see the following users' posts.
 
 **Pre-conditions:**
 
@@ -24,61 +25,48 @@ Amy plans to organize a party for her husband’s 32nd birthday at their house a
 - The SIB system has other registered users.
 
 **Actions:**
-
-1. Amy wants to search a recipe in the SIB system.
-2. Amy selects the Bulgarian cuisine and applies a filter for desserts to narrow down her search.
-3. Amy searchs for "Garash cake".
-4. The SIB system displays the search results related to Garash cake within Bulgarian cuisine.
+1. Amy wants to search a dish.
+2. Amy selects Bulgarian cuisine and sweet food type filters to narrow down her search.
+3. Amy searchs for "Garash".
+4. The SIB system displays the search results related to Garash.
 5. Amy goes to Garash cake page.
-6. On the Garash cake page, Amy notices a post by another user who has previously tried the recipe.
-7. Intrigued, Amy goes the user's profile to explore more about their culinary experiences.
-8. Amy discovers that the user has shared several posts about Bulgarian cuisine, including recipes, cooking tips, and cultural insights.
-9. Impressed by the user's expertise in Bulgarian cuisine, Amy decides to follow the user to stay updated on their future culinary adventures.
-10. As a result, Amy starts seeing the user's posts in her feed.
+6. On the Garash cake page, Amy notices a post by another user who posted a recipe for that dish.
+7. Amy goes to that user's profile and follows her.
+8. As a result, Amy starts seeing the user's posts in her feed.
 
 
 **Addressed Requirements**:
+- 1.1.4.1. Users shall be able to log in with email and password.
+- 1.3.3.2  Users shall be able to search for Dishes using keywords with semantic search.
+- 1.4.1.   Users shall be able to search for Profiles or Dishes.
+- 1.4.3.1  Users shall be able to search by keywords that the system does a semantic search for.
+- 1.4.3.4  Users shall be able to further filter by Cuisine, Diet, or Food Type (e.g., baked, fried) when searching for Dishes
+- 1.3.2.1. Users shall be able to view Dish Pages and Cuisine Pages and the listed recipes in them.
+- 1.2.1    Registered Users shall have a personalized Profile Page.
+- 1.2.2.   Registered Users shall be able to upload profile pictures.
+- 1.2.3.   Registered Users shall be able to edit their profile picture and the personal information on their profile page.
+- 1.2.4.   The Profile Page shall show the followers that the User has.
+- 1.2.5.   The Profile Page shall show the follower count of the User.
+- 1.2.6.   The Profile Page shall show the Users that the Profile owner follows.
+- 1.2.7.   Profile Pages of Registered Users shall be visible to every other User.
+- 1.2.8.   The Profile Page shall show the number of recipes that the User created.
+- 1.2.9.   The Profile Page shall show the Recipes that the User has created.
+- 1.3.1.1. Registered Users shall be able to follow other Registered Users through the Profile of the other User.
+- 1.5.2.   Registered Users shall be able to choose between two sections of the Feed: Following, or Trending.
+- 1.5.4.   In the Following section, Registered Users shall be able to view Recipes from the Cuisines, Diets, and Profiles they follow in the Feed in reverse chronological order.
+- 1.6.1.   Users shall be able to view “Trending” recipes for a Dish.
 
 
+# Mockups
+</details>
+<details>
+<summary>Web </summary>
 
+</details>
 
+</details>
+<details>
+<summary>Mobile </summary>
 
-# Mockup
-1. Amy wants to search a recipe in the SIB system.
-2. Amy selects the Bulgarian cuisine and applies a filter for desserts to narrow down her search.
-3. Amy searchs for "Garash cake".
-4. The SIB system displays the search results related to Garash cake within Bulgarian cuisine.
-
-<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/67e54468-3ad1-4def-8a0c-222f87cd9afe" width="250" height="600">
- 
-
-
-
-5. Amy goes to Garash cake page.
-6. On the Garash cake page, Amy notices a post by another user who has previously tried the recipe.
-
-<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/c7bc9fb7-fbee-48cd-b0e9-f21bc8f4bfa5" width="250" height="600">
-
-
-
-
-7. Intrigued, Amy goes the user's profile to explore more about their culinary experiences.
-8. Amy discovers that the user has shared several posts about Bulgarian cuisine, including recipes, cooking tips, and cultural insights.
-
-<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/e0a8e756-59d3-46ab-a92a-99a07dabd7cb" width="250" height="600">
-
-
-
-
-9. Impressed by the user's expertise in Bulgarian cuisine, Amy decides to follow the user to stay updated on their future culinary adventures.
-
-<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/3ea3c335-a7f1-4fcb-8d9e-783b2d371335" width="250" height="600">
-
-
-
-10. As a result, Amy starts seeing the user's posts in her feed.
-
-<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/393edbb7-cd66-4456-9285-b3295f045d89" width="250" height="600">
-
-
+</details>
 
