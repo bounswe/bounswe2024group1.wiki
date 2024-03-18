@@ -17,7 +17,7 @@ Experimenting with flavors and textures, she translates her creativity from the 
 
 **Context:**
 
-Emily, an avid food enthusiast with a penchant for Asian cuisine, is planning a special dinner for her family. Inspired by her recent travels to Asia, she decides to surprise her loved ones with a homemade seafood dish reminiscent of her culinary adventures abroad. Despite being of European descent, Emilyis eager to explore the vibrant flavors of Asian seafood. She turns to the SIB system to discover authentic Asian seafood recipes that she can recreate in her own kitchen. With excitement and curiosity, Emily immerses herself in the world of Asian seafood, eager to create a memorable dining experience for her family that transcends cultural boundaries.
+Emily, an avid food enthusiast with a penchant for Korean cuisine, is planning a special dinner for her family. Inspired by her recent travels to Korea, she decides to surprise her loved ones with a homemade seafood dish reminiscent of her culinary adventures abroad. Despite being of European descent, Emilyis eager to explore the vibrant flavors of Korean Soups. She turns to the SIB system to discover authentic Korean Soup recipes that she can recreate in her own kitchen. With excitement and curiosity, Emily immerses herself in the world of Korean soup, eager to create a memorable dining experience for her family that transcends cultural boundaries.
 
 **User Goals:**
 
@@ -33,33 +33,73 @@ Emily, an avid food enthusiast with a penchant for Asian cuisine, is planning a 
 **Actions**
 
 1. Emily access the web through browser.
-2. She navigates to Korean cuisine category to explore.
-3. She decides to explore the "Seafood" category and is presented with a range of seafood dishes from different Korean cuisines.
-4. Among the options, she finds a dish that appeals to her and decides to explore it further.
+2. She filtered out the Korea as country and soup as type.
+3. She decides to explore the "Soup" category and is presented with a range of soup recipes.
+4. Among the options, she finds a dish that match with her query and decides to explore it further.
 5. She likes the dish and wishes to rate it. However, upon trying to rate the dish, a modal window appears, prompting her to log in.
 6. She is informed that she needs to be logged in to rate dishes.
 
-**Criteria**
+## Addressed Requirements
 
+* [1.3.3.2. Users shall be able to search for Dishes using keywords with semantic search.](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1332-users-shall-be-able-to-search-for-dishes-using-keywords-with-semantic-search) 
+
+* [1.4.1. Users shall be able to search for Profiles or Dishes.](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#141-users-shall-be-able-to-search-for-profiles-or-dishes)
+
+* [1.4.3.4. Users shall be able to further filter by Cuisine, Diet, or Food Type (e.g., baked, fried) when searching for Dishes](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1434-users-shall-be-able-to-further-filter-by-cuisine-diet-or-food-type-eg-baked-fried-when-searching-for-dishes)
+
+* [1.4.3.3. Users shall see information about the Dishes in the search results.](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1433-users-shall-see-information-about-the-dishes-in-the-search-results)
+
+* [1.4.3.2. Users shall see popular recipes for Dishes in the search results.](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1432-users-shall-see-popular-recipes-for-dishes-in-the-search-results)
+
+* [1.6.1. Users shall be able to view “Trending” recipes for a Dish](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#161-users-shall-be-able-to-view-trending-recipes-for-a-dish)
+
+* [1.6.4. Users shall be able to view information about the Dish such as : Refer to link for list of informations](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#164-users-shall-be-able-to-view-information-about-the-dish-such-as)
+
+* [1.4.4.2. The search results shall include the following information for each user: Refer to link for list of information](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1442-the-search-results-shall-include-the-following-information-for-each-user)
 ## Mockup
-1. Emily access the web through browser.
+1. Emily access the web through browser.She filtered out the Korea as country and soup as type thtough filter icon at top right.
 
-<img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/012fbdc5-9b58-4eb3-bee9-3e019f48c92a" width="300" height="700">
+<img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/29715882-b3e9-4a94-bb69-49b3e57605d2" width="300" height="700">
 
-2. She navigates to Korean cuisine category to explore.She decides to explore the "Seafood" category and is presented with a range of seafood dishes from different Korean cuisines. 
-<img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/423dc83e-8978-4882-8150-1d409cc1eff6" width="300" height="700">
-
-3. Among the options, she finds a dish that appeals to her and decides to explore it further.
-<img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/d6a5c641-0290-40ce-b98d-a0a99f24ca4d" width="300" height="700">
-
- 4. Emily likes the dish and wishes to rate it.
-
-<img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/466afe04-e789-41ce-9d3a-a679b809fd25" width="300" height="700">
+<img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/7e69fe81-8db5-40a3-87e5-09c8d183724e" width="900" height="800">
 
 
-5. She is informed that she needs to be logged in to rate dishes.
 
-<img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/d07dba54-670f-4aa1-8007-42259bf3b23f" width="300" height="700">
+
+
+
+2. She navigates to Korean soup category to explore. She decides to explore the _**"Guk Soup"**_ . So, she search "Guk" to reach information about it.
+
+<img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/6f517147-6907-4c4f-bd15-f942bdddecc8" width="300" height="700">
+
+<img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/806ba6ca-1616-4410-b01c-504caf11a53c" width="900" height="800">
+
+
+
+
+
+3. Among the options, she finds a dish that appeals to her and decides to explore it further.Emily likes the dish's recipe below and wishes to rate it through star icons.
+<img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/adee2dce-7279-46c9-b710-845bccc013b0" width="300" height="700">
+
+<img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/9147a747-8916-42d0-b3e2-590f2d0df503" width="900" height="800">
+
+
+
+ 4.  She is informed that she needs to be logged in to rate dishes.
+
+<img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/9f109060-765e-4175-87bd-9fd3a3ebf43f" width="300" height="700">
+
+<img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/3417b366-bd93-487e-a888-c747e756e583" width="900" height="800">
+
+
+
+
+
+
+
+
+
+
 
 
 
