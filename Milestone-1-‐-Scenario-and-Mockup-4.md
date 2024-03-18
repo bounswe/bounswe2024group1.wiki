@@ -6,25 +6,25 @@
 |--------------|
 |**Name**: Paride Sario|
 |**Age**: 28 years old|
-|**Occupation**: Photographer|
+|**Occupation**: Software Engineer|
 |**Region**: Rome, Italy|
 
 **Context:**
 
-Paride loves cooking in his spare time and has a passion for exploring different cuisines. He recently attended a cooking class to enhance his culinary skills. He maintains a Whatsapp group with friends from the cooking course where they discuss local foods and cuisines. Seeking inspiration for a delicious dinner, Paride decides to explore the Semantic Information Browser (SIB) system.
+Paride loves cooking in his spare time and has a passion for exploring different cuisines. He recently attended a cooking class to enhance his culinary skills. Paride generally logs in to the SIB System to explore new recipes. Yesterday he saw a nice recipe in his feed and added to bookmarks. Tonight, Paride checked his bookmarks and cooked himself delicious sushi rolls. 
 
 **User Goals:**
-
-- Paride wants to discover a recipe to try later for his dinner.
+- Paride aims to log in to the system.
+- Paride wants to discover a recipe.
 - He aims to save the recipe by adding it to his bookmarks.
-- Paride intends to share the bookmarks link with his friends on Whatsapp.
+- Paride intends to look at the bookmarks later.
 
 
 **Pre-conditions:**
 
 - Paride is a registered user of the SIB system.
 - The SIB system contains other registered users.
-- Paride follows one or more users in the system.
+
 
 **Actions:**
 
@@ -33,39 +33,34 @@ Paride loves cooking in his spare time and has a passion for exploring different
 3. Impressed by the recipe, Paride wants to try it later.
 4. To save the recipe for future reference, Paride selects the option to add the post to his bookmarks.
 5. Paride navigates to his bookmarks section within the SIB system to locate the saved recipe.
-6. Once he finds the recipe in his bookmarks, Paride copies the link to share it with his friends on the Whatsapp group.
-7. Paride sends the link to his friends, along with a brief message expressing his excitement to try out the recipe and inviting them to join him in exploring new culinary delights.
+
 
 **Addressed Requirements**:
-
-# Mockup
-1. Paride logs into the SIB system and checks his feed for culinary inspiration.
-2. He comes across a post featuring an enticing recipe that catches his attention.
-
-<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/8af3f319-caec-482e-bf47-18922d7657cf" width="250" height="600">
-
-
-<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/7d5c9fb1-7713-469c-a0ad-1e9c2279534c" width="250" height="600">
-
-
-
-3. Impressed by the recipe, Paride wants to try it later.
-<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/42359a60-2f1d-491c-a3bb-c9ac9b161377" width="250" height="600">
+- 1.1.4.1. Users shall be able to log in with email and password.
+- 1.3.4.1. Registered Users shall be able to bookmark Recipes.
+- 1.3.4.2. Registered Users shall be able to view their bookmarks.
+- 1.5.1.   The Feed shall be shown to a Registered User upon login.
+- 1.5.2.   Registered Users shall be able to choose between two sections of the Feed: Following, or Trending.
+- 1.5.3.   In the Trending section, Registered Users shall be able to view Trending Recipes.
+- 1.5.5.   Registered Users shall be able to go to the Recipes page from the Feed.
+- 1.8.3.1.   Registered Users shall be able to rate recipes.
+- 1.8.3.1.1. Registered Users shall rate recipes an integer in the range 1-5.
+-1.8.3.1.2.  Users shall see the Rating of a recipe.
 
 
 
-4.To save the recipe for future reference, Paride selects the option to add the post to his bookmarks.
+# Mockups
+</details>
+<details>
+<summary>Web </summary>
 
-<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/01ce7638-f76d-4132-8ffc-4dd39eae02ab" width="250" height="600">
+</details>
 
+</details>
+<details>
+<summary>Mobile </summary>
 
-
-5. Paride navigates to his bookmarks section within the SIB system to locate the saved recipe.
-6. Once he finds the recipe in his bookmarks, Paride copies the link to share it with his friends on the Whatsapp group.
-
-<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/74d5d07c-09d1-49bc-b28a-d9188875baef" width="250" height="600">
-
-
+</details>
 
 
 
