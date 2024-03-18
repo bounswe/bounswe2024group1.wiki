@@ -46,6 +46,14 @@ Emre Yılmaz's introduction to the SIB (Semantic Info Browser) recipe web app st
 
 
 ## Addressed Requirements
+* [1.1.4.1. Users shall be able to log in with email and passwor](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1141-users-shall-be-able-to-log-in-with-email-and-password)
+* [1.2.1. Registered Users shall have a personalized Profile Page.](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#121-registered-users-shall-have-a-personalized-profile-page)
+* [1.2.8. The Profile Page shall show the number of recipes that the User created.](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#128-the-profile-page-shall-show-the-number-of-recipes-that-the-user-created)
+* [1.2.9. The Profile Page shall show the Recipes that the User has created.](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#129-the-profile-page-shall-show-the-recipes-that-the-user-has-created)
+* [1.3.3.2. Users shall be able to search for Dishes using keywords with semantic search](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1332-users-shall-be-able-to-search-for-dishes-using-keywords-with-semantic-search)
+* [1.4.3.1. Users shall be able to search by keywords that the system does a semantic search for.](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1431-users-shall-be-able-to-search-by-keywords-that-the-system-does-a-semantic-search-for)
+* [1.6.3. Users shall be able to see which Cuisine a Dish belongs to.](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#163-users-shall-be-able-to-see-which-cuisine-a-dish-belongs-to)
+* [1.8.1. Recipe Creation](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#181-creation)
 
 ## Mockup
 
