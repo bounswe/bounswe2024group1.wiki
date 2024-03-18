@@ -6,11 +6,42 @@ Milestone Report
 
 ## 2. Executive Summary
 ### 2.1 Summary of project and overall status
+#### 2.1.1 Summary
+
+The "Semantic Browse for Cuisines" project is designed to discover, share, bookmark and comment on the recipes of the cuisines. In a world where the exploration of global cuisines plays a significant role in cultural exchange, our project stands as a inspiration for the people who are seeking to expand their culinary knowledge and connections. Our project's goal is to create a user-friendly platform that not only makes it easier to find diverse recipes, but also encourages a community of culinary enthusiasts excited to share their culinary experiences.
+
+The core of our project is its innovative method of compiling and displaying recipes from all around the world, making it simple for users to sort through a wide variety of cuisines. Semantic web principles are incorporated into the platform to guarantee that users can find recipes that meet their nutritional requirements, culinary interests, and dietary preferences. This innovative method goes above and beyond simply sharing recipes; it allows users to add comments, adjustments, and ratings, which expands the collective knowledge base.
+
+The main goal of "Semantic Browse for Cuisines" is to create a friendly informative, and enjoyable platform where people are able to interact together via their shared love of food and cooking, regardless of their location or cultural background.
+
+#### 2.1.2 Status
+
+To be informed about our interests and qualifications, we created wiki pages for each team member and a page about repositories that we like to suggest, so we could assign the issues more precisely. We created standardized meeting notes using the meeting notes templates, and scheduled weekly meetings. To increase the labeling system, we have researched issue labels to tag our issues and give more priority to some of them or label them. Thorough investigation of the Wikidata API and Query Service Guidelines demonstrate our dedication to careful preparation and provide a strong basis for the advancement of our project.
+
+All things considered, the "Semantic Browse for Cuisines" project is moving toward an important change in the way that culinary knowledge is shared and found on the internet. We have the opportunity to create an online platform that appreciates the diversity of international cuisines and creates strong relationships between food enthusiasts all around the world due to our clear vision.
+
+
 ### 2.2 List the status of deliverables
+
+| Deliverable | Status |
+| -------- | ------- |
+| [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements-Draft) | Completed |
+| [Research about Wikidata API](https://github.com/bounswe/bounswe2024group1/wiki/Wikidata-API-and-Wikidata-Query-Service-Guidlines) | Completed |
+| [Communication Plan](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan) | Completed |
+| [Personal Efforts](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Efforts) | Completed |
+| [Research about Git Basics](https://github.com/bounswe/bounswe2024group1/wiki/Research-%E2%80%90-Git-Basics) | Completed |
+| [Favorite Github Repositories](https://github.com/bounswe/bounswe2024group1/wiki/Team-Members'-Favorite-Github-Repositories) | Completed |
+| [Customer Questions](https://docs.google.com/document/d/1iEa6jYOI--AsjwBZnE8W5odXlWGhcet86any91ZfCG0/edit) | In Progress |
+| [Scenarios For SIB](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Scenarios-&-Mockups) | Completed |
+| [Tagging Milestones to the Issues](https://github.com/orgs/bounswe/projects/54/views/4) | Completed |
+| [Milestone Report](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-1-Report) | Completed  |
+| [Mockups for the Scenarios](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Scenarios-&-Mockups) | Completed |
+
 ### 2.3 Decisions and choices
 
 #### 2.3.1 How we choose our domain?
-some description.
+Our project's domain was chosen through two rounds of polling, which included collaboration. We first collected domain ideas from each member and then opened a poll between them, but no clear winner was found. As a result, we decided to survey the top three domains again in a more focused way. In this final round, "Cuisines" won, showing our team's general interest. This approach makes sure that everyone's opinions are taken into account, finally leading us to a domain that brings together technology with food's universal appeal.
+
 ![image](https://github.com/bounswe/bounswe2024group1/assets/62073188/97114281-356f-4682-befe-18bc5f4383d1)
 ![image](https://github.com/bounswe/bounswe2024group1/assets/62073188/ddad01d4-647f-494b-8d69-45ba28549630)
 
