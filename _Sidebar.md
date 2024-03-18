@@ -23,6 +23,8 @@
 
 ### [Milestone Scenarios & Mockups 🖌️](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Scenarios-&-Mockups)
 
+### [Elicitation Questions ❓ ](https://github.com/bounswe/bounswe2024group1/wiki/Elicitation-Questions)
+
 ### [Milestone Reports 🎯](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-Report)
 * [Milestone Report 1](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-Report)
 
