@@ -38,3 +38,4 @@
 ## Document Templates 📂
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-Template)
 - [Personal Wiki Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Wiki-Template)
+- [Personal Effort Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Effort-Template)
