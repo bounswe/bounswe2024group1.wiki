@@ -12,7 +12,7 @@ I could not participate due to not being in Istanbul
 |------------|----------|----------------|------------| 
 | Researched Web development        | Research      | 2 hour   |  2 hour        | 
 | Took the meeting notes during our 3rd meeting, then uploaded [3rd meeting notes](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-3)        | Chore      | 1.5 hour   |  1 hour        | 
-## Week 4:(06 March - 12 March)
+## Week 4: (06 March - 12 March)
 | Task       | Type     | Estimated Time | Time Taken |
 |------------|----------|----------------|------------| 
 | Did research regarding WikiData and domain suggestions for the project | Research | 1 hour | 1 hour|  
