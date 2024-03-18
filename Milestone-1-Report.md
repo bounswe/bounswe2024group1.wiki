@@ -41,7 +41,7 @@ We created our [roadmap](https://github.com/orgs/bounswe/projects/54/views/4) vi
 |---------|---------------|
 | Mehmet Efe Akça|        |
 | Aslı Gök |              |
-| Atakan Yaşar|        |
+| Atakan Yaşar| Created a rooadmap and wrote some parts of the milestone report   |
 | Boray Kasap |              |
 | Enes Başer|        |
 | Nazire Ata |              |
