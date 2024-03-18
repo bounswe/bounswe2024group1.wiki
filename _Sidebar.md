@@ -13,7 +13,7 @@
 * [Wikidata Query Service Guidlines and Resources ❓](https://github.com/bounswe/bounswe2024group1/wiki/Wikidata-API-and-Wikidata-Query-Service-Guidlines)
 ### [Communication Plan ☎️ ](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan)
 
-### Personal Efforts Pages 🌟 
+### [Personal Efforts Pages 🌟](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Efforts)
 - [Nazire Ata](https://github.com/bounswe/bounswe2024group1/wiki/Nazire's-Personal-Efforts)
 - [Enes Başer](https://github.com/bounswe/bounswe2024group1/wiki/Enes's-Personal-Efforts)
 
