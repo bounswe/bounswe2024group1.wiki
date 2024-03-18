@@ -51,6 +51,7 @@ Amy plans to organize a party for her husband’s 32nd birthday at their house a
 - 1.2.7.   Profile Pages of Registered Users shall be visible to every other User.
 - 1.2.8.   The Profile Page shall show the number of recipes that the User created.
 - 1.2.9.   The Profile Page shall show the Recipes that the User has created.
+-1.1.3.1   Users shall be able to add a short Bio of at most 200 characters, specify their gender (male, female, or neither), and add the labels for the Diet(s) they are following.
 - 1.3.1.1. Registered Users shall be able to follow other Registered Users through the Profile of the other User.
 - 1.5.2.   Registered Users shall be able to choose between two sections of the Feed: Following, or Trending.
 - 1.5.4.   In the Following section, Registered Users shall be able to view Recipes from the Cuisines, Diets, and Profiles they follow in the Feed in reverse chronological order.
