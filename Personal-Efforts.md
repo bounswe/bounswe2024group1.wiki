@@ -4,7 +4,7 @@
 * [Nazire Ata](https://github.com/bounswe/bounswe2024group1/wiki/Nazire's-Personal-Efforts)
 * [Mehmet Efe Akça]()
 * [Aslı Gök]()
-* [Çagatay Çolak]()
+* [Çagatay Çolak](https://github.com/bounswe/bounswe2024group1/wiki/%C3%87a%C4%9Fatay's-Personal-Efforts)
 * [Atakan Yaşar]()
 * [Ufuk Altınbulak]()
 * [Yiğit Memceroktay]()
