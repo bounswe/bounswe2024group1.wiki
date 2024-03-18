@@ -32,38 +32,55 @@ Emre Yılmaz's introduction to the SIB (Semantic Info Browser) recipe web app st
 
 **Actions :**
 
-1.Emre logs into system.
+1.Emre logs into system and filters country and type of food.
 
-2.Emre navigates to the "Upload Recipe" section of the system. He  chooses ingredients and service number  reflecting the preparation complexity of İçli Köfte.
+2.He  chooses the the which his recipe matches. Emre navigates to the "Upload Recipe" section of the system through ➕ . He  chooses the the which his recipe matches.
 
-3.Emre begins by entering the title "İçli Köfte".
-
-4.Emre has captured high-quality image of the İçli Köfte during various stages of preparation. He uploads these image to accompany the recipe, providing visual guidance to users who wish to recreate the dish at home.
-
-5.After meticulously reviewing the recipe content and ensuring all details are accurately captured, Emre clicks the "Save" button. The system processes the information, and the İçli Köfte recipe is now live on the restaurant's website, ready to inspire home cooks and culinary enthusiasts alike.
-
-6.In a second, Emre decides to make a few adjustments to the İçli Köfte recipe based on  his evolving culinary preferences and he accesses the editing options. Emre adds 2 more onion in ingredients field.
-
-7.Satisfied with the changes, Emre saves the updated recipe and check its profile page to be sure that recipe added successfuly.
+3.He  chooses ingredients,service size and cooking time reflecting the preparation complexity of İçli Köfte. Emre has captured high-quality image of the İçli Köfte during various stages of preparation. He uploads these image to accompany the recipe, providing visual guidance to users who wish to recreate the dish at home.
 
 
-**Criteria :**
+4.After meticulously reviewing the recipe content and ensuring all details are accurately captured, Emre clicks the "Next Step" button. The system processes the information, and Emre is ready to type recipe of the İcli Kofte and also some warnings like allergic info. Then, Emre clicks the "Save" button.
+
+
+5.Then he checks the "My Profile" page and he can see now his recipe that he just shared with community.
+
+
+## Addressed Requirements
+
 ## Mockup
 
 1.Emre logs into system.
 
-<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/74147ad2-1c9a-4447-bd8a-3ff9c21489af"  width="250" height="500">
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/74e22dc4-321b-4f90-bb87-700c1ff43616"  width="250" height="500">
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/80ccc0d3-0ba5-46f6-ac86-ce88f7f2a1f9"  width="800" height="500">
 
-2. Emre begins by entering the title "İçli Köfte". Emre has captured high-quality image of the İçli Köfte during various stages of preparation. He uploads these image to accompany the recipe, providing visual guidance to users who wish to recreate the dish at home. After meticulously reviewing the recipe content and ensuring all details are accurately captured, Emre clicks the "Save" button. The system processes the information, and the İçli Köfte recipe is now live on the restaurant's website, ready to inspire home cooks and culinary enthusiasts alike.
-<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/1845330d-c1f0-4789-a651-dfd5c73e145c"  width="250" height="500">
 
- 3.In a second, Emre decides to make a few adjustments _**(through edit icon top right )**_ to the İçli Köfte recipe based on  his evolving culinary preferences and he accesses the editing options. _**Emre adds 2 more onion in ingredients field.**_
 
-<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/bdffb5ce-7a72-4321-b1c9-0806ae88c8af"  width="250" height="500">
 
-4. Satisfied with the changes, Emre saves the updated recipe and check its profile page to be sure that recipe added successfuly.
+2.Emre filters country and type of food. After filtering , he  chooses the the which his recipe matches which is "Icli Kofte". Emre navigates to the "Upload Recipe" section of the system through ➕ button . 
 
-<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/5dca5632-35bf-4fce-b2ce-54381002088e"  width="250" height="500">
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/7582140c-772e-4d38-94d4-06c55b42a6ad"  width="250" height="500">
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/247ebd68-ba0e-40ad-8eb8-e8257e0f9610"  width="800" height="500">
 
+
+
+ 3. He  chooses ingredients,service size and cooking time reflecting the preparation complexity of İçli Köfte. Emre has captured high-quality image of the İçli Köfte during various stages of preparation. He uploads these image to accompany the recipe, providing visual guidance to users who wish to recreate the dish at home.
+
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/b144131b-d292-43e3-8cbb-3098ae40d12b"  width="250" height="500">
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/5d841b7a-ab59-4a07-9480-e319d4e052fd"  width="800" heigh="500">
+
+
+
+
+4. After meticulously reviewing the recipe content and ensuring all details are accurately captured, Emre clicks the "Next Step" button. The system processes the information, and Emre is ready to type recipe of the İcli Kofte and also some warnings like allergic info. Then, Emre clicks the "Save" button.
+
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/060098db-420b-453c-8575-29bb927d5a55"  width="250" height="500">
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/bc10fc3c-c7eb-4d13-8792-28d17de6650c"  width="800" heigh="500">
+
+5. Then he checks the "My Profile" page through "Profile" icon below and he can see now his recipe that he just shared with community.
+
+
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/a95b47dc-321a-4f0f-99e1-331f0e6ca3c7"  width="250" height="500">
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/1c60d33c-2b5c-43e5-be4e-09cbe27f16c8"  width="800" heigh="500">
 
 
