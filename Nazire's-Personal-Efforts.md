@@ -29,5 +29,5 @@
 |------------|----------|----------------|------------|
 | Wrote the [requirements](https://github.com/bounswe/bounswe2024group1/blob/main/README.md) | Documentation | 3 hours         | 4 hours    |
 | Wrote the [Meeting Notes 6](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-6) | Documentation | 30 min         | 50 min     |
-| Created the [Personal Effort Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Effort-Template) | Chore | 30 min         | 50 min     |
+| Created the [Personal Effort Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Effort-Template) | Chore | 30 min         | 10 min     |
 
