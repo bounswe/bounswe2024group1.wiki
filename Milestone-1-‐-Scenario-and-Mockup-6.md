@@ -36,26 +36,18 @@ Celine and her colleagues engage in discussions about their dinner plans during 
 **Addressed Requirements**:
 
 
-# Mockup
-1. Upon arriving home, Celine opens the SIB system on her device to begin her culinary exploration.
-2. She selects the Turkish cuisine option, applying a filter specifically for soup recipes.
+# Mockups
+</details>
+<details>
+<summary>Web </summary>
 
-<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/08af11f6-984e-4e38-9902-7292e88e00cb" width="250" height="600">
+</details>
 
+</details>
+<details>
+<summary>Mobile </summary>
 
-3. Celine searches "Yayla Soup" and goes to the page for Yayla Soup.
-4. She wants to explore the "Local Foods from the Selected Region" section.
-
-<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/fd50f01b-5a92-4da6-9ca3-3619b7b31978" width="250" height="600">
-
-
-
-5. Among the suggestions, Celine notices the "Ezogelin Soup" and decides to investigate further.
-6. She goes to the "Ezogelin Soup" page within the SIB system.
-
-<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/38da0767-446f-4f28-be9b-0f6e772f9099" width="250" height="600">
-
-
+</details>
 
 
 
