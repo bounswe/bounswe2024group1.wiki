@@ -8,9 +8,9 @@ Welcome to the CMPE352 group project repository for group 1.
 
 * The communication plan can be found in [Communication Plan](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan) 
 
-* Personal Efforts for each team member can be found in [Personal Efforts](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Efforts)
+* Personal Efforts for each team member can be found in [Personal Efforts](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Efforts).Personal efforts must be created according to the [Personal Efforts Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Effort-Template). 
 
-Personal wiki pages are created for each member of the team. They are created using the [Personal Wiki Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Wiki-Template). They are:
+Personal wiki pages are created for each member of the team. They are created using the [Personal Wiki Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Effort-Template). They are:
 
 - [Mehmet Efe Akça](https://github.com/bounswe/bounswe2024group1/wiki/Mehmet-Efe-Ak%C3%A7a)
 - [Boray Kasap](https://github.com/bounswe/bounswe2024group1/wiki/Boray-Kasap)
