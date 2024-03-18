@@ -2,7 +2,7 @@
 
 * [Enes Baser](https://github.com/bounswe/bounswe2024group1/wiki/Enes's-Personal-Efforts)
 * [Nazire Ata](https://github.com/bounswe/bounswe2024group1/wiki/Nazire's-Personal-Efforts)
-* [Mehmet Efe Akça]()
+* [Mehmet Efe Akça](https://github.com/bounswe/bounswe2024group1/wiki/Efe's-Personal-Efforts)
 * [Aslı Gök]()
 * [Çagatay Çolak](https://github.com/bounswe/bounswe2024group1/wiki/%C3%87a%C4%9Fatay's-Personal-Efforts)
 * [Atakan Yaşar]()
