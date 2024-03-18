@@ -4,9 +4,11 @@ Welcome to the CMPE352 group project repository for group 1.
 
 ## Structure
 
-All meeting notes can be found listed under [Meeting Notes](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes). New meeting notes must be created according to the [Meeting Notes Template](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-Template). 
+* All meeting notes can be found listed under [Meeting Notes](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes). New meeting notes must be created according to the [Meeting Notes Template](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-Template). 
 
-The communication plan can be found in [Communication Plan](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan) 
+* The communication plan can be found in [Communication Plan](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan) 
+
+* Personal Efforts for each team member can be found in [Personal Efforts](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Efforts)
 
 Personal wiki pages are created for each member of the team. They are created using the [Personal Wiki Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Wiki-Template). They are:
 
@@ -22,6 +24,10 @@ Personal wiki pages are created for each member of the team. They are created us
 - [Çağatay Çolak](https://github.com/bounswe/bounswe2024group1/wiki/%C3%87a%C4%9Fatay-%C3%87olak)
 
 Assignment answers can be found in [Assignments](https://github.com/bounswe/bounswe2024group1/wiki/Assignments) which serves as an index page.
+
+Any other resources can be found through sidebar.
+
+Each update will be accompanied by the uploading of a sidebar to reflect the progress made.
 
 
 
