@@ -71,7 +71,7 @@ We created our [roadmap](https://github.com/orgs/bounswe/projects/54/views/4) vi
 | Name    | Contributions |
 |---------|---------------|
 | Mehmet Efe Akça|   Drafted the first requirements doc. Wrote the requirements document (with Nazire)     |
-| Aslı Gök |              |
+| Aslı Gök | Created use case scenarios and mockup designs for Web/Mobile with Enes Başer            |
 | Atakan Yaşar| Created a rooadmap and wrote some parts of the milestone report   |
 | Boray Kasap |              |
 | Enes Başer|        |
