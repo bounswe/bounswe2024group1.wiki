@@ -13,15 +13,19 @@
 * [Wikidata Query Service Guidlines and Resources ❓](https://github.com/bounswe/bounswe2024group1/wiki/Wikidata-API-and-Wikidata-Query-Service-Guidlines)
 ### [Communication Plan ☎️ ](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan)
 
+### Personal Efforts Pages 🌟 
+- [Nazire Ata](https://github.com/bounswe/bounswe2024group1/wiki/Nazire's-Personal-Efforts)
 
-### [Researches 🌐](https://github.com/bounswe/bounswe2024group1/wiki/Researches)
-* [Research ‐ Git Basics](https://github.com/bounswe/bounswe2024group1/wiki/Research-%E2%80%90-Git-Basics)
-* [Team Members' Favorite Github Repositories](https://github.com/bounswe/bounswe2024group1/wiki/Team-Members'-Favorite-Github-Repositories)
+
 
 ### [Milestone Scenarios & Mockups 🖌️](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Scenarios-&-Mockups)
 
 ### [Milestone Reports 🎯](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-Report)
 * [Milestone Report 1](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-Report)
+
+### [Researches 🌐](https://github.com/bounswe/bounswe2024group1/wiki/Researches)
+* [Research ‐ Git Basics](https://github.com/bounswe/bounswe2024group1/wiki/Research-%E2%80%90-Git-Basics)
+* [Team Members' Favorite Github Repositories](https://github.com/bounswe/bounswe2024group1/wiki/Team-Members'-Favorite-Github-Repositories)
 
 ### Personal Pages 🌟 
 - [Mehmet Efe Akça](https://github.com/bounswe/bounswe2024group1/wiki/Mehmet-Efe-Ak%C3%A7a)
@@ -35,8 +39,6 @@
 - [Yiğit Memceroktay](https://github.com/bounswe/bounswe2024group1/wiki/Yi%C4%9Fit-Memceroktay)
 - [Çağatay Çolak](https://github.com/bounswe/bounswe2024group1/wiki/%C3%87a%C4%9Fatay-%C3%87olak)
 
-### Personal Efforts Pages 🌟 
-- [Nazire Ata](https://github.com/bounswe/bounswe2024group1/wiki/Nazire's-Personal-Efforts)
 
 ## Document Templates 📂
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-Template)
