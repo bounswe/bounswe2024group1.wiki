@@ -1,7 +1,7 @@
 ## 1. General 
 
 * Who is your target audience for this platform? Are they amateur cooks, professional chefs, food enthusiasts, or someone else?
-* **Answer**: Anyone can use the platform
+ * **Answer**: Anyone can use the platform
 
 * What kindof search functionality do you envision? Should users be able to search by ingredients, cooking time, difficulty level, or other attributes?
 * **Answer**: Users should be able to search by ingredients, dish name,  ingredients etc.
