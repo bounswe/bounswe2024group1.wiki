@@ -4,9 +4,6 @@
 
 I am a CMPE-MATH student in my 7th semester. I like to have many unrelated hobbies, especially volunteering for various organizations.
 
-
-## [Personal Efforts](https://github.com/bounswe/bounswe2024group1/wiki/Nazire's-Personal-Efforts)
-
 ## Contact Information 📞
 
 - **Email:** nazireata@gmail.com 📧
