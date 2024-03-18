@@ -45,7 +45,7 @@ Paride loves cooking in his spare time and has a passion for exploring different
 - 1.5.5.   Registered Users shall be able to go to the Recipes page from the Feed.
 - 1.8.3.1.   Registered Users shall be able to rate recipes.
 - 1.8.3.1.1. Registered Users shall rate recipes an integer in the range 1-5.
--1.8.3.1.2.  Users shall see the Rating of a recipe.
+- 1.8.3.1.2.  Users shall see the Rating of a recipe.
 
 
 
