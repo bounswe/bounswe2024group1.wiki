@@ -15,6 +15,7 @@
 
 ### Personal Efforts Pages 🌟 
 - [Nazire Ata](https://github.com/bounswe/bounswe2024group1/wiki/Nazire's-Personal-Efforts)
+- [Enes Başer](https://github.com/bounswe/bounswe2024group1/wiki/Enes's-Personal-Efforts)
 
 
 
