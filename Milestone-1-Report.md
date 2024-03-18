@@ -31,7 +31,7 @@ All things considered, the "Semantic Browse for Cuisines" project is moving towa
 | [Personal Efforts](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Efforts) | Completed |
 | [Research about Git Basics](https://github.com/bounswe/bounswe2024group1/wiki/Research-%E2%80%90-Git-Basics) | Completed |
 | [Favorite Github Repositories](https://github.com/bounswe/bounswe2024group1/wiki/Team-Members'-Favorite-Github-Repositories) | Completed |
-| [Customer Questions](https://docs.google.com/document/d/1iEa6jYOI--AsjwBZnE8W5odXlWGhcet86any91ZfCG0/edit) | In Progress |
+| [Customer Questions](https://github.com/bounswe/bounswe2024group1/wiki/Elicitation-Questions) | In Progress |
 | [Scenarios For SIB](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Scenarios-&-Mockups) | Completed |
 | [Tagging Milestones to the Issues](https://github.com/orgs/bounswe/projects/54/views/4) | Completed |
 | [Milestone Report](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-1-Report) | Completed  |
