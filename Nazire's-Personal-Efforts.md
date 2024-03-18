@@ -2,7 +2,32 @@
 
 | Task       | Type     | Estimated Time | Time Taken |
 |------------|----------|----------------|------------|
-| I had this task [link to issue](https://github.com), created a page for it [here](https://github.com)  | Research | 25 min         | 25 min     |
-| Something  | Documentation | 25 min         | 50 min     |
-| Something had to be done. I did it and put it on the [link](https://github.com)  | Chore | 2 hrs         | 25 min     |
-| Something  | Research | 25 min         | 25 min     |
+| Created a [readme](https://github.com/bounswe/bounswe2024group1/blob/main/README.md) | Chore | 30 min         | 30 min     |
+
+## Week 2: (20-27 February)
+
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| Wrote about [my favorite repo](https://github.com/bounswe/bounswe2024group1/wiki/Team-Members'-Favorite-Github-Repositories#ubernullaway) in [Team Members' Favorite Github Repositories](https://github.com/bounswe/bounswe2024group1/wiki/Team-Members'-Favorite-Github-Repositories)| Documentation | 20 min         | 30 min     |
+| Wrote the [Meeting Notes 2](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-2) | Documentation | 30 min         | 30 min     |
+
+## Week 3: (28 February-05 March)
+
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| Filled in the [git push](https://github.com/bounswe/bounswe2024group1/wiki/Research-%E2%80%90-Git-Basics#git-push) section in [Research - Git Basics](https://github.com/bounswe/bounswe2024group1/wiki/Research-%E2%80%90-Git-Basics)| Documentation | 20 min         | 30 min     |
+
+## Week 4: (06-12 March)
+
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| Research about my domain suggestion | Documentation | 10 min         | 30 min     |
+
+## Week 5: (13-19 March)
+
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| Wrote the [requirements](https://github.com/bounswe/bounswe2024group1/blob/main/README.md) | Documentation | 3 hours         | 4 hours    |
+| Wrote the [Meeting Notes 6](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-6) | Documentation | 30 min         | 50 min     |
+| Created the [Personal Effort Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Effort-Template) | Chore | 30 min         | 50 min     |
+
