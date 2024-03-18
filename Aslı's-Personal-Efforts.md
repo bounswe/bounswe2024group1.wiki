@@ -3,15 +3,14 @@
 | Task       | Type     | Estimated Time | Time Taken |
 |------------|----------|----------------|------------|   
 | Created my personal page according to the [template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Wiki-Template). Related documentation can be seen at [my personal page](https://github.com/bounswe/bounswe2024group1/wiki/Asl%C4%B1-G%C3%B6k).  | Chore | 15 mins         | 15 mins     
-| Researched repositories on GitHub and documented my favorite repository [#17](https://github.com/bounswe/bounswe2024group1/issues/17). 
- Latest version of the documentation can be found [here](https://github.com/bounswe/bounswe2024group1/wiki/Team-Members'-Favorite-Github-Repositories)| Documentation | 40 min         | 30 min     |
+| Researched repositories on GitHub and documented my favorite repository [#17](https://github.com/bounswe/bounswe2024group1/issues/17). Latest version of the documentation can be found [here](https://github.com/bounswe/bounswe2024group1/wiki/Team-Members'-Favorite-Github-Repositories).| Documentation | 40 min         | 30 min     |
 | Researched Git/Github usage | Research | 1.5 hours         | 2 hours     |
 
 ## Week 2: (20-27 February)
 | Task       | Type     | Estimated Time | Time Taken |
 |------------|----------|----------------|------------| 
-| Documented my research about the git merge command [#23](https://github.com/bounswe/bounswe2024group1/issues/23) Resulting documentation can be found [here](https://github.com/bounswe/bounswe2024group1/wiki/Research-%E2%80%90-Git-Basics) | Documentation | 45 min | 40 min|
-| Added the git usage part in my favorite repository [#17](https://github.com/bounswe/bounswe2024group1/issues/17) Latest version of the documentation can be found [here](https://github.com/bounswe/bounswe2024group1/wiki/Team-Members'-Favorite-Github-Repositories)   | Documentation | 15 mins        | 15 mins    |  
+| Documented my research about the git merge command [#23](https://github.com/bounswe/bounswe2024group1/issues/23). Resulting documentation can be found [here](https://github.com/bounswe/bounswe2024group1/wiki/Research-%E2%80%90-Git-Basics) | Documentation | 45 min | 40 min|
+| Added the git usage part in my favorite repository [#17](https://github.com/bounswe/bounswe2024group1/issues/17). Latest version of the documentation can be found [here](https://github.com/bounswe/bounswe2024group1/wiki/Team-Members'-Favorite-Github-Repositories)   | Documentation | 15 mins        | 15 mins    |  
 
 ## Week 3: (28 February-05 March)
 | Task       | Type     | Estimated Time | Time Taken |
@@ -26,8 +25,8 @@
 ## Week 5 : (13 March - 19 March)
 | Task       | Type     | Estimated Time | Time Taken |
 |------------|----------|----------------|------------| 
-| Created use case scenarios for the project with Enes Başer during online meetings via Discord [#50](https://github.com/bounswe/bounswe2024group1/issues/50) The initial drafts for the scenarios can be seen at [this page].(https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Scenarios-&-Mockups) | Chore| 1 day | 1.5 days|
-| I have created web and mobile mockups for the scenarios with Enes Başer using Figma as development tool [#55](https://github.com/bounswe/bounswe2024group1/issues/55). Mockups can bee seen under the scenarios at [this page].(https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Scenarios-&-Mockups) | Chore | 1 day | 2 days|
+| Created use case scenarios for the project with Enes Başer during online meetings via Discord [#50](https://github.com/bounswe/bounswe2024group1/issues/50). The initial drafts for the scenarios can be seen at [this page](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Scenarios-&-Mockups). | Chore| 1 day | 1.5 days|
+| I have created web and mobile mockups for the scenarios with Enes Başer using Figma as development tool [#55](https://github.com/bounswe/bounswe2024group1/issues/55). Mockups can bee seen under the scenarios at [this page](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Scenarios-&-Mockups). | Chore | 1 day | 2 days|
 
 
 
