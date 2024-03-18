@@ -70,7 +70,7 @@ We created our [roadmap](https://github.com/orgs/bounswe/projects/54/views/4) vi
 
 | Name    | Contributions |
 |---------|---------------|
-| Mehmet Efe Akça|        |
+| Mehmet Efe Akça|   Drafted the first requirements doc. Wrote the requirements document (with Nazire)     |
 | Aslı Gök |              |
 | Atakan Yaşar| Created a rooadmap and wrote some parts of the milestone report   |
 | Boray Kasap |              |
