@@ -29,6 +29,6 @@ Legend:
 | **Milestone 1 🎯**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
 | Creating project plan                                      | 🟢             | 🔵             | 🟡             | ⚪             | ⚪             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
 | Creating RAM                                      | 🟢             | 🔵             | 🟡             | ⚪             | ⚪             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
-| Creating Mock-ups                                 | ⚪             | 🟢             | 🔵             | 🟡             | ⚪             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
+| Creating Mock-ups                                 | ⚪             | 🟢             | 🔵             | 🟡             | 🟢             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
 | Writing milestone 1 report                        | ⚪             | ⚪             | 🟢             | 🔵             | 🟡             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
 
