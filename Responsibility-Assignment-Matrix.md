@@ -30,6 +30,6 @@ Legend:
 | Creating project plan                                      | 🟢             | 🔵             | 🟡             | ⚪             | ⚪             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
 | Creating RAM                                      | 🟢             | 🔵             | 🟡             | ⚪             | ⚪             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
 | Creating Mock-ups                                 | ⚪             | 🟢             | 🔵             | 🟡             | 🟢             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
-| Creating Sceneraious                                 | ⚪             | 🟢             | 🔵             | 🟡             | 🟢             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
+| Creating Sceneraious                                 | ⚪             | 🟢             | 🔵             | 🟡             | 🔵             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
 | Writing milestone 1 report                        | ⚪             | ⚪             | 🟢             | 🔵             | 🟡             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
 
