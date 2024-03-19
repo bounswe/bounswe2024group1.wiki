@@ -62,6 +62,26 @@ Amy plans to organize a party for her husband’s 32nd birthday at their house a
 </details>
 <details>
 <summary>Web </summary>
+1. Amy wants to search a dish.
+2. Amy selects Bulgarian cuisine and sweet food type filters to narrow down her search.
+3. Amy searchs for "Garash".
+4. The SIB system displays the search results related to Garash.
+
+![1](https://github.com/bounswe/bounswe2024group1/assets/101359528/fddb45d6-6e28-44ee-942a-052bdb91b7d8)
+
+5. Amy goes to Garash cake page.
+6. On the Garash cake page, Amy notices a post by another user who posted a recipe for that dish.
+![2](https://github.com/bounswe/bounswe2024group1/assets/101359528/539a0caa-da3f-4316-99cc-7641af43f7c9)
+ 
+7. Amy goes to that user's profile and follows her.
+![Profile page (1)](https://github.com/bounswe/bounswe2024group1/assets/101359528/f1f51bb0-176c-4684-b6f9-29da1e6ecb96)
+
+![Profile page (2)](https://github.com/bounswe/bounswe2024group1/assets/101359528/de1aa309-e5be-435e-a6e2-bd1a109ab8eb)
+
+8. As a result, Amy starts seeing the user's posts in her feed.
+
+![5](https://github.com/bounswe/bounswe2024group1/assets/101359528/4d9f2c18-aa6f-4ab8-95a9-50e44bdf43e2)
+
 
 </details>
 
@@ -69,5 +89,32 @@ Amy plans to organize a party for her husband’s 32nd birthday at their house a
 <details>
 <summary>Mobile </summary>
 
+1. Amy wants to search a dish.
+2. Amy selects Bulgarian cuisine and sweet food type filters to narrow down her search.
+
+<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/1749fcda-332b-405a-b10a-df40ed465824" width="250" height="600">
+
+<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/aab53ae4-1547-43e5-b124-d52282e0d994" width="250" height="600">
+
+3. Amy searchs for "Garash".
+4. The SIB system displays the search results related to Garash.
+
+<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/e2904721-88e4-4e52-a0b7-4662986a9cf7" width="250" height="600">
+
+5. Amy goes to Garash cake page.
+6. On the Garash cake page, Amy notices a post by another user who posted a recipe for that dish.
+<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/65079ac0-4cb8-471d-83d2-5d5fcb32aaf2" width="250" height="600">
+
+7. Amy goes to that user's profile and follows her.
+<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/296eb7a0-058f-4d64-a36c-d97f31e45321" width="250" height="600">
+<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/81614de9-534c-4734-abdc-399d9e46f5ff" width="250" height="600">
+
+
+8. As a result, Amy starts seeing the user's posts in her feed.
+<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/14fa3391-7329-4db7-b975-3da15abc3b78" width="250" height="600">
+
 </details>
+
+
+Prepared by Aslı Gök - 2020400189
 
