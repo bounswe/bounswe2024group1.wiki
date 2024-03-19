@@ -36,7 +36,7 @@ At the current stage of the project, we believe that the "Semantic Browse for Cu
 | [Personal Efforts](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Efforts) | Completed |
 | [Research about Git Basics](https://github.com/bounswe/bounswe2024group1/wiki/Research-%E2%80%90-Git-Basics) | Completed |
 | [Favorite Github Repositories](https://github.com/bounswe/bounswe2024group1/wiki/Team-Members'-Favorite-Github-Repositories) | Completed |
-| [Customer Questions](https://github.com/bounswe/bounswe2024group1/wiki/Elicitation-Questions) | In Progress |
+| [Customer Questions](https://github.com/bounswe/bounswe2024group1/wiki/Elicitation-Questions) | Completed |
 | [Scenarios For SIB](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Scenarios-&-Mockups) | Completed |
 | [Tagging Milestones to the Issues](https://github.com/orgs/bounswe/projects/54/views/4) | Completed |
 | [Milestone Report](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-1-Report) | Completed  |
