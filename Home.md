@@ -8,6 +8,8 @@ Welcome to the CMPE352 group project repository for group 1.
 
 * The communication plan can be found in [Communication Plan](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan) 
 
+* Milestone Report -1 📝 can be found in [here](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-Report)
+
 * Personal Efforts for each team member can be found in [Personal Efforts](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Efforts).Personal efforts must be created according to the [Personal Efforts Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Effort-Template). 
 
 Personal wiki pages are created for each member of the team. They are created using the [Personal Wiki Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Effort-Template). They are:
