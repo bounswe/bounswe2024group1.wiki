@@ -58,6 +58,7 @@ Our project's domain was chosen through two rounds of polling, which included co
 
 | Task Name | Issue | Description |
 | -------- | ------- | ------- |
+| Draft the requirements document  |  [#47](https://github.com/bounswe/bounswe2024group1/issues/47)   | A requirements document should be drafted from the idea exploration meeting's board images.  |
 | Create the requirements document  |  [#48](https://github.com/bounswe/bounswe2024group1/issues/48)   | The requirements document should be created to be reviewed by other team members.  |
 | Create Draft for Customer Questions | [#49](https://github.com/bounswe/bounswe2024group1/issues/49)   | Identify and list questions that should be clarified by the customer regarding the features and functionalities of the project. |
 | Create Scenarios For SIB | [#50](https://github.com/bounswe/bounswe2024group1/issues/50)   |  Create scenarios and mockups for SIM. The scenarios should describe specific personas and their activities in the system. The mockups are high level drawings of envisioned interactions with the system.  |
