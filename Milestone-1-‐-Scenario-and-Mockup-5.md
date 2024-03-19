@@ -1,4 +1,4 @@
-## 6th Use Case Scenario (Registered User):
+## 5th Use Case Scenario (Registered User):
 
 <img src="https://images.pexels.com/photos/20459068/pexels-photo-20459068.jpeg?cs=srgb&dl=pexels-vitaly-gariev-20459068.jpg&fm=jpg&_gl=1*17aq1zd*_ga*MTcxNjkxNDA0NS4xNzEwNTg5MzU0*_ga_8JE65Q40S6*MTcxMDYwNzUyOS40LjEuMTcxMDYwODgwMC4wLjAuMA.." width="500" height="300">
 
