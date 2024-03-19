@@ -19,6 +19,7 @@
 - [Aslı Gök](https://github.com/bounswe/bounswe2024group1/wiki/Asl%C4%B1's-Personal-Efforts)
 - [Çağatay Çolak](https://github.com/bounswe/bounswe2024group1/wiki/%C3%87a%C4%9Fatay's-Personal-Efforts)
 - [Mehmet Efe Akça](https://github.com/bounswe/bounswe2024group1/wiki/Efe's-Personal-Efforts)
+- [Yiğit Memceroktay](https://github.com/bounswe/bounswe2024group1/wiki/Yi%C4%9Fit's-Personal-Efforts)
 
 
 
