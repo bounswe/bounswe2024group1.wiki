@@ -90,7 +90,7 @@ We initiated the [timeline](https://github.com/bounswe/bounswe2024group1/issues/
 | Aslı Gök | Created use case scenarios and mockup designs for Web/Mobile with Enes Başer            |
 | Atakan Yaşar| Created a rooadmap and wrote some parts of the milestone report   |
 | Boray Kasap | Contributed to the milestone report.  |
-| Enes Başer|    Created use case scenarios and mockup designs for Web/Mobile with Aslı Gok. Compared mockups & scenarious with the requirements in case of inconsistency |
+| Enes Başer|    Created use case scenarios and mockup designs for Web/Mobile with Aslı Gok. Compared mockups & scenarious with the requirements in case of inconsistency. Researched Wikidata API and SPARQL and prepeared guidlines for learning and doc. purposes. Also for concsistency, created "Issue Guidlines Doc" |
 | Nazire Ata |              |
 | Yüksel Eren Şen| Reviewed mockup & scenarios and milestone report     |
 | Ufuk Altunbulak | Collaborated to create the roadmap and reviewed some issues.             |
