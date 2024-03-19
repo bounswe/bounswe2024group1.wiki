@@ -70,11 +70,16 @@ Our project's domain was chosen through two rounds of polling, which included co
 
 We created our [roadmap](https://github.com/orgs/bounswe/projects/54/views/4) via Github Roadmap.
 
+For Milestone 1:
 ![image](https://github.com/bounswe/bounswe2024group1/assets/62073188/2e97903d-b1d5-4262-aa20-2596b22ce739)
+
+Long Term Roadmap:
+![image](https://github.com/bounswe/bounswe2024group1/assets/62073188/74be7a3e-d10e-449c-afe8-db25f20fe931)
+
 
 ### 3.3 Project Plan
 
-We initiated the [timeline](https://github.com/bounswe/bounswe2024group1/issues/59) for the project. Sub-issues and deadlines will be determined as the projects progress.
+We initiated the [timeline](https://github.com/bounswe/bounswe2024group1/issues/59) for the project. Sub-issues and deadlines will be updated as the projects progress.
 
 ## 4. Contribution Table
 
