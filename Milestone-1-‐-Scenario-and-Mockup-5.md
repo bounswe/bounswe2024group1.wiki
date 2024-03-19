@@ -28,18 +28,34 @@ Celine and her colleagues engage in discussions about their dinner plans during 
 
 1. Upon arriving home, Celine opens the SIB system on her device to begin her culinary exploration.
 2. She selects the Turkish cuisine option, applying a filter specifically for soup recipes.
-3. Celine searches "Yayla Soup" and goes to the page for Yayla Soup.
-4. She wants to explore the "Local Foods from the Selected Region" section.
-5. Among the suggestions, Celine notices the "Ezogelin Soup" and decides to investigate further.
-6. She goes to the "Ezogelin Soup" page within the SIB system.
+3. Celine searches "Yayla Soup".
+4. Among the search results, Celine notices the "Ezogelin Soup" and decides to investigate further.
+5. She goes to the "Ezogelin Soup" page within the SIB system.
 
 **Addressed Requirements**:
-
+- 1.1.4.1. Users shall be able to log in with email and password.
+- 1.3.3.2  Users shall be able to search for Dishes using keywords with semantic search.
+- 1.4.1.   Users shall be able to search for Profiles or Dishes.
+- 1.4.3.1  Users shall be able to search by keywords that the system does a semantic search for.
+- 1.4.3.4  Users shall be able to further filter by Cuisine, Diet, or Food Type (e.g., baked, fried) when searching for Dishes
+- 1.3.2.1. Users shall be able to view Dish Pages and Cuisine Pages and the listed recipes in them.
 
 # Mockups
 </details>
 <details>
 <summary>Web </summary>
+1. Upon arriving home, Celine opens the SIB system on her device to begin her culinary exploration.
+2. She selects the Turkish cuisine option, applying a filter specifically for soup recipes.
+3. Celine searches "Yayla Soup".
+
+![1](https://github.com/bounswe/bounswe2024group1/assets/101359528/73945168-be2a-4123-972b-f5a588c838f1)
+
+4. Among the search results, Celine notices the "Ezogelin Soup" and decides to investigate further.
+5. She goes to the "Ezogelin Soup" page within the SIB system.
+![2](https://github.com/bounswe/bounswe2024group1/assets/101359528/727de5c5-fd90-4209-8e83-391f62359577)
+ 
+
+
 
 </details>
 
@@ -47,7 +63,26 @@ Celine and her colleagues engage in discussions about their dinner plans during 
 <details>
 <summary>Mobile </summary>
 
+1. Upon arriving home, Celine opens the SIB system on her device to begin her culinary exploration.
+2. She selects the Turkish cuisine option, applying a filter specifically for soup recipes.
+3. Celine searches "Yayla Soup".
+
+<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/d1a15206-6f2f-4303-b151-9343b7de611a" width="250" height="600">
+>
+
+
+<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/b5d9d234-e065-4279-8a7b-9de31ebc54ab" width="250" height="600">
+
+<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/0890b8a4-ea52-42a7-924a-a758d73d8275" width="250" height="600">
+
+4. Among the search results, Celine notices the "Ezogelin Soup" and decides to investigate further.
+5. She goes to the "Ezogelin Soup" page within the SIB system.
+
+<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/5f67919a-d276-477a-a05f-2bf54455a210" width="250" height="600">
+
+
+
 </details>
 
-
+Prepared by Aslı Gök - 2020400189
 
