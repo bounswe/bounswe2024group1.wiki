@@ -13,7 +13,7 @@ Legend:
 | Meeting 4                                         | ⚪             | 🔵             | 🟡             | 🟢             | ⚪             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
 | Meeting 5                                         | ⚪             | ⚪             | ⚪             | 🔵             | 🟢             | 🔵             | ⚪              | ⚪              | ⚪             | ⚪               |
 | Meeting 6                                         | ⚪             | ⚪             | ⚪             | ⚪             | 🔵             | 🟢             | ⚪              | ⚪              | ⚪             | ⚪               |
-| **Research and Documentation 📝**                    |                 |                |                |                |                |                |                 |                 |                |                   |
+| **Documentation 📝**                    |                 |                |                |                |                |                |                 |                 |                |                   |
 | Studying Git and GitHub                           | 🟢             | ⚪             | ⚪             | 🔵             | 🟡             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
 | Documenting the research about Git and Github     | ⚪             | 🟢             | 🔵             | 🟡             | ⚪             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
 | Creating personal Wiki page template              | ⚪             | ⚪             | 🟢             | 🔵             | 🟡             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
