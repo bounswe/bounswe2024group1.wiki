@@ -43,19 +43,19 @@ Emily, an avid food enthusiast with a penchant for Korean cuisine, is planning a
 
 * [1.3.3.2. Users shall be able to search for Dishes using keywords with semantic search.](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1332-users-shall-be-able-to-search-for-dishes-using-keywords-with-semantic-search) 
 
-* [1.4.1. Users shall be able to search for Profiles or Dishes.](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#141-users-shall-be-able-to-search-for-profiles-or-dishes)
+* [1.3.3.1. Users shall be able to search for Profiles or Dishes.](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1331-users-shall-be-able-to-search-for-profiles)
 
-* [1.4.3.4. Users shall be able to further filter by Cuisine, Diet, or Food Type (e.g., baked, fried) when searching for Dishes](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1434-users-shall-be-able-to-further-filter-by-cuisine-diet-or-food-type-eg-baked-fried-when-searching-for-dishes)
+* [1.4.2.4. Users shall be able to further filter by Cuisine, Diet, or Food Type (e.g., baked, fried) when searching for Dishes](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1424-users-shall-be-able-to-further-filter-by-cuisine-diet-or-food-type-eg-baked-fried-when-searching-for-dishes)
 
-* [1.4.3.3. Users shall see information about the Dishes in the search results.](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1433-users-shall-see-information-about-the-dishes-in-the-search-results)
+* [1.4.2.3. Users shall see information about the Dishes in the search results.](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1423-users-shall-see-information-about-the-dishes-in-the-search-results)
 
-* [1.4.3.2. Users shall see popular recipes for Dishes in the search results.](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1432-users-shall-see-popular-recipes-for-dishes-in-the-search-results)
+* [1.4.2.2. Users shall see popular recipes for Dishes in the search results.](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1422-users-shall-see-popular-recipes-for-dishes-in-the-search-results)
 
-* [1.6.1. Users shall be able to view “Trending” recipes for a Dish](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#161-users-shall-be-able-to-view-trending-recipes-for-a-dish)
+* [1.5.2. Users shall be able to view “Trending” recipes for a Dish](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1521-in-the-explore-section-users-shall-be-able-to-view-trending-recipes)
 
-* [1.6.4. Users shall be able to view information about the Dish such as : Refer to link for list of informations](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#164-users-shall-be-able-to-view-information-about-the-dish-such-as)
+* [1.6.4. Users shall be able to view information about the Dish such as; Refer to link for list of informations](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#164-users-shall-be-able-to-view-information-about-the-dish-such-as)
 
-* [1.4.4.2. The search results shall include the following information for each user: Refer to link for list of information](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1442-the-search-results-shall-include-the-following-information-for-each-user)
+* [1.4.3.2. The search results shall include the following information for each user: Refer to link for list of information](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1432-the-search-results-shall-include-the-following-information-for-each-user)
 ## Mockup
 1. Emily access the web through browser.She filtered out the Korea as country and soup as type thtough filter icon at top right.
 
