@@ -57,14 +57,12 @@ Emily, an avid food enthusiast with a penchant for Korean cuisine, is planning a
 
 * [1.4.3.2. The search results shall include the following information for each user: Refer to link for list of information](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1432-the-search-results-shall-include-the-following-information-for-each-user)
 ## Mockup
-1. Emily access the web through browser.She filtered out the Korea as country and soup as type thtough filter icon at top right.
+1. Emily access the web through browser. She filtered out the Korea as country and soup as type thtough filter icon at top right.
 
-<img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/29715882-b3e9-4a94-bb69-49b3e57605d2" width="300" height="700">
-
-<img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/7e69fe81-8db5-40a3-87e5-09c8d183724e" width="900" height="800">
+<img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/8fc6563e-a577-44bc-8dcd-78e5391d251a" width="300" height="700">
 
 
-
+<img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/717d7a77-3ce9-4ca3-b4df-42d1c73c1661" width="900" height="800">
 
 
 
@@ -72,7 +70,9 @@ Emily, an avid food enthusiast with a penchant for Korean cuisine, is planning a
 
 <img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/6f517147-6907-4c4f-bd15-f942bdddecc8" width="300" height="700">
 
-<img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/806ba6ca-1616-4410-b01c-504caf11a53c" width="900" height="800">
+<img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/d15d0e78-f2af-4be3-9195-cbe0717cea06" width="900" height="800">
+
+
 
 
 
