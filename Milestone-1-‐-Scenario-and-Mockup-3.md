@@ -65,30 +65,59 @@ Emre Yılmaz's introduction to the SIB (Semantic Info Browser) recipe web app st
 
 
 
-2.Emre filters country and type of food. After filtering , he  chooses the the which his recipe matches which is "Icli Kofte". Emre navigates to the "Upload Recipe" section of the system through ➕ button . 
-
-<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/7582140c-772e-4d38-94d4-06c55b42a6ad"  width="250" height="500">
-<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/247ebd68-ba0e-40ad-8eb8-e8257e0f9610"  width="800" height="500">
-
-
-
- 3. He  chooses ingredients,service size and cooking time reflecting the preparation complexity of İçli Köfte. Emre has captured high-quality image of the İçli Köfte during various stages of preparation. He uploads these image to accompany the recipe, providing visual guidance to users who wish to recreate the dish at home.
-
-<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/b144131b-d292-43e3-8cbb-3098ae40d12b"  width="250" height="500">
-<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/5d841b7a-ab59-4a07-9480-e319d4e052fd"  width="800" heigh="500">
+2.Emre filters cuisine and type of food. 
 
 
 
 
-4. After meticulously reviewing the recipe content and ensuring all details are accurately captured, Emre clicks the "Next Step" button. The system processes the information, and Emre is ready to type recipe of the İcli Kofte and also some warnings like allergic info. Then, Emre clicks the "Save" button.
-
-<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/060098db-420b-453c-8575-29bb927d5a55"  width="250" height="500">
-<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/bc10fc3c-c7eb-4d13-8792-28d17de6650c"  width="800" heigh="500">
-
-5. Then he checks the "My Profile" page through "Profile" icon below and he can see now his recipe that he just shared with community.
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/dd812715-11ca-4c4a-a286-6723e9af93a9"  width="250" height="500">
 
 
-<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/a95b47dc-321a-4f0f-99e1-331f0e6ca3c7"  width="250" height="500">
+
+
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/b645a208-65d4-43ef-a651-e4a4a23414d6"  width="800" height="500">
+
+3. After filtering , he  chooses the the which his recipe matches which is "Icli Kofte". Emre navigates to the "Upload Recipe" section of the system through ➕ button . 
+
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/db0a1eeb-5161-4e66-9fcf-d8cebdc91f81"  width="250" height="500">
+
+
+
+
+
+
+
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/b138af8f-381e-4b27-a758-8bcf9cf12600"  width="800" height="500">
+
+
+ 4. He  chooses ingredients,service size and cooking time reflecting the preparation complexity of İçli Köfte. Emre has captured high-quality image of the İçli Köfte during various stages of preparation. He uploads these image to accompany the recipe, providing visual guidance to users who wish to recreate the dish at home.
+
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/8c3b9546-fbda-4246-948e-4d27d55b0a21"  width="250" height="500">
+
+
+
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/4c6440ce-41e3-4e7d-815b-9acef1cc2d14"  width="800" heigh="500">
+
+
+
+
+
+
+5. After meticulously reviewing the recipe content and ensuring all details are accurately captured, Emre clicks the "Next Step" button. The system processes the information, and Emre is ready to type recipe of the İcli Kofte and also some warnings like allergic info. Then, Emre clicks the "Save" button.
+
+
+
+
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/6cbe4693-204f-4d12-b55d-75c9b12600e3"  width="250" height="500">
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/90ef04e4-3ef5-49be-9814-ecb0648a23eb"  width="800" heigh="500">
+
+6. Then he checks the "My Profile" page through "Profile" icon below and he can see now his recipe that he just shared with community.
+
+
+
+<img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/354e5de5-9e96-4d3e-88f6-07d8e109e295"  width="250" height="500">
+
+
 <img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/1c60d33c-2b5c-43e5-be4e-09cbe27f16c8"  width="800" heigh="500">
 
 
