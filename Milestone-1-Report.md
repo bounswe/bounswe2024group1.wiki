@@ -83,7 +83,7 @@ We created our [roadmap](https://github.com/orgs/bounswe/projects/54/views/4) vi
 | Enes Başer|    Created use case scenarios and mockup designs for Web/Mobile with Aslı Gok. Compared mockups & scenarious with the requirements in case of inconsistency |
 | Nazire Ata |              |
 | Yüksel Eren Şen|        |
-| Ufuk Altunbulak |              |
+| Ufuk Altunbulak | Collaborated to create the roadmap and reviewed some issues.             |
 | Çağatay Çolak|        |
 | Yiğit Memceroktay |              |
 
