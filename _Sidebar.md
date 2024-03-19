@@ -14,6 +14,12 @@
 *  [Meeting Note 2 - 24.02.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-2)
 *  [Meeting Note 1 - 18.02.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-1)
 
+# Milestone 1 🎯
+- [Milestone Scenarios & Mockups 🖌️](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Scenarios-&-Mockups)
+- [Elicitation Questions ❓ ](https://github.com/bounswe/bounswe2024group1/wiki/Elicitation-Questions)
+- [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements)
+- [Milestone Report 1](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-Report)
+
 
 ### [Personal Efforts Pages 🌟](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Efforts)
 - [Nazire Ata](https://github.com/bounswe/bounswe2024group1/wiki/Nazire's-Personal-Efforts)
@@ -25,11 +31,6 @@
 - [Ufuk Altunbulak](https://github.com/bounswe/bounswe2024group1/wiki/Ufuk-Altunbulak's-Personal-Efforts)
 
 
-# Milestone 1 🎯
-- [Milestone Scenarios & Mockups 🖌️](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Scenarios-&-Mockups)
-- [Elicitation Questions ❓ ](https://github.com/bounswe/bounswe2024group1/wiki/Elicitation-Questions)
-- [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements)
-- [Milestone Report 1](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-Report)
 
 ### [Assignments ✏️  ](https://github.com/bounswe/bounswe2024group1/wiki/Assignments)
 *  [Assignment 1](https://github.com/bounswe/bounswe2024group1/wiki/Assignment-1)
