@@ -95,7 +95,7 @@ We initiated the [timeline](https://github.com/bounswe/bounswe2024group1/issues/
 | Yüksel Eren Şen| Reviewed mockup & scenarios and milestone report     |
 | Ufuk Altunbulak | Collaborated to create the roadmap and reviewed some issues.             |
 | Çağatay Çolak | Contributed to the milestone report |
-| Yiğit Memceroktay |              |
+| Yiğit Memceroktay | Created customer elicitation questions and documented the answers during the meeting. Created responsibility assignment matrix. Reviewed the requirements.             |
 
 ## 5. Evaluation of Tools and Processes 
 ### 5.1 Evaluation of Tools
