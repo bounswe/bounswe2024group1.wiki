@@ -88,7 +88,7 @@ We initiated the [timeline](https://github.com/bounswe/bounswe2024group1/issues/
 | Nazire Ata |              |
 | Yüksel Eren Şen| Reviewed mockup & scenarios and milestone report     |
 | Ufuk Altunbulak | Collaborated to create the roadmap and reviewed some issues.             |
-| Çağatay Çolak|        |
+| Çağatay Çolak | Contributed to the milestone report |
 | Yiğit Memceroktay |              |
 
 ## 5. Evaluation of Tools and Processes 
