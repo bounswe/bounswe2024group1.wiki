@@ -6,7 +6,7 @@
 * [Aslı Gök]()
 * [Çagatay Çolak](https://github.com/bounswe/bounswe2024group1/wiki/%C3%87a%C4%9Fatay's-Personal-Efforts)
 * [Atakan Yaşar]()
-* [Ufuk Altınbulak]()
+* [Ufuk Altunbulak](https://github.com/bounswe/bounswe2024group1/wiki/Ufuk-Altunbulak's-Personal-Efforts)
 * [Yiğit Memceroktay](https://github.com/bounswe/bounswe2024group1/wiki/Yi%C4%9Fit's-Personal-Efforts)
 * [Yüksel Eren Şen]()
 * [Boray Kasap]()
