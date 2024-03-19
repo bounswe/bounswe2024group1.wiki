@@ -29,7 +29,7 @@ Legend:
 | **Milestone 1 🎯**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
 | Creating project plan                                      | ⚪             |⚪              | 🔵             | ⚪             | ⚪             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
 | Creating RAM                                      | 🔵             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪              | ⚪              | ⚪             | 🟢               |
-| Creating Mock-ups                                 |🔵              | 🟢             | ⚪             | 🟡             | 🟢             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
-| Creating Scenarios                                 | ⚪             | 🟢             | ⚪             | 🟡             | 🟢             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
+| Creating mock-ups                                 |🔵              | 🟢             | ⚪             | 🟡             | 🟢             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
+| Creating scenarios                                 | ⚪             | 🟢             | ⚪             | 🟡             | 🟢             | ⚪             | ⚪              | ⚪              | ⚪             | 🟡               |
 | Writing milestone 1 report                        | 🔵             | ⚪             | 🔵             | 🔵             | ⚪             | ⚪             | ⚪              | ⚪              | 🔵             | ⚪               |
 
