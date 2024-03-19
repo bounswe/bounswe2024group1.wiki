@@ -53,6 +53,27 @@ Paride loves cooking in his spare time and has a passion for exploring different
 </details>
 <details>
 <summary>Web </summary>
+1. Paride logs into the SIB system and checks his feed for culinary inspiration
+
+![1](https://github.com/bounswe/bounswe2024group1/assets/101359528/42e0776a-795a-4ce8-8152-777c6822abdb)
+
+
+2. He comes across a post featuring an enticing recipe that catches his attention.
+![2](https://github.com/bounswe/bounswe2024group1/assets/101359528/c18036b7-b027-4b8f-b0ee-a54688bc3143)
+3. Impressed by the recipe, Paride wants to try it later.
+
+<img width="543" alt="3" src="https://github.com/bounswe/bounswe2024group1/assets/101359528/4b70ce2d-d3d9-4b18-b507-e2ca009d4f0f">
+
+
+4. To save the recipe for future reference, Paride selects the option to add the post to his bookmarks.
+
+![4](https://github.com/bounswe/bounswe2024group1/assets/101359528/13ac59c3-385a-458b-9e23-15a339f1d3d2)
+
+5. Paride navigates to his bookmarks section within the SIB system to locate the saved recipe.
+
+![5](https://github.com/bounswe/bounswe2024group1/assets/101359528/c43fecb4-fb75-4499-a4d4-03238ca6200b)
+
+
 
 </details>
 
@@ -60,7 +81,37 @@ Paride loves cooking in his spare time and has a passion for exploring different
 <details>
 <summary>Mobile </summary>
 
+1. Paride logs into the SIB system and checks his feed for culinary inspiration
+
+<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/73d2b209-847a-4b05-8a5d-60764e587b96" width="250" height="600">
+
+
+
+2. He comes across a post featuring an enticing recipe that catches his attention.
+
+<img src= "https://github.com/bounswe/bounswe2024group1/assets/101359528/03464617-e0f1-4a01-a27c-e8a3cf4fbfa9" width="250" height="600">
+
+
+
+3. Impressed by the recipe, Paride wants to try it later.
+
+<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/b199255a-a775-4b27-b844-cd56269b6161" width="250" height="600">
+
+
+4. To save the recipe for future reference, Paride selects the option to add the post to his bookmarks.
+
+
+<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/13bc0634-2d07-4edb-9ec2-0ec1b260d48c" width="250" height="600">
+
+
+
+5. Paride navigates to his bookmarks section within the SIB system to locate the saved recipe.
+
+<img src="https://github.com/bounswe/bounswe2024group1/assets/101359528/05120db9-357d-40f6-812d-93c352336d25" width="250" height="600">
+
 </details>
+
+Prepared by Aslı Gök - 2020400189
 
 
 
