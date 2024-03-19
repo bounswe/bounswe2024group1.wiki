@@ -65,6 +65,7 @@ Our project's domain was chosen through two rounds of polling, which included co
 | Tag Milestones to the Issues |  [#51](https://github.com/bounswe/bounswe2024group1/issues/51)  | Every issue needs to be associated with a milestone.  |
 | Write Milestone Report | [#52](https://github.com/bounswe/bounswe2024group1/issues/52), [#53](https://github.com/bounswe/bounswe2024group1/issues/53), [#54](https://github.com/bounswe/bounswe2024group1/issues/54) |  Write milestone report.  |
 | Create Mockups for the Scenarios |  [#55](https://github.com/bounswe/bounswe2024group1/issues/55)  | Mockups will be created to illustrate users' actions in the SIB system according to the scenarios.   |
+| Plan a Roadmap | [#57](https://github.com/bounswe/bounswe2024group1/issues/57) | Create a roadmap outlining the strategic plan and timeline. |
 
 ### 3.2 Roadmap
 
