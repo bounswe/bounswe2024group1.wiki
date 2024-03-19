@@ -1,4 +1,10 @@
 ## [Welcome 🏡](https://github.com/bounswe/bounswe2024group1/wiki)
+
+### [Guidelines and Resources 🗺️ ](https://github.com/bounswe/bounswe2024group1/wiki/Guidlines-and-Resources)
+- [Issue Creation Guidlines ❓ ](https://github.com/bounswe/bounswe2024group1/wiki/Issue-Creation-Guidlines)
+- [Wikidata Query Service Guidlines and Resources ❓](https://github.com/bounswe/bounswe2024group1/wiki/Wikidata-API-and-Wikidata-Query-Service-Guidlines)
+- [Communication Plan ☎️ ](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan)
+
 ### [Meeting Notes 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes)
 *  [Meeting Note 6 - 16.03.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-6)
 *  [Meeting Note 5 - 12.03.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-5)
@@ -6,12 +12,7 @@
 *  [Meeting Note 3 - 02.03.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-3)
 *  [Meeting Note 2 - 24.02.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-2)
 *  [Meeting Note 1 - 18.02.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-1)
-### [Assignments ✏️  ](https://github.com/bounswe/bounswe2024group1/wiki/Assignments)
-*  [Assignment 1](https://github.com/bounswe/bounswe2024group1/wiki/Assignment-1)
-### [Guidlines and Resources 🗺️ ](https://github.com/bounswe/bounswe2024group1/wiki/Guidlines-and-Resources)
-* [Issue Creation Guidlines ❓ ](https://github.com/bounswe/bounswe2024group1/wiki/Issue-Creation-Guidlines)
-* [Wikidata Query Service Guidlines and Resources ❓](https://github.com/bounswe/bounswe2024group1/wiki/Wikidata-API-and-Wikidata-Query-Service-Guidlines)
-### [Communication Plan ☎️ ](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan)
+
 
 ### [Personal Efforts Pages 🌟](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Efforts)
 - [Nazire Ata](https://github.com/bounswe/bounswe2024group1/wiki/Nazire's-Personal-Efforts)
@@ -23,12 +24,14 @@
 - [Ufuk Altunbulak](https://github.com/bounswe/bounswe2024group1/wiki/Ufuk-Altunbulak's-Personal-Efforts)
 
 
-### [Milestone Scenarios & Mockups 🖌️](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Scenarios-&-Mockups)
+# Milestone 1 🎯
+- [Milestone Scenarios & Mockups 🖌️](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Scenarios-&-Mockups)
+- [Elicitation Questions ❓ ](https://github.com/bounswe/bounswe2024group1/wiki/Elicitation-Questions)
+- [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements)
+- [Milestone Report 1](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-Report)
 
-### [Elicitation Questions ❓ ](https://github.com/bounswe/bounswe2024group1/wiki/Elicitation-Questions)
-
-### [Milestone Reports 🎯](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-Report)
-* [Milestone Report 1](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-Report)
+### [Assignments ✏️  ](https://github.com/bounswe/bounswe2024group1/wiki/Assignments)
+*  [Assignment 1](https://github.com/bounswe/bounswe2024group1/wiki/Assignment-1)
 
 ### [Researches 🌐](https://github.com/bounswe/bounswe2024group1/wiki/Researches)
 * [Research ‐ Git Basics](https://github.com/bounswe/bounswe2024group1/wiki/Research-%E2%80%90-Git-Basics)
