@@ -43,4 +43,5 @@
 | Wrote this personal efforts page.    |       Documentation          |          30 min      | 30 min       |
 | Reviewed the [Personal Effort Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Effort-Template)
     |       Chore          |          10 min      | 10 min       |
-
+| Reviewed the mockups and put in comments for points of improvement.  |       Chore          |          30 min      | 30 min       |
+| Built a filter modal page in mockups.  |       Chore          |          15 min      | 25 min       |
