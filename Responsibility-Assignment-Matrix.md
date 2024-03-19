@@ -1,0 +1,5 @@
+| Responsibility | Mehmet Efe Akça | Aslı Gök       | Atakan Yaşar   | Boray Kasap    | Enes Başer     | Nazire Ata     | Yüksel Eren Şen | Ufuk Altunbulak | Çağatay Çolak  | Yiğit Memceroktay |
+|----------------|-----------------|----------------|----------------|----------------|----------------|----------------|-----------------|-----------------|----------------|-------------------|
+| Task 1         | 🟢 Lead         | 🔵 Contributor | 🟡 Reviewer     | None           | None           | None           | None            | None            | None           | None              |
+| Task 2         | None            | 🟢 Lead         | 🔵 Contributor | 🟡 Reviewer     | None           | None           | None            | None            | None           | None              |
+| Task 3         | None            | None           | 🟢 Lead         | 🔵 Contributor | 🟡 Reviewer     | None           | None            | None            | None           | None              |
