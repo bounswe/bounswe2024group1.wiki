@@ -80,7 +80,7 @@ We initiated the [timeline](https://github.com/bounswe/bounswe2024group1/issues/
 
 | Name    | Contributions |
 |---------|---------------|
-| Mehmet Efe Akça|   Drafted the first requirements doc. Wrote the requirements document (with Nazire)     |
+| Mehmet Efe Akça|   Researched SparQL and Wikidata. Introduced this research to the team at a meeting. Drafted the first requirements document from the idea exploration meeting's board images. Wrote the final requirements document (with Nazire). Wrote a script to convert the Google Doc to a suitable Markdown format. Cross-checked with the scenarios and mockups owners to make sure the content is on the same page. Reviewed mockups issue. Contributed to the mockups by creating a filter view for the search page.     |
 | Aslı Gök | Created use case scenarios and mockup designs for Web/Mobile with Enes Başer            |
 | Atakan Yaşar| Created a rooadmap and wrote some parts of the milestone report   |
 | Boray Kasap | Contributed to the milestone report.  |
