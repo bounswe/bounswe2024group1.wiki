@@ -21,7 +21,7 @@ Legend:
 | Studying Git and GitHub                           | 🔵             | 🔵             | 🔵             | 🔵             | 🔵             | 🔵             | ⚪              | ⚪              | 🔵             | 🔵               |
 | Documenting the research about Git and Github     | 🟢             | 🔵             | ⚪             | 🟡             | 🔵             | 🔵             | ⚪              | ⚪              | ⚪             | ⚪               |
 | Documenting favourite repository on GitHub        | 🟢             | 🔵             | ⚪             | ⚪             | 🔵             | 🔵             | 🟢              | 🔵              | 🟡             | 🟢               |
-| Organising Wiki sidebar                           | 🔵             | 🔵             | 🔵             | ⚪             | 🔵             | 🔵             | ⚪              | 🟢              | 🔵             | 🔵               |
+| Organizing Wiki sidebar                           | 🔵             | 🔵             | 🔵             | ⚪             | 🔵             | 🔵             | ⚪              | 🟢              | 🔵             | 🔵               |
 | **Requirements ✔️**                                  |                 |                |                |                |                |                |                 |                 |                |                   |
 | Documenting requirements                          | 🟢             | ⚪             | ⚪             | 🟢             | ⚪             | 🟡             | ⚪              | ⚪              | ⚪             | ⚪               |
 | Documenting elicitation questions                    | ⚪             |⚪              | ⚪             | ⚪             | ⚪             | ⚪             | ⚪              | ⚪              | 🟡             | 🟢               |
