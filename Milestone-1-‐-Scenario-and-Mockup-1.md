@@ -91,7 +91,7 @@ Emily, an avid food enthusiast with a penchant for Korean cuisine, is planning a
 
 <img src="https://github.com/bounswe/bounswe2024group1/assets/126804052/3417b366-bd93-487e-a888-c747e756e583" width="900" height="800">
 
-
+Prepared by ENES BASER 2020400141
 
 
 
