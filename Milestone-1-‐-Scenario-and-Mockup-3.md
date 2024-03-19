@@ -120,4 +120,4 @@ Emre Yılmaz's introduction to the SIB (Semantic Info Browser) recipe web app st
 
 <img src = "https://github.com/bounswe/bounswe2024group1/assets/126804052/1c60d33c-2b5c-43e5-be4e-09cbe27f16c8"  width="800" heigh="500">
 
-
+Prepared by ENES BASER 2020400141
