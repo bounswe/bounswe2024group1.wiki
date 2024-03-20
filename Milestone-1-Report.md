@@ -91,7 +91,7 @@ We initiated the [timeline](https://github.com/bounswe/bounswe2024group1/issues/
 | Atakan Yaşar| Created a rooadmap and wrote some parts of the milestone report   |
 | Boray Kasap | Contributed to the milestone report.  |
 | Enes Başer|    Created use case scenarios and mockup designs for Web/Mobile with Aslı Gok. Compared mockups & scenarious with the requirements in case of inconsistency. Researched Wikidata API and SPARQL and prepeared guidlines for learning and doc. purposes. Also for concsistency, created "Issue Guidlines Doc" |
-| Nazire Ata |              |
+| Nazire Ata | Wrote the requirements document (with Mehmet Efe). Helped organize the division of labor for Milestone Report.              |
 | Yüksel Eren Şen| Reviewed mockup & scenarios and milestone report     |
 | Ufuk Altunbulak | Collaborated to create the roadmap and reviewed some issues.             |
 | Çağatay Çolak | Contributed to the milestone report |
