@@ -31,3 +31,12 @@
 | Wrote the [Meeting Notes 6](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-6) | Documentation | 30 min         | 50 min     |
 | Created the [Personal Effort Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Effort-Template) | Chore | 30 min         | 10 min     |
 
+## Week 6: (20-26 March)
+
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| Wrote the [Meeting Notes 7](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-7) | Documentation | 30 min         | 20 min     |
+| Contributed to the research about Wikidata, Linked Data, SPARQL semantic queries, Wikidata AP | Documentation | 3 hours         | ??? min     |
+
+
+
