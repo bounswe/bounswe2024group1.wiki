@@ -23,6 +23,7 @@ I could not participate due to not being in Istanbul
 | Created questions for the customer elicitation. | Chore | 4 hours | 5 hours |
 | Participated in a meeting with a teaching assistant for the customer eliciation | Chore | 1 hour | 1 hour |
 | Created respnsiblity assignment matrix | Chore | 2 hours | 2.5 hours |
+| Reviewed the requirements | Chore | 30 min | 30 min |
 
 
 
