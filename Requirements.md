@@ -2,7 +2,7 @@
 
 - **User**: Anybody using the system via web or mobile interfaces.
 
-- **Registered User**: Users who have registered to the system or logged in through Google and whose authentication tokens have not expired.
+- **Registered User**: Users who have registered to the system and whose authentication tokens have not expired.
 
 - **Guest**: Users who aren't Registered Users.
 
