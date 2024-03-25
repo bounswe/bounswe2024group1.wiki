@@ -30,7 +30,7 @@ At the current stage of the project, we believe that the "Semantic Browse for Cu
 
 | Deliverable | Status |
 | -------- | ------- |
-| [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements-Draft) | Completed |
+| [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements) | Completed |
 | [Research about Wikidata API](https://github.com/bounswe/bounswe2024group1/wiki/Wikidata-API-and-Wikidata-Query-Service-Guidlines) | Completed |
 | [Communication Plan](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan) | Completed |
 | [Personal Efforts](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Efforts) | Completed |
