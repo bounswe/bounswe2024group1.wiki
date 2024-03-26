@@ -20,7 +20,7 @@ Legend:
 | Creating personal efforts page                    | 🔵             | 🔵             | ⚪             | ⚪             | 🔵            | 🔵             | 🔵              | 🟡              | 🔵             |  🔵               |
 | Studying Git and GitHub                           | 🔵             | 🔵             | 🔵             | 🔵             | 🔵             | 🔵             | 🔵              | ⚪              | 🔵             | 🔵               |
 | Documenting the research about Git and Github     | 🟢             | 🔵             | ⚪             | 🟡             | 🔵             | 🔵             |🔵              | ⚪              | ⚪             | ⚪               |
-| Documenting favourite repository on GitHub        | 🟢             | 🔵             | ⚪             | ⚪             | 🔵             | 🔵             | 🔵              | 🔵              | 🟡             | 🟢               |
+| Documenting favourite repository on GitHub        | 🟢             | 🔵             | ⚪             | ⚪             | 🔵             | 🔵             | 🔵              | 🔵              | 🟡             | 🔵               |
 | Organizing Wiki sidebar                           | 🔵             | 🔵             | 🔵             | ⚪             | 🔵             | 🔵             | 🔵              | 🟢              | 🔵             | 🔵               |
 | **Requirements ✔️**                                  |                 |                |                |                |                |                |                 |                 |                |                   |
 | Documenting requirements                          | 🟢             | ⚪             | ⚪             | 🟡             | ⚪             | 🟢             | ⚪              | ⚪              | ⚪             | ⚪               |
