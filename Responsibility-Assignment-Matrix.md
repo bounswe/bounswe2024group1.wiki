@@ -23,13 +23,13 @@ Legend:
 | Documenting favourite repository on GitHub        | 🟢             | 🔵             | ⚪             | ⚪             | 🔵             | 🔵             | 🔵              | 🔵              | 🟡             | 🔵               |
 | Organizing Wiki sidebar                           | 🔵             | 🔵             | 🔵             | ⚪             | 🔵             | 🔵             | 🔵              | 🟢              | 🔵             | 🔵               |
 | **Requirements ✔️**                                  |                 |                |                |                |                |                |                 |                 |                |                   |
-| Documenting requirements                          | 🟢             | ⚪             | ⚪             | 🟡             | ⚪             | 🟢             | ⚪              | ⚪              | ⚪             | ⚪               |
+| Documenting requirements                          | 🟢             | ⚪             | ⚪             | 🟡             | ⚪             | 🟢             | ⚪              | ⚪              | ⚪             | 🟡              |
 | Documenting elicitation questions                    | ⚪             |⚪              | ⚪             | ⚪             | ⚪             | 🟡             | ⚪              | ⚪              | ⚪             | 🟢               |
 | Participating in customer elicitation meeting and documenting answers     | 🔵             | 🔵             | ⚪             | 🟡             | 🟢             | 🔵             | ⚪              | ⚪              | ⚪             | 🟢               |
 | **Milestone 1 🎯**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
 | Creating project plan                                      | ⚪             |⚪              | 🔵             | ⚪             | ⚪             | ⚪             | ⚪              | ⚪              | ⚪             | ⚪               |
 | Creating RAM                                      | 🔵             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪              | ⚪              | ⚪             | 🟢               |
 | Creating mock-ups                                 |🔵              | 🟢             | ⚪             | 🟡             | 🟢             | ⚪             | 🟡               | ⚪              | ⚪             | ⚪               |
-| Creating scenarios                                 | ⚪             | 🟢             | ⚪             | 🟡             | 🟢             | ⚪             | 🟡               | ⚪              | ⚪             | 🟡               |
+| Creating scenarios                                 | ⚪             | 🟢             | ⚪             | 🟡             | 🟢             | ⚪             | 🟡               | ⚪              | ⚪             | ⚪               |
 | Writing milestone 1 report                        | 🔵             | ⚪             | 🔵             | 🔵             | ⚪             | ⚪             |🟡               | ⚪              | 🔵             | ⚪               |
 
