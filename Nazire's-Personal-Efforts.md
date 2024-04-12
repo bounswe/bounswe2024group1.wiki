@@ -41,7 +41,7 @@
 
 | Task       | Type     | Estimated Time | Time Taken |
 |------------|----------|----------------|------------|
-| Wrote the research about Wikidata, Linked Data, SPARQL semantic queries | Documentation | 3 hours         | 5 hours     |
+| Wrote the [research](https://github.com/bounswe/bounswe2024group1/wiki/Research-%E2%80%90-Domain-Analysis) about Wikidata, Linked Data, SPARQL semantic queries | Documentation | 3 hours         | 5 hours     |
 
 ## Week 8: (03-09 April)
 
