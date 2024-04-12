@@ -36,7 +36,24 @@
 | Task       | Type     | Estimated Time | Time Taken |
 |------------|----------|----------------|------------|
 | Wrote the [Meeting Notes 7](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-7) | Documentation | 30 min         | 20 min     |
-| Contributed to the research about Wikidata, Linked Data, SPARQL semantic queries, Wikidata AP | Documentation | 3 hours         | ??? min     |
+| Contributed to the research about Wikidata, Linked Data, SPARQL semantic queries, Wikidata AP | Documentation | 3 hours         | 4 hours     |
 
+## Week 7: (27 March-02 April)
 
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| Contributed to the research about Wikidata, Linked Data, SPARQL semantic queries, Wikidata AP (Ctd.) | Documentation | 3 hours         | 4 hours     |
+
+## Week 8: (03-09 April)
+
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| Wrote the [Meeting Notes 8](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-8) | Documentation | 30 min         | 50 min     |
+| Worked on UI Design | Documentation | 3 days         | ? hours     |
+
+## Week 9: (10-16 April)
+
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| Worked on UI Design (Ctd.) | Documentation | 3 days         | ? hours     |
 
