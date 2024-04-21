@@ -6,6 +6,7 @@
 - [Communication Plan ☎️ ](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan)
 
 ### [Meeting Notes 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes)
+*  [Meeting Note 8 - 21.04.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-10)
 *  [Meeting Note 8 - 04.04.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-8)
 *  [Meeting Note 7 - 23.03.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-7)
 *  [Customer Meeting Note - 18.03.2024](https://github.com/bounswe/bounswe2024group1/wiki/Customer-Meeting-Notes)
