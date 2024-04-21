@@ -1,4 +1,6 @@
 📘  **Meeting notes that will be used for every meeting**
+* [Meeting Note 10 - 21.04.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-10)
+* [Meeting Note 9 - 14.04.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-9)
 * [Meeting Note 8 - 04.04.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-8)
 * [Meeting Note 7 - 23.03.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-7)
 * [Meeting Note 6 - 16.03.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-6)
