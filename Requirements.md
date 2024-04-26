@@ -62,13 +62,13 @@
       - 1.1.4.1. Guests shall be able to log in with email and password.
     - #### 1.1.5. Blocking
 
-      - 1.1.5.1. A User shall be blocked out of their account if they fail to enter their password correctly five times. 
+      - 1.1.5.1. A Registered User shall be blocked out of their account if they fail to enter their password correctly five times. 
       - 1.1.5.2. The account shall remain blocked until Password Recovery steps are completed.
     - #### 1.1.6. Password Recovery
 
-      - 1.1.6.1. A User shall be able to create a password recovery request.
-      - 1.1.6.2. A User shall receive a password recovery email upon their request.
-      - 1.1.6.3. A User shall be able to reset their password using the password recovery email.
+      - 1.1.6.1. A Registered User shall be able to create a password recovery request.
+      - 1.1.6.2. A Registered User shall receive a password recovery email upon their request.
+      - 1.1.6.3. A Registered User shall be able to reset their password using the password recovery email.
   - ### 1.2. Profile Page
 
     - #### 1.2.1. Registered Users shall have a personalized Profile Page.
@@ -77,23 +77,23 @@
 
     - #### 1.2.3. Registered Users shall be able to edit their profile picture and the personal information on their profile page.
 
-    - #### 1.2.4. The Profile Page shall show the followers that the User has.
+    - #### 1.2.4. The Profile Page shall show the followers that the Registered User has.
 
-    - #### 1.2.5. The Profile Page shall show the follower count of the User.
+    - #### 1.2.5. The Profile Page shall show the follower count of the Registered User.
 
     - #### 1.2.6. The Profile Page shall show the Registered Users that the Profile owner follows.
 
     - #### 1.2.7. Profile Pages of Registered Users shall be visible to every other User.
 
-    - #### 1.2.8. The Profile Page shall show the number of recipes that the User created.
+    - #### 1.2.8. The Profile Page shall show the number of recipes that the Registered User created.
 
-    - #### 1.2.9. The Profile Page shall show the Recipes that the User has created.
+    - #### 1.2.9. The Profile Page shall show the Recipes that the Registered User has created.
 
   - ### 1.3. User Interaction
 
     - #### 1.3.1. Follow
 
-      - 1.3.1.1. Registered Users shall be able to follow other Registered Users through the Profile of the other User.
+      - 1.3.1.1. Registered Users shall be able to follow other Registered Users through the Profile of the other Registered User.
       - 1.3.1.2. Registered Users shall be able to follow Cuisines and Diets.
     - #### 1.3.2. Pages
 
@@ -127,7 +127,7 @@
         - 1.4.3.1.1. Username
         - 1.4.3.1.2. First name
         - 1.4.3.1.3. Last name
-      - 1.4.3.2. The search results shall include the following information for each user:
+      - 1.4.3.2. The search results shall include the following information for each Registered user:
         - 1.4.3.2.1. Username
         - 1.4.3.2.2. Profile picture
         - 1.4.3.2.3. Number of followers
@@ -263,7 +263,7 @@
 
     - #### 3.1.5. Password fields shall hide the password as it’s typed in.
 
-      - 3.1.5.1. The user may choose to make the password visible.
+      - 3.1.5.1. The User may choose to make the password visible.
     - #### 3.1.6. The database used by the system shall be in a private VPC that restricts access from the public internet.
 
   - ### 3.2. Compatibility
