@@ -5,7 +5,7 @@
 - [Issue Creation Guidlines ❓ ](https://github.com/bounswe/bounswe2024group1/wiki/Issue-Creation-Guidlines)
 - [Wikidata Query Service Guidlines and Resources ❓](https://github.com/bounswe/bounswe2024group1/wiki/Wikidata-API-and-Wikidata-Query-Service-Guidlines)
 - [Communication Plan ☎️ ](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan)
-- [UI Design](https://www.figma.com/file/xYGxMUbZWh748MBgPoJyuw/Semantic-Browse-for-Cuisines?type=design&node-id=501%3A11636&mode=design&t=E6G1msaZJm4CFc7R-1)
+- UI Design [Images](https://github.com/bounswe/bounswe2024group1/issues/64#issuecomment-2079408936), [Figma](https://www.figma.com/file/xYGxMUbZWh748MBgPoJyuw/Semantic-Browse-for-Cuisines?type=design&node-id=501%3A11636&mode=design&t=E6G1msaZJm4CFc7R-1)
 - [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements)
 
 ### [Meeting Notes 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes)
