@@ -45,21 +45,21 @@
 
       - 1.1.1.1. Guests shall be able to register with a username, email, password, name, surname, and country (required).
         - 1.1.1.1.1. The username must be unique in the system.
-        - 1.1.1.1.2. The email must be unique in the system.
-        - 1.1.1.1.3. The password must have at least 8 characters, one lowercase letter, one uppercase letter, and one digit.
-        - 1.1.1.1.4. E-mail, password, and username may consist of at most 25 characters.
+        - 1.1.1.1.2. The password must have at least 8 characters, one lowercase letter, one uppercase letter, and one digit.
+        - 1.1.1.1.3. E-mail, password, and username may consist of at most 25 characters.
     - #### 1.1.2. E-Mail Verification
 
       - 1.1.2.1. Upon registration, a Registered User shall receive a verification email.
-      - 1.1.2.2. A Registered User shall be able to verify their email through the aforementioned verification email..
-      - 1.1.2.3. The user should not be able to sign in before they verify their email through the aforementioned method.
-      - 1.1.2.4. The user should be able to resend the verification email upon trying to sign in before verification.
+      - 1.1.2.2. A Registered User shall be able to verify their email through the aforementioned verification email.
+      - 1.1.2.3. The User should not be able to sign in before they verify their email through the aforementioned method.
+      - 1.1.2.4. The Registered User should be able to resend the verification email upon trying to sign in before verification.
     - #### 1.1.3. Personal Information
 
       - 1.1.3.1. Registered Users shall be able to add a short Bio of at most 200 characters, specify their gender (male, female, or neither), and add the labels for the Diet(s) they are following.
     - #### 1.1.4. Sign In
 
       - 1.1.4.1. Guests shall be able to log in with email and password.
+      - 1.1.4.2. Registers Users shall be able to log out.
     - #### 1.1.5. Blocking
 
       - 1.1.5.1. A Registered User shall be blocked out of their account if they fail to enter their password correctly five times. 
@@ -77,11 +77,11 @@
 
     - #### 1.2.3. Registered Users shall be able to edit their profile picture and the personal information on their profile page.
 
-    - #### 1.2.4. The Profile Page shall show the followers that the Registered User has.
+    - #### 1.2.4. Users shall be able to see the followers that the Registered User has on their Profile Page.
 
     - #### 1.2.5. The Profile Page shall show the follower count of the Registered User.
 
-    - #### 1.2.6. The Profile Page shall show the Registered Users that the Profile owner follows.
+    - #### 1.2.6. TUsers shall be able to see the Registered Users that the Registered User follows on their Profile Page.
 
     - #### 1.2.7. Profile Pages of Registered Users shall be visible to every other User.
 
@@ -95,6 +95,8 @@
 
       - 1.3.1.1. Registered Users shall be able to follow other Registered Users through the Profile of the other Registered User.
       - 1.3.1.2. Registered Users shall be able to follow Cuisines and Diets.
+      - 1.3.1.3. Registered Users shall be able to unfollow other Registered Users through the Profile of the other Registered User.
+      - 1.3.1.4. Registered Users shall be able to unfollow Cuisines and Diets.
     - #### 1.3.2. Pages
 
       - 1.3.2.1. All Users shall be able to view Dish Pages and Cuisine Pages and the listed recipes in them.
@@ -119,7 +121,9 @@
 
       - 1.4.2.1. All Users shall be able to search by keywords that the system does a semantic search for.
       - 1.4.2.2. All Users shall see popular recipes for Dishes in the search results.
-      - 1.4.2.3. All Users shall see information about the Dishes in the search results.
+      - 1.4.2.3. All Users shall see information about the Dishes in the search results including:
+        - 1.4.2.3.1. A picture representing the dish
+        - 1.4.2.3.2. its description in Wikidata
       - 1.4.2.4. All Users shall be able to further filter by Cuisine, or Food Type (e.g., baked, fried) when searching for Dishes
     - #### 1.4.3. Profile Search
 
@@ -146,13 +150,14 @@
       - 1.5.2.1. In the Explore section, All Users shall be able to view “Top Rated” Recipes.
     - #### 1.5.3. Following
 
-      - 1.5.3.1. In the Following section, Registered Users shall be able to view Recipes from the Cuisines, and Profiles that they follow.
+      - 1.5.3.1. In the Following section, Registered Users shall be able to view Recipes from the Cuisines and Profiles that they follow.
       - 1.5.3.2. Registered Users shall see these Recipes in descending chronological order.
+
     - #### 1.5.4. Feed Interaction
 
       - 1.5.4.1. All Users shall be able to go to the Recipes page from the Feed.
       - 1.5.4.2. Registered Users shall be able to rate Recipes from the Feed.
-      - 1.5.4.3. All Users shall be able to bookmark Recipes from the Feed.
+      - 1.5.4.3. Registered Users shall be able to bookmark Recipes from the Feed.
       - 1.5.4.4. All Users shall be able to filter the Recipes in their Feed by food type.
   - ### 1.6. Dish Page
 
