@@ -1,10 +1,12 @@
-# Contribution Guide (WIP)
+# Contribution Guide
 
 This document outlines the guidelines for the procedure of contributing to this project. In addition to the processes, we outline several of the important points that must be considered when implementing a feature.
 
+This guide is subject to change as the team develops more efficient workflows.
+
 ## Getting Started
 
-Please check out the `README.md` file for the relevant project (under `frontend/`, `backend/`, and `mobile/`) to learn how to set up your development environment.
+Please check out the `README.md` file for the relevant project (under `frontend/`, `backend/`, and `mobile/`) to learn how to set up your development environment. In addition, the `ARCHITECTURE.md` when available contains information about the architecture of the code. `CODEOWNERS` files define who owns that directory and all of its content in terms of code ownership. For the time being, `CODEOWNERS` only consists of the leads for that section of the codebase.
 
 ## The Development Process
 
@@ -53,7 +55,6 @@ There are a couple of important points to look for when reviewing code. Here are
   - all status checks pass (i.e. all CI checks must be passing),
   - there are no unresolved discussions,
   - the lead for that team has approved the changes.
-
 
 
 ## Branch Naming
