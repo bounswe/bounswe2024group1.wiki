@@ -64,7 +64,7 @@
 | Worked on [UI Design](https://github.com/bounswe/bounswe2024group1/issues/64) (Ctd.) | Documentation | 3 days         | 15 hours     |
 | [Fix Requirements Issues from Feedback](https://github.com/bounswe/bounswe2024group1/issues/67) | Documentation | 1 hour         | 2 hours     |
 
-## Week 10: (24-30 April)
+## Week 11: (24-30 April)
 
 | Task       | Type     | Estimated Time | Time Taken |
 |------------|----------|----------------|------------|
