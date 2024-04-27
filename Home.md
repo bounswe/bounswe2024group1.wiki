@@ -4,11 +4,13 @@ Welcome to the CMPE352 group project repository for group 1.
 
 ## Structure
 
+* Please read the [Contribution Guide](https://github.com/bounswe/bounswe2024group1/wiki/Contribution-Guide) to learn more about the release and.
+
 * All meeting notes can be found listed under [Meeting Notes](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes). New meeting notes must be created according to the [Meeting Notes Template](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-Template). 
 
 * The communication plan can be found in [Communication Plan](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan) 
 
-* Milestone Report -1 📝 can be found in [here](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-Report)
+* Milestone Report - 1 📝 can be found in [here](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-Report)
 
 * Personal Efforts for each team member can be found in [Personal Efforts](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Efforts).Personal efforts must be created according to the [Personal Efforts Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Effort-Template). 
 
