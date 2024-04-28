@@ -2,6 +2,7 @@
 
 ### [Guidelines and Resources 🗺️ ](https://github.com/bounswe/bounswe2024group1/wiki/Guidlines-and-Resources)
 - [Contribution Guide](https://github.com/bounswe/bounswe2024group1/wiki/Contribution-Guide)
+- [Backend Roadmap and Resources](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Roadmap-and-Resources)
 - [Issue Creation Guidlines ❓ ](https://github.com/bounswe/bounswe2024group1/wiki/Issue-Creation-Guidlines)
 - [Wikidata Query Service Guidlines and Resources ❓](https://github.com/bounswe/bounswe2024group1/wiki/Wikidata-API-and-Wikidata-Query-Service-Guidlines)
 - [Communication Plan ☎️ ](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan)
