@@ -69,6 +69,15 @@
 | Task       | Type     | Estimated Time | Time Taken |
 |------------|----------|----------------|------------|
 | Worked on [UI Design](https://github.com/bounswe/bounswe2024group1/issues/64) (Ctd.) | Documentation | 3 days         | 15 hours     |
+| Wrote the [Meeting Notes 11](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-11) | Documentation | 3 days         | 30 min     |
+
+## Week 12: (1-7 May)
+
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| Initial research on frontend | Documentation | 1 day        | ? hours     |
+
+
 
 
 
