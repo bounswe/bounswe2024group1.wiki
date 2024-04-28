@@ -1,9 +1,8 @@
 # Requirements Specification
 
+The Requirements Changelog is available [here](https://github.com/bounswe/bounswe2024group1/wiki/Requirements-Changelog)
 
-  The Requirements Changelog is available [here](https://github.com/bounswe/bounswe2024group1/wiki/Requirements-Changelog)
-  
-  Source of truth for this requirements document is [in Google docs](https://docs.google.com/document/d/1xijjtJf520-jSeSTh4-lXop-mcpbBLBKUIADxlCxztk/edit?usp=sharing). This markdown document is generated using an Apps Script that converts the Google Doc into proper markdown.
+Source of truth for this requirements document is [in Google docs](https://docs.google.com/document/d/1xijjtJf520-jSeSTh4-lXop-mcpbBLBKUIADxlCxztk/edit?usp=sharing). This markdown document is generated using an Apps Script that converts the Google Doc into proper markdown.
 
 ## Glossary
 
@@ -59,7 +58,7 @@
     - #### 1.1.4. Sign In
 
       - 1.1.4.1. Guests shall be able to log in with email and password.
-      - 1.1.4.2. Registers Users shall be able to log out.
+      - 1.1.4.2. Registered Users shall be able to log out.
     - #### 1.1.5. Blocking
 
       - 1.1.5.1. A Registered User shall be blocked out of their account if they fail to enter their password correctly five times. 
@@ -69,6 +68,9 @@
       - 1.1.6.1. A Registered User shall be able to create a password recovery request.
       - 1.1.6.2. A Registered User shall receive a password recovery email upon their request.
       - 1.1.6.3. A Registered User shall be able to reset their password using the password recovery email.
+    - #### 1.1.7. Logout
+
+      - 1.1.7.1. Registered Users shall be able to log out from their accounts, becoming a Guest.
   - ### 1.2. Profile Page
 
     - #### 1.2.1. Registered Users shall have a personalized Profile Page.
@@ -81,7 +83,7 @@
 
     - #### 1.2.5. The Profile Page shall show the follower count of the Registered User.
 
-    - #### 1.2.6. TUsers shall be able to see the Registered Users that the Registered User follows on their Profile Page.
+    - #### 1.2.6. The Users shall be able to see the Registered Users that Registered User follows on their Profile Page.
 
     - #### 1.2.7. Profile Pages of Registered Users shall be visible to every other User.
 
@@ -95,7 +97,7 @@
 
       - 1.3.1.1. Registered Users shall be able to follow other Registered Users through the Profile of the other Registered User.
       - 1.3.1.2. Registered Users shall be able to follow Cuisines and Diets.
-      - 1.3.1.3. Registered Users shall be able to unfollow other Registered Users through the Profile of the other Registered User.
+      - 1.3.1.3. Registered Users shall be able to unfollow other Registered Users through the Profile of the other User.
       - 1.3.1.4. Registered Users shall be able to unfollow Cuisines and Diets.
     - #### 1.3.2. Pages
 
@@ -121,9 +123,9 @@
 
       - 1.4.2.1. All Users shall be able to search by keywords that the system does a semantic search for.
       - 1.4.2.2. All Users shall see popular recipes for Dishes in the search results.
-      - 1.4.2.3. All Users shall see information about the Dishes in the search results including:
+      - 1.4.2.3. All Users shall see information about the Dishes in the search results including
         - 1.4.2.3.1. A picture representing the dish
-        - 1.4.2.3.2. its description in Wikidata
+        - 1.4.2.3.2. Its description in Wikidata
       - 1.4.2.4. All Users shall be able to further filter by Cuisine, or Food Type (e.g., baked, fried) when searching for Dishes
     - #### 1.4.3. Profile Search
 
@@ -131,7 +133,7 @@
         - 1.4.3.1.1. Username
         - 1.4.3.1.2. First name
         - 1.4.3.1.3. Last name
-      - 1.4.3.2. The search results shall include the following information for each Registered user:
+      - 1.4.3.2. The search results shall include the following information for each Registered User:
         - 1.4.3.2.1. Username
         - 1.4.3.2.2. Profile picture
         - 1.4.3.2.3. Number of followers
@@ -152,7 +154,6 @@
 
       - 1.5.3.1. In the Following section, Registered Users shall be able to view Recipes from the Cuisines and Profiles that they follow.
       - 1.5.3.2. Registered Users shall see these Recipes in descending chronological order.
-
     - #### 1.5.4. Feed Interaction
 
       - 1.5.4.1. All Users shall be able to go to the Recipes page from the Feed.
@@ -198,7 +199,7 @@
         - 1.8.1.1.3. list of ingredients
         - 1.8.1.1.4. (optional) photos
         - 1.8.1.1.5. time required
-        - 1.8.1.1.6. serving size
+        - 1.8.1.1.6. number of servings
         - 1.8.1.1.7. (optional) allergens
       - 1.8.1.2. Registered Users shall be able to link a Dish with their Recipe.
     - #### 1.8.2. Deletion
@@ -208,12 +209,13 @@
 
       - 1.8.3.1. Registered Users shall be able to rate recipes.
         - 1.8.3.1.1. Registered Users shall be able to rate recipes an integer in the range 1-5.
-        - 1.8.3.1.2. All Users shall see the Rating of a recipe.
-      - 1.8.3.2. Registered Users shall be able to comment on other Recipes.
-      - 1.8.3.3. All Users shall be able to share a Recipe through the Platform’s Share feature.
-      - 1.8.3.4. All Users shall be able to see all the Registered Users that bookmarked the Recipe.
-      - 1.8.3.5. Registered Users shall be able to follow Registered Users that bookmarked the Recipe.
-      - 1.8.3.6. 
+        - 1.8.3.1.2. All Users shall be able to see the Average Rating of a recipe.
+        - 1.8.3.1.3. All Users shall be able to see the number of ratings.
+      - 1.8.3.2. All Users shall be able to copy a link to the Recipe.
+      - 1.8.3.3. All Users shall be able to see all the Registered Users that bookmarked the Recipe.
+      - 1.8.3.4. Registered Users shall be able to follow Registered Users that bookmarked the Recipe.
+      - 1.8.3.5. Registered Users shall be able to add comments for a Recipe.
+      - 1.8.3.6. Registered Users shall be able to upvote a comment
     - #### 1.8.4. Content
 
       - 1.8.4.1. All Users shall be able to see all the information for that recipe, as listed under 1.8.1.
@@ -228,6 +230,35 @@
       - 2.1.2.1. A linked data query shall be performed to link Dishes with their Cuisines.
     - #### 2.1.3. The System shall pull photos from the Wikimedia API for Dishes and Cuisines.
 
+    - #### 2.1.4. Food types are the following entities that are instances of (P31) “type of food or dish” (Q19861951):
+
+      - 2.1.4.1. cookies (Q122762245)
+      - 2.1.4.2. baked good (Q2251745)
+      - 2.1.4.3. bread (Q7802)
+      - 2.1.4.4. chicken dish (Q27994917)
+      - 2.1.4.5. dessert (Q182940)
+      - 2.1.4.6. dip (Q2046560)
+      - 2.1.4.7. drink (Q40050)
+      - 2.1.4.8. fruit dish (Q100290176)
+      - 2.1.4.9. halal food (Q8504067)
+      - 2.1.4.10. hamburger (Q6663)
+      - 2.1.4.11. kosher food (Q8576313)
+      - 2.1.4.12. meat dish (Q1427844)
+      - 2.1.4.13. noodle dish (Q98826752)
+      - 2.1.4.14. pasta dish (Q18679685)
+      - 2.1.4.15. pizza (Q177)
+      - 2.1.4.16. pork dish (Q28100020)
+      - 2.1.4.17. rice dish (Q21976260)
+      - 2.1.4.18. roll (Q115499544)
+      - 2.1.4.19. salad (Q9266)
+      - 2.1.4.20. sandwich (Q28803)
+      - 2.1.4.21. seafood (Q192935)
+      - 2.1.4.22. skewer (Q17062980)
+      - 2.1.4.23. soft drink (Q147538)
+      - 2.1.4.24. soup (Q41415)
+      - 2.1.4.25. sushi (Q46383)
+      - 2.1.4.26. vegan food (Q899696)
+      - 2.1.4.27. vegetarian cuisine (Q638022)
   - ### 2.2. Feed
 
     - #### 2.2.1. The System shall calculate Top-Rated recipes using a descending rating order with a minimum number of ratings of 10.
@@ -242,10 +273,7 @@
 
     - #### 2.4.1. Comments
 
-      - 2.4.1.1. Registered Users shall be able to add comments for a Recipe.
-      - 2.4.1.2. Registered Users shall be able to upvote a comment.
-      - 2.4.1.3. The comments for a Recipe shall be located at the bottom of the Recipe Page.
-      - 2.4.1.4. The comments for a Recipe shall be sorted in descending order from the most upvoted to the least.
+      - 2.4.1.1. The comments for a Recipe shall be sorted in descending order from the most upvoted to the least.
   - ### 2.5. Input Validation
 
     - #### 2.5.1. The System shall validate all User-provided inputs.
@@ -304,3 +332,4 @@
     - #### 3.6.1. Any usage of personal information shall comply with GDPR and KVKK.
 
     - #### 3.6.2. Users must agree to “Terms of Use” and “Privacy Policy” to complete the sign-up.
+
