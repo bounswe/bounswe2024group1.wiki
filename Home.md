@@ -4,7 +4,7 @@ Welcome to the CMPE352 group project repository for group 1.
 
 ## Structure
 
-* Please read the [Contribution Guide](https://github.com/bounswe/bounswe2024group1/wiki/Contribution-Guide) to learn more about the release and.
+* Please read the [Contribution Guide](https://github.com/bounswe/bounswe2024group1/wiki/Contribution-Guide) to learn more about release procedures and code contributions.
 
 * All meeting notes can be found listed under [Meeting Notes](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes). New meeting notes must be created according to the [Meeting Notes Template](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-Template). 
 
