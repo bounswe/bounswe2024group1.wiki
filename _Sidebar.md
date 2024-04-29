@@ -30,6 +30,9 @@
 - [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements)
 - [Milestone Report 1](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-Report)
 
+# Milestone 2 🎯
+### [Software Design Diagrams ✨ ](https://github.com/bounswe/bounswe2024group1/wiki/Software-Design-Diagrams)
+- [Use Case Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Use-Case-Diagram)
 
 ### [Personal Efforts Pages 🌟](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Efforts)
 - [Nazire Ata](https://github.com/bounswe/bounswe2024group1/wiki/Nazire's-Personal-Efforts)
