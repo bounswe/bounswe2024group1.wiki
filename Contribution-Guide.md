@@ -29,7 +29,7 @@ Here is an outline of steps of a typical code merge:
 3. Push the branch to this GitHub repository.
 4. Open a pull-request to `develop` with our PR template.
 5. Add the lead for the relevant team as a code reviewer and any other teammates you'd like.
-6. Iterate as reviews come in and merge when approved.
+6. Iterate as reviews come in and merge when approved. The merge method should be "Create a merge commit"
 
 
 > [!TIP]
