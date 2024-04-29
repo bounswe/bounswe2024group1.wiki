@@ -59,18 +59,14 @@ Source of truth for this requirements document is [in Google docs](https://docs.
 
       - 1.1.4.1. Guests shall be able to log in with email and password.
       - 1.1.4.2. Registered Users shall be able to log out.
-    - #### 1.1.5. Blocking
+    - #### 1.1.5. Password Recovery
 
-      - 1.1.5.1. A Registered User shall be blocked out of their account if they fail to enter their password correctly five times. 
-      - 1.1.5.2. The account shall remain blocked until Password Recovery steps are completed.
-    - #### 1.1.6. Password Recovery
+      - 1.1.5.1. A Registered User shall be able to create a password recovery request.
+      - 1.1.5.2. A Registered User shall receive a password recovery email upon their request.
+      - 1.1.5.3. A Registered User shall be able to reset their password using the password recovery email.
+    - #### 1.1.6. Logout
 
-      - 1.1.6.1. A Registered User shall be able to create a password recovery request.
-      - 1.1.6.2. A Registered User shall receive a password recovery email upon their request.
-      - 1.1.6.3. A Registered User shall be able to reset their password using the password recovery email.
-    - #### 1.1.7. Logout
-
-      - 1.1.7.1. Registered Users shall be able to log out from their accounts, becoming a Guest.
+      - 1.1.6.1. Registered Users shall be able to log out from their accounts, becoming a Guest.
   - ### 1.2. Profile Page
 
     - #### 1.2.1. Registered Users shall have a personalized Profile Page.
