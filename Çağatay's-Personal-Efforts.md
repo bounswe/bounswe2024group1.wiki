@@ -5,4 +5,5 @@
 | Writing [Summary part of the Milestone-1 Report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-1-Report#2-executive-summary) | Documentation | 60 min | 90 min |
 | Add my [personal effort page](https://github.com/bounswe/bounswe2024group1/wiki/%C3%87a%C4%9Fatay%27s-Personal-Efforts) to [Personal Efforts Page](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Efforts) | Documentation | 40 min | 40 min
 | Creating [Elicitation Questions Page](https://github.com/bounswe/bounswe2024group1/wiki/Elicitation-Questions) | Documentation | 15 min | 15 min
-
+| Taking the [9th](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-9) and [10th](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-10) meeting notes during the meeting, then uploaded. | Documentation | 20 min | 20 min
+| Creating [Sequence Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Sequence-Diagram) | Documentation | 5 hours | 7 hours
