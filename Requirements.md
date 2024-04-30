@@ -1,7 +1,6 @@
 # Requirements Specification
 
 The Requirements Changelog is available [here](https://github.com/bounswe/bounswe2024group1/wiki/Requirements-Changelog)
-
 Source of truth for this requirements document is [in Google docs](https://docs.google.com/document/d/1xijjtJf520-jSeSTh4-lXop-mcpbBLBKUIADxlCxztk/edit?usp=sharing). This markdown document is generated using an Apps Script that converts the Google Doc into proper markdown.
 
 ## Glossary
@@ -106,9 +105,6 @@ Source of truth for this requirements document is [in Google docs](https://docs.
 
       - 1.3.4.1. Registered Users shall be able to bookmark Recipes.
       - 1.3.4.2. Registered Users shall be able to view their bookmarks.
-    - #### 1.3.5. Blocking
-
-      - 1.3.5.1. Registered Users shall be able to block other Registered Users.
   - ### 1.4. Search
 
     - #### 1.4.1. Search Types
@@ -118,11 +114,10 @@ Source of truth for this requirements document is [in Google docs](https://docs.
     - #### 1.4.2. Dish Search
 
       - 1.4.2.1. All Users shall be able to search by keywords that the system does a semantic search for.
-      - 1.4.2.2. All Users shall see popular recipes for Dishes in the search results.
-      - 1.4.2.3. All Users shall see information about the Dishes in the search results including
-        - 1.4.2.3.1. A picture representing the dish
-        - 1.4.2.3.2. Its description in Wikidata
-      - 1.4.2.4. All Users shall be able to further filter by Cuisine, or Food Type (e.g., baked, fried) when searching for Dishes
+      - 1.4.2.2. All Users shall see information about the Dishes in the search results including
+        - 1.4.2.2.1. A picture representing the dish
+        - 1.4.2.2.2. Its description in Wikidata
+      - 1.4.2.3. All Users shall be able to further filter by Cuisine, or Food Type (e.g., baked, fried) when searching for Dishes
     - #### 1.4.3. Profile Search
 
       - 1.4.3.1. All Users shall be able to search for Registered Users by the following criteria:
@@ -224,6 +219,7 @@ Source of truth for this requirements document is [in Google docs](https://docs.
     - #### 2.1.2. The System shall periodically pull data from the WIkidata API to create Cuisine Pages for all Q1778821 instances.
 
       - 2.1.2.1. A linked data query shall be performed to link Dishes with their Cuisines.
+      - 2.1.2.2. A Dish may be linked to multiple Cuisines.
     - #### 2.1.3. The System shall pull photos from the Wikimedia API for Dishes and Cuisines.
 
     - #### 2.1.4. Food types are the following entities that are instances of (P31) “type of food or dish” (Q19861951):
