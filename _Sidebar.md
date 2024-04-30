@@ -37,6 +37,7 @@
 - [Sequence Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Sequence-Diagram)
 - [Activity Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Activitiy-Diagrams)
 - [Class Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Class-Diagram)
+### [Responsibility Assigment Matrix ☑️ ](https://github.com/bounswe/bounswe2024group1/wiki/Responsibility-Assignment-Matrix)
 ### [Personal Efforts Pages 🌟](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Efforts)
 - [Nazire Ata](https://github.com/bounswe/bounswe2024group1/wiki/Nazire's-Personal-Efforts)
 - [Enes Başer](https://github.com/bounswe/bounswe2024group1/wiki/Enes's-Personal-Efforts)
@@ -46,7 +47,7 @@
 - [Yiğit Memceroktay](https://github.com/bounswe/bounswe2024group1/wiki/Yi%C4%9Fit's-Personal-Efforts)
 - [Ufuk Altunbulak](https://github.com/bounswe/bounswe2024group1/wiki/Ufuk-Altunbulak's-Personal-Efforts)
 - [Boray Kasap](https://github.com/bounswe/bounswe2024group1/wiki/Boray's-Personal-Efforts)
-### [Responsibility Assigment Matrix ☑️ ](https://github.com/bounswe/bounswe2024group1/wiki/Responsibility-Assignment-Matrix)
+
 
 ### [Assignments ✏️  ](https://github.com/bounswe/bounswe2024group1/wiki/Assignments)
 *  [Assignment 1](https://github.com/bounswe/bounswe2024group1/wiki/Assignment-1)
