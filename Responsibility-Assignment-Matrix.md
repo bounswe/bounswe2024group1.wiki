@@ -13,6 +13,14 @@ Legend:
 | Meeting 4                                         | 🔵             | ⚪            | ⚪             | 🟢             | 🔵             | ⚪             | ⚪              | ⚪              | ⚪             |     🔵            |
 | Meeting 5                                         | 🔵             | 🔵             | 🔵             | 🔵             | 🔵             | 🔵             | ⚪              | ⚪              | 🔵             | 🔵                |
 | Meeting 6                                         | 🔵             | 🔵             | ⚪             | ⚪             | 🔵             | 🟢             | 🔵              | ⚪              | ⚪             | 🔵                |
+| Meeting 7                                         | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Meeting 8                                         | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Meeting 9                                         | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Meeting 10                                         | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Meeting 11                                         | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪                          
+| **Backend Meetings 🤝** |                 |                |                |                |                |                |                 |                 |                |                   |
+| Backend Meeting 1                                         | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Backend Meeting 2                                          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | **Documentation 📝**                    |                 |                |                |                |                |                |                 |                 |                |                   |
 | Creating personal Wiki page template              | ⚪             | ⚪             | ⚪             | 🔵             | 🟢             | ⚪             | ⚪              | ⚪              | 🔵             | ⚪               |
 | Creating personal efforts page template                    | 🟡             | ⚪             | ⚪             | ⚪             | ⚪             | 🟢             | ⚪              | ⚪              | ⚪             | ⚪               |
@@ -32,4 +40,47 @@ Legend:
 | Creating mock-ups                                 |🔵              | 🟢             | ⚪             | 🟡             | 🟢             | ⚪             | 🟡               | ⚪              | ⚪             | ⚪               |
 | Creating scenarios                                 | ⚪             | 🟢             | ⚪             | 🟡             | 🟢             | ⚪             | 🟡               | ⚪              | ⚪             | ⚪               |
 | Writing milestone 1 report                        | 🔵             | ⚪             | 🔵             | 🔵             | ⚪             | ⚪             |🟡               | ⚪              | 🔵             | ⚪               |
+| **Milestone 2 🎯**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
+| Updating Requirements                                         | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| API Specification                                         | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| **Software Design Diagrams✨**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
+| Creating class diagram                                          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Creating use case diagram                                          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Creating sequence diagrams                                          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Creating activity diagrams                                          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| **Implementation 🧩**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
+| **Back-end**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
+| Backend Configuration                                         | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Implementing User Authentication and Authorization                                         | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Implementing Wikidata API Request  Functions            | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Implementing Search          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| **Front-end**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
+| Frontend Configuration            | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Implementing Sign up and Login Pages            | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Implementing  Search Page            | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| **Mobile**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
+| Mobile Configuration            | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Implementing the Design for User Authentication Page           | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Implementing the Design for Search Page           | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| **UI Design**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
+| Creating Icons           | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Creating Pages           | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| **Dockerization and Deployment 🏆**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
+| Dockerizing Backend           | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Dockerizing Fronted          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Unifing Dockerization          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Deployment via DigitalOcean          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| **Guides 📜**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
+| Writing Contribution Guide          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Writing Backend Roadmap and Resources document          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Writing Readme.md for Backend           | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+
+
+
+
+
+
+
+
+
 
