@@ -68,12 +68,12 @@ Legend:
 | **Dockerization and Deployment 🏆**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
 | Dockerizing Backend           | ⚪             | ⚪              | ⚪              | ⚪             | 🔵             | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | Dockerizing Fronted          | 🟢             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
-| Unifing Dockerization          | ⚪             | ⚪              | ⚪              | ⚪             | 🟡             | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
-| Deployment via DigitalOcean          | ⚪             | ⚪              | ⚪              | ⚪             | 🔵              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Unifing Dockerization          | 🟢             | ⚪              | ⚪              | ⚪             | 🟡             | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Deployment via DigitalOcean          | 🟢             | ⚪              | ⚪              | ⚪             | 🔵              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | **Guides 📜**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
-| Writing Contribution Guide          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Writing Contribution Guide          | 🟢             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | Writing Backend Roadmap and Resources document          | ⚪             | ⚪              | ⚪              | ⚪             | 🔵              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
-| Writing Readme.md for Backend           | ⚪             | ⚪              | ⚪              | ⚪             | 🔵              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Writing Readme.md for Backend           | 🟢             | ⚪              | ⚪              | ⚪             | 🔵              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 
 
 
