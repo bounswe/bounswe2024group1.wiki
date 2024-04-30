@@ -42,7 +42,7 @@ Legend:
 | Writing milestone 1 report                        | 🔵             | ⚪             | 🔵             | 🔵             | ⚪             | ⚪             |🟡               | ⚪              | 🔵             | ⚪               |
 | **Milestone 2 🎯**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
 | Updating Requirements                                         | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | 🔵             | ⚪               |
-| API Specification                                         | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| API Specification                                         | ⚪             | ⚪              | ⚪              | ⚪             | 🟡              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | **Software Design Diagrams✨**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
 | Creating class diagram                                          | ⚪             | ⚪              | ⚪              | ⚪             | 🟢                | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | Creating use case diagram                                          | ⚪             | 🟢              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
@@ -56,7 +56,7 @@ Legend:
 | Implementing Search          | ⚪             | ⚪              | ⚪              | ⚪             | 🟢              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | **Front-end**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
 | Frontend Configuration            | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
-| Implementing Sign up and Login Pages            | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Implementing Sign up and Login Pages            | ⚪             | ⚪              | ⚪              | ⚪             | 🟡              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | Implementing  Search Page            | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | **Mobile**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
 | Mobile Configuration            | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | 🟢               |
@@ -68,7 +68,7 @@ Legend:
 | **Dockerization and Deployment 🏆**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
 | Dockerizing Backend           | ⚪             | ⚪              | ⚪              | ⚪             | 🔵             | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | Dockerizing Fronted          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
-| Unifing Dockerization          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Unifing Dockerization          | ⚪             | ⚪              | ⚪              | ⚪             | 🟡             | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | Deployment via DigitalOcean          | ⚪             | ⚪              | ⚪              | ⚪             | 🔵              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | **Guides 📜**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
 | Writing Contribution Guide          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
