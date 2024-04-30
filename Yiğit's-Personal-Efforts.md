@@ -25,5 +25,45 @@ I could not participate due to not being in Istanbul
 | Created respnsiblity assignment matrix | Chore | 2 hours | 2.5 hours |
 | Reviewed the requirements | Chore | 30 min | 30 min |
 
+## Week 6 : (20 March - 27 March)
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------| 
+
+## Week 7 : (20 March - 27 March)
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------| 
+|Research on frontend development|Documentation|6 hours|6 hours| 
+
+
+## Week 8 : (20 March - 27 March)
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------| 
+
+## Week 9 : (20 March - 27 March)
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------| 
+
+
+## Week 10 : (20 March - 27 March)
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------| 
+|Studied React Native|Documentation|12 hours|12 hours| 
+
+## Week 11 : (20 March - 27 March)
+| Task       | Type     | Estimated Time | Time Taken |
+|Draw Activity Diagrams|Chore|1.5 day|1 day| 
+
+
+## Week 12 : (20 March - 27 March)
+| Task       | Type     | Estimated Time | Time Taken |
+|Research on Expo|Documentation|3 hours|3 hours| 
+|Mobile App Configuration|Chore|6 hours|6 hours| 
+
+## Week 12 : (27  - 30 Feb)
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------| 
+|Implement the design for the moible|Chore|2 days|2 days| 
+
+
 
 
