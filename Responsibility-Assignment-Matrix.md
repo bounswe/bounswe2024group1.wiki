@@ -44,16 +44,16 @@ Legend:
 | Updating Requirements                                         | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | 🔵             | ⚪               |
 | API Specification                                         | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | **Software Design Diagrams✨**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
-| Creating class diagram                                          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Creating class diagram                                          | ⚪             | ⚪              | ⚪              | ⚪             | 🟢                | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | Creating use case diagram                                          | ⚪             | 🟢              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | Creating sequence diagrams                                          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | 🔵             | ⚪               |
 | Creating activity diagrams                                          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | **Implementation 🧩**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
 | **Back-end**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
-| Backend Configuration                                         | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
-| Implementing User Authentication and Authorization                                         | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
-| Implementing Wikidata API Request  Functions            | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
-| Implementing Search          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Backend Configuration                                         | ⚪             | ⚪              | ⚪              | ⚪             | 🟢                | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Implementing User Authentication and Authorization                                         | ⚪             | ⚪              | ⚪              | ⚪             | 🟢               | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Implementing Wikidata API Request  Functions            | ⚪             | ⚪              | ⚪              | ⚪             | 🔵               | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Implementing Search          | ⚪             | ⚪              | ⚪              | ⚪             | 🟢              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | **Front-end**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
 | Frontend Configuration            | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | Implementing Sign up and Login Pages            | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
@@ -66,14 +66,14 @@ Legend:
 | Creating Icons           | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | Creating Pages           | ⚪             | 🟡              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | **Dockerization and Deployment 🏆**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
-| Dockerizing Backend           | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Dockerizing Backend           | ⚪             | ⚪              | ⚪              | ⚪             | 🔵             | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | Dockerizing Fronted          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | Unifing Dockerization          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
-| Deployment via DigitalOcean          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Deployment via DigitalOcean          | ⚪             | ⚪              | ⚪              | ⚪             | 🔵              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 | **Guides 📜**                                   |                 |                |                |                |                |                |                 |                 |                |                   |
 | Writing Contribution Guide          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
-| Writing Backend Roadmap and Resources document          | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
-| Writing Readme.md for Backend           | ⚪             | ⚪              | ⚪              | ⚪             | ⚪              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Writing Backend Roadmap and Resources document          | ⚪             | ⚪              | ⚪              | ⚪             | 🔵              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
+| Writing Readme.md for Backend           | ⚪             | ⚪              | ⚪              | ⚪             | 🔵              | ⚪              | ⚪               | ⚪              | ⚪             | ⚪               |
 
 
 
