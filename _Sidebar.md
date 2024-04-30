@@ -43,7 +43,7 @@
 - [Mehmet Efe Akça](https://github.com/bounswe/bounswe2024group1/wiki/Efe's-Personal-Efforts)
 - [Yiğit Memceroktay](https://github.com/bounswe/bounswe2024group1/wiki/Yi%C4%9Fit's-Personal-Efforts)
 - [Ufuk Altunbulak](https://github.com/bounswe/bounswe2024group1/wiki/Ufuk-Altunbulak's-Personal-Efforts)
-
+- [Boray Kasap](https://github.com/bounswe/bounswe2024group1/wiki/Boray's-Personal-Efforts)
 ### [Responsibility Assigment Matrix ☑️ ](https://github.com/bounswe/bounswe2024group1/wiki/Responsibility-Assignment-Matrix)
 
 ### [Assignments ✏️  ](https://github.com/bounswe/bounswe2024group1/wiki/Assignments)
