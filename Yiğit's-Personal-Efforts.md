@@ -51,11 +51,13 @@ I could not participate due to not being in Istanbul
 
 ## Week 11 : (20 March - 27 March)
 | Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
 |Draw Activity Diagrams|Chore|1.5 day|1 day| 
 
 
 ## Week 12 : (20 March - 27 March)
 | Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
 |Research on Expo|Documentation|3 hours|3 hours| 
 |Mobile App Configuration|Chore|6 hours|6 hours| 
 
