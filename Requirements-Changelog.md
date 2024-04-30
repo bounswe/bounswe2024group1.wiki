@@ -1,5 +1,11 @@
 # Requirements Changelog
 ## Revisions (reverse chronological)
+### Revision (2024-04-30)
+- Added
+  - That Dishes may be linked to multiple Cuisines
+- Removed
+  - Users blocking each other
+  - Ambiguous reference to popular recipes in dish search results
 
 ### Revision (2024-04-26)
 - Added
