@@ -31,12 +31,10 @@ A third-year Computer Engineering student specialized in Algorithms.
 ## Work Done
 ### First Week/Assignment 1
 
-- Designed issue and pull request templates. 
-- Opened pull request for [feature/templates](https://github.com/bounswe/bounswe2024group1/tree/feature/templates) branch.
-- (3 hours)
-
-### Week 2
-- Did research for track issue template.
+- Designed issue templates, pull request templates, and track issue templates.
 - Created [personal wiki page](https://github.com/bounswe/bounswe2024group1/wiki/Atakan-Ya%C5%9Far).
 - Added favorite repository to [wiki](https://github.com/bounswe/bounswe2024group1/wiki/Team-Members'-Favorite-Github-Repositories#microsoftvscode-visual-studio-code). 
-- (3 hours)
+- Managed [Project Roadmap](https://github.com/orgs/bounswe/projects/54/views/4).
+- As a part of the backend team, discussed about backend implementations, tried to solve bugs with Enes Başer.
+- Contributed and reviewed class diagram.
+- Set up [Github Action](https://github.com/bounswe/bounswe2024group1/tree/devops/feature/119-backend-github-actions) workflows to automate the build
