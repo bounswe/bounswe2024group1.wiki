@@ -15,15 +15,15 @@ In the current stage, we are in the implementation phase of the project lifecycl
 
 In the implementation phase, the web and mobile application with user authentication and authorization (including register, login/out) and search functionalities have been implemented, dockerized and deployed. The links for the released repository, the deployed application are available below in the deliverables list.
 
-- Link to the Release Tag for the application 🔗: https://github.com/bounswe/bounswe2024group1/releases/tag/Group1-Practice-App-Release-v0.1
- 
+- Link to the Release Tag for the Application 🔗: https://github.com/bounswe/bounswe2024group1/releases/tag/Group1-Practice-App-Release-v0.1
+- Link to the Deployed Application 🔗 : https://semantic-cuisine-wh4f2.ondigitalocean.app/
 
 ### 1.2 List the status of deliverables
 
 | Deliverable | Status |
 | -------- | ------- |
-| [Github Repository]() | Completed ✔️|
-| [Deployed Application]() | Completed ✔️|
+| [Github Repository](https://github.com/bounswe/bounswe2024group1/releases/tag/Group1-Practice-App-Release-v0.1) | Completed ✔️|
+| [Deployed Application](https://semantic-cuisine-wh4f2.ondigitalocean.app/) | Completed ✔️|
 | [Class Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Class-Diagram) | Completed ✔️ |
 | [Use Case Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Use-Case-Diagram) | Completed ✔️|
 | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Sequence-Diagram) | Completed ✔️|
