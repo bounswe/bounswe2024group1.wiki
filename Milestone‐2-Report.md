@@ -101,7 +101,6 @@ As one of the authors of the Requirements, I've [worked on the Class Diagrams wi
 
 #### SDLC - Contribution Guide
 
-The software development lifecycle of a project has a big impact on the efficiency of engineers. Code reviews are a powerful tool for building a shared understanding of the codebase and ensuring that the codebase is of high quality.
 
 I've [written the contribution guide for the project](https://github.com/bounswe/bounswe2024group1/issues/70). I've included information about the project's architecture, the development environment, the coding style, and the process of submitting a pull request. It is available [here](https://github.com/bounswe/bounswe2024group1/wiki/Contribution-Guide)
 
