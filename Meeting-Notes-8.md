@@ -24,11 +24,11 @@
     2. Estimated Effort: 4 days
     3. Objects to be designed: User, Dish, Cuisine, Recipe, Food Type, Rating
 2. Use Case
-    1. Assignees: Boray
+    1. Assignees: Asli
     2. Estimated Effort: 3 days
     3. “What” of the system. A set of use cases, actors, and their relationships. Actors: User1, User2
 3. Sequence Diagram
-    1. Assignees: Cagatay, Asli
+    1. Assignees: Cagatay, Boray
     2. Estimated Effort: 2 days
     3. Look at the messages sent between objects over time. An interaction diagram that emphasizes the time-ordering of the messages.
     4. Make diagrams for:
