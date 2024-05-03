@@ -27,7 +27,7 @@ In the implementation phase, the web and mobile application with user authentica
 | [Class Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Class-Diagram) | Completed ✔️ |
 | [Use Case Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Use-Case-Diagram) | Completed ✔️|
 | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Sequence-Diagram) | Completed ✔️|
-| [Activity Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Activity-Diagram) | Completed ✔️|
+| [Activity Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Activitiy-Diagrams) | Completed ✔️|
 | [Project Plan](https://github.com/orgs/bounswe/projects/54/views/4) | Completed ✔️|
 | [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group1/wiki/Responsibility-Assignment-Matrix) | Completed ✔️ |
 | [Meeting Note 8](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-8) | Completed ✔️|
