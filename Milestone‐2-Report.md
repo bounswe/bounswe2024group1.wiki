@@ -77,8 +77,81 @@ The main challenge while creating the use case diagram was the looking at the pr
 
 
 ## 2. Contributions
+### 2.1 Mehmet Efe Akça
 
-### 2.1. Mehmet Efe Akça
+For this milestone, I've tried to contribute to as many areas of the project as possible. I will split my contributions into subsections to delve into them in more detail.
+
+#### Design - Class Diagrams
+
+As one of the authors of the Requirements, I've [worked on the Class Diagrams with Enes](https://github.com/bounswe/bounswe2024group1/issues/71). I contributed to the diagrams by cross-referencing and ensuring consistency between the diagrams and the requirements.
+
+#### SDLC - Contribution Guide
+
+The software development lifecycle of a project has a big impact on the efficiency of engineers. Code reviews are a powerful tool for building a shared understanding of the codebase and ensuring that the codebase is of high quality.
+
+I've [written the contribution guide for the project](https://github.com/bounswe/bounswe2024group1/issues/70). I've included information about the project's architecture, the development environment, the coding style, and the process of submitting a pull request. It is available [here](https://github.com/bounswe/bounswe2024group1/wiki/Contribution-Guide)
+
+#### DevOps
+
+##### Local docker compose
+
+After the frontend and the backend completed the work on their respective Dockerfiles, we decided to [unify these dockerfiles into two Compose files](https://github.com/bounswe/bounswe2024group1/issues/92), one for production and one for development. I took on this task as the lead in DevOps. In the process of doing so, I maintained contact with the backend team to ensure that we were on the same page about the process of setting up the development environment.
+
+I've built the development and production Dockerfiles for the frontend.
+
+I've done research on the best practices for setting up a development environment with Docker Compose. I've also written the `docker-compose.yml` files for both the production and development environments. I've also written the `Dockerfile` for the frontend and the backend.
+
+I built the production-like compose setup to be an nginx server that serves the frontend static files and reverse-proxies the `/api` path to the backend server. The backend is compiled into a `jar` file and served by a `java` container. The frontend is compiled into static files and served by an `nginx` container.
+
+I built the development compose setup to have the frontend's `vite` dev server which reverse-proxies `/api` to the backend container. The backend uses a `maven` image to install dependencies and serve a development server (which updates on recompile). The frontend's development server has hot reloading enabled which enables fast iteration.
+
+I've also ensured that the production environment's Dockerfiles are used in the production-like setup to maximize the consistency between the local environment and the production environment. This helps the team deploy with confidence once they've tested locally with the production.
+
+##### Deployment
+
+For the deployment, we've built our infrastructure on DigitalOcean using their Container Registry, App Platform, and Droplets services. I've [taken on the role of building the deployment workflow and the infrastructure](https://github.com/bounswe/bounswe2024group1/issues/92).
+
+- I've created two environments on DigitalOcean which are the staging and production environments.
+- I've set up the infrastructure by creating two droplets where I deployed the database for the staging and production environments.
+- I set up the Container Registry for our images.
+- After that, I set up the staging environment using the UI and pulled the definition to the Github repository to ensure we comply with Infrastructure as Code principles.
+- I then [wrote the documentation on the deployment procedures of the application](https://github.com/bounswe/bounswe2024group1/pull/115)
+
+##### Frontend Contributions
+
+All of the following configuration items were tracked in [this issue](https://github.com/bounswe/bounswe2024group1/issues/69):
+
+- I've configured the frontend repository to use ESLint and Prettier to ensure that the codebase is consistent and of high quality.
+- I've added husky for git hooks to ensure that the codebase is linted and tested before being committed.
+- I've created the boilerplate of the project by installing TailwindCSS, `shadcn-ui` for UI components, and React Router for routing.
+- I've configured vitest for testing the frontend.
+
+##### I've also implemented the following items in the frontend:
+
+- I've [implemented the Authentication logic](https://github.com/bounswe/bounswe2024group1/issues/101).
+- I've [implemented the Search page, and the search bar](https://github.com/bounswe/bounswe2024group1/pull/102).
+- I've [fixed a bug in the login page](https://github.com/bounswe/bounswe2024group1/issues/111).
+
+##### Backend Contributions
+
+I've [worked on the SparQL query in the backend](https://github.com/bounswe/bounswe2024group1/pull/105) to improve the search capability of the project. This was also done in tandem with the development of the API specification in the next section.
+
+##### API Specification
+
+To ensure that development is smooth and that the frontend and backend teams are on the same page, I've written the API specification for the project.
+
+- There are more details about the standards for this specification in [the issue](https://github.com/bounswe/bounswe2024group1/issues/65). A summary:
+  - The API specification is written in OpenAPI 3.1.0.
+  - The specification is based on the Requirements.
+  - The specification is hosted in the docker compose setup using Swagger UI.
+  - The specification contains the various environments (development, production-like local compose, staging, production) that the application lives in.
+  - The specification describes errors and responses in detail.
+  - The specification is [tracked in the Git repository](https://github.com/bounswe/bounswe2024group1/blob/develop/swagger/openapi.yml).
+
+##### UI Design
+
+I've worked on the [UI Design](https://github.com/bounswe/bounswe2024group1/issues/64) in tandem with Nazire. We re-designed the UI to be more user-friendly and modern. We worked off of the mockups that Asli and Enes had created.
+
 
 ### 2.2. Ufuk Altunbulak
 
