@@ -205,7 +205,7 @@ Issue link : [#109](https://github.com/bounswe/bounswe2024group1/issues/109)
 ### 2.7. Boray Kasap
 
 ### 2.8. Yiğit Memceroktay
-### 2.8.1 Mobile Project
+
 * For milestone 2, I mainly worked with the mobile project. I was responsible for configuring expo and implementing the designs for the mobile pages and adding functionality to them. I was also responsible for creating the activity diagrams for the workflow of the project.
 * I initialized and configured the expo framework for the mobile project (language, folder structure, linting tools, file management system).
 * Implemented the design for the Registration, Sign Up, Home and Search pages.
@@ -214,7 +214,6 @@ Issue link : [#109](https://github.com/bounswe/bounswe2024group1/issues/109)
 * Implemented the design of react navigation to navigate between tabs for current and future use. 
 * My issues: [68](https://github.com/bounswe/bounswe2024group1/issues/68),[78](https://github.com/bounswe/bounswe2024group1/issues/78), [84](https://github.com/bounswe/bounswe2024group1/issues/84), [85](https://github.com/bounswe/bounswe2024group1/issues/85), [86](https://github.com/bounswe/bounswe2024group1/issues/86), [99](https://github.com/bounswe/bounswe2024group1/issues/99), [106](https://github.com/bounswe/bounswe2024group1/issues/106)
 * My pull requests: [97](https://github.com/bounswe/bounswe2024group1/pull/97), [98](https://github.com/bounswe/bounswe2024group1/pull/98), [100](https://github.com/bounswe/bounswe2024group1/pull/100), [107](https://github.com/bounswe/bounswe2024group1/pull/107)
-### 2.8.2 Acitivity Diagrams
 * Created the [activity diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Activitiy-Diagrams) for cases such as: login, registration, user interaction (like, bookmark etc.), search function, recipe management, feed management.
 ### 2.9. Yüksel Eren Şen
 
