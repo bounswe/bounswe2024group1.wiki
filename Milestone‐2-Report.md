@@ -62,11 +62,21 @@ For this, we've decided to go with basic interaction with the UI and observing t
 - _**Choosing a css framework:**_ Next challenge was to choose a good css framework. Eventually we decided on tailwind because of it's ease of use.
 - _**Typescript or Javascript:**_ We were conflicted between using javascript or typescript for the mobile project. We ended up using typescript because it has a type system.
 #### 1.4.3. Devops
+
+
+The software development lifecycle of a project has a big impact on the efficiency of engineers. Code reviews are a powerful tool for building a shared understanding of the codebase and ensuring that the codebase is of high quality. This is why we've created a [Contribution Guide](https://github.com/bounswe/bounswe2024group1/wiki/Contribution-Guide) that explains in detail how contributions will be reviewed and merged into the project.
+
 We believe that any time put into DevOps is time well spent in the long run. In this milestone, We've aimed to achieve a multitude of goals in the DevOps domain.
 
 To ensure that developers have the resources to develop efficiently and deploy confidently, a locally reproducible production environment and an easy-to-set-up development environment is paramount. In addition, a well-documented deployment workflow and preferably a CI/CD pipeline reduces the room for mistakes and allows developers to focus on code. It is also generally preferred that infrastructure is declared as code, both to serve as documentation and to allow a project to easily scale/replicate.
 
 We believe that we've achieved most of these goals in this milestone.
+
+We've created a production-like compose setup with an nginx server that serves the frontend static files and reverse-proxies the `/api` path to the backend server. The backend is compiled into a `jar` file and served by a `java` container. The frontend is compiled into static files and served by an `nginx` container.
+
+We've created a development compose setup with the frontend's `vite` dev server which reverse-proxies `/api` to the backend container. The backend uses a `maven` image to install dependencies and serve a development server (which updates on recompile). The frontend's development server has hot reloading enabled which enables fast iteration.
+
+We've declaratively created our infrastructure for staging and production. We've ensured reproducibility by using docker images for all environments.
 
 Some of the challenges were finding the best practices in the ever-changing landscape of software engineering. There are many articles with old tooling and configuration that is no longer best practice. We've had to sift through these to find the best practices for our project.
 
