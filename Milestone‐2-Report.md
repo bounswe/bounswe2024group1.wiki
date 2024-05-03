@@ -1,7 +1,5 @@
 # Milestone 2 Report
 
-Milestone Report
-
 ## 1. Executive Summary
 ### 1.1 Summary of project and current status
 #### 1.1.1 Summary
