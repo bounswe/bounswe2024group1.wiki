@@ -42,7 +42,15 @@ In the implementation phase, the web and mobile application with user authentica
 
 
 ### 1.4 Challenges 
-#### 1.4.1. Frontend
+### 1.4.1. Frontend
+
+For the frontend, we've decided to use Vite for its speed and excellent developer server. We bootstrapped the project using `create-vite` with the `react-ts` preset and started configuration from there.
+
+- We've decided to set up ESLint and Prettier to ensure code quality and consistency.
+- We've added Husky to ensure that the codebase is linted and tested before being committed.
+- **The Boilerplate**: We've decided to use `shadcn-ui` for the UI components and TailwindCSS for styling. We've also added React Router for routing. As `shadcn-ui` is a custom UI library, we've also added the necessary types for TypeScript.
+- For the production setup, we've decided to go with the battle-tested Nginx web server. We have a classical SPA setup where the frontend is served by Nginx.
+- For tests, we've decided to use `vitest` which relies on `vite` as its backend. This enabled us to have tests run in the same build environment as all the other versions of the application.
 #### 1.4.2. Mobile
 - _**Choosing a mobile framework:**_ We chose expo as a mobile framework for our mobile project as it's easy to intialize and configure. Plus it does not require the installation of a mobile device emulator which can be a very tedious proccess.
 - _**Choosing a css framework:**_ Next challenge was to choose a good css framework. Eventually we decided on tailwind because of it's ease of use.
