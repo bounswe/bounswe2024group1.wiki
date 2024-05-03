@@ -76,8 +76,9 @@
 | Task       | Type     | Estimated Time | Time Taken |
 |------------|----------|----------------|------------|
 | Initial research on frontend | Documentation | 1 day        | 5 hours     |
-| [Create Signup and Login Pages](https://github.com/bounswe/bounswe2024group1/issues/91)| Documentation | 2 hours        | 2 hours     |
-| [Create Feed Page](https://github.com/bounswe/bounswe2024group1/issues/120) | Documentation | 3 hours        | ? hours     |
+| [Create Signup and Login Pages](https://github.com/bounswe/bounswe2024group1/issues/91)| Design & Implementation | 2 hours        | 2 hours     |
+| [Create Feed Page](https://github.com/bounswe/bounswe2024group1/issues/120) | Design & Implementation | 3 hours        | ? hours     |
+| Prepare template for [Milestone-2 Report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone%E2%80%902-Report) | Documentation | 3 hours        | ? hours     |
 
 
 
