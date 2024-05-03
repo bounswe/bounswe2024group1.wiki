@@ -65,6 +65,15 @@ The main goal of "Semantic Browse for Cuisines" is to create a friendly informat
 ### 2.3. Nazire Ata
 
 ### 2.4. Enes Başer
+* Led the backend team, determining the future development plan and code structure.
+* Initialized the backend project and implemented configurations for Authentication and Authorization, including Spring Security and JWT configurations. Issue Link : [#74](https://github.com/bounswe/bounswe2024group1/issues/74) 
+* Developed endpoints and services related to login and signup. 
+* Created the Search controller and Wikidata Service, enabling data searches through the Wikidata SPARQL Service. Issue Link : [#81](https://github.com/bounswe/bounswe2024group1/issues/81)
+* Implemented Request, Response, and Entity models for the MVP. To manage data updates, implemented a scheduling mechanism for periodically retrieving and checking data from Wikidata for any changes or updates. 
+* Alongside Mehmet Efe, prepared and added Docker configurations for both development and production environments. Issue Link : [#76](https://github.com/bounswe/bounswe2024group1/issues/76)
+* Prepared README.md for setting up and building backend app. Issue Link : [#88](https://github.com/bounswe/bounswe2024group1/issues/88)
+* Prepared [Backend Roadmap and Resources for Spring Boot](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Roadmap-and-Resources) Issue Link : [#87](https://github.com/bounswe/bounswe2024group1/issues/87)
+* Created the [class diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Class-Diagram) Issue Link : [#71](https://github.com/bounswe/bounswe2024group1/issues/71)
 
 
 ### 2.5. Çağatay Çolak
