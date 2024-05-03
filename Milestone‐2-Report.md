@@ -37,10 +37,10 @@ The main goal of "Semantic Browse for Cuisines" is to create a friendly informat
 
 
 ### 1.4 Challenges 
-* _**Frontend**_
-* _**Mobile**_
-* _**Devops**_
-* _**Backend**_
+#### 1.4.1. Frontend
+#### 1.4.2. Mobile
+#### 1.4.3. Devops
+#### 1.4.4. Backend
   - _**Choosing a framework:**_ We have chosen Spring Boot as a backend framework because of the fact that most of us prefered Spring Boot over django in poll.
   - _**Ease of setting up and building backend project:**_ For efficient development and test purposes, everyone in the group should have ability to handle the building and settig up development environment of backend project. So our project includes documentation in md format for [instructions of setting up and building project](https://github.com/bounswe/bounswe2024group1/blob/main/backend/README.md)
   - _**Determining the version of Java, Spring Boot :**_  As a backend team, we determined the versions as following:
@@ -48,11 +48,12 @@ The main goal of "Semantic Browse for Cuisines" is to create a friendly informat
      - Spring Boot 3.1.11 (Well documented and ease of implementation of Spring Security)
   - _**Periodic Wikidata SPARQL Query:**_  Backend team planned to fetch data with using Wikidata Query Service peridically and store these datas in database. So, this periodic data fetching mechanism handled with @Scheduled annotation in Spring Boot which also provides  options for time interval between process.
   - _**Spring Boot Guide and Documentation:**_ General information and configuration documentation about Spring Boot has been prepared to explain the general concepts to team members who lack experience. [Documentation Link 🔗](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Roadmap-and-Resources)
-* _**Diagrams**_
-  - _**Class Diagram :**_ During designing class diagram, we must consider the future development and ensure consistency between diagrams and future backend code structure. So, it took a bit longer time because we reviewed requirements many times and set meetings for get feedback for designed class diagram and rearragned it according to these feedbacks.
-  - _**Use CaseDiagram :**_
-  - _**Sequence Diagram :**_
-  - _**Activity Diagram :**_
+#### 1.4.5. Diagrams
+##### 1.4.5.1. Class Diagram
+During designing class diagram, we must consider the future development and ensure consistency between diagrams and future backend code structure. So, it took a bit longer time because we reviewed requirements many times and set meetings for get feedback for designed class diagram and rearragned it according to these feedbacks.
+##### 1.4.5.2. Use Case Diagram
+##### 1.4.5.3. Sequence Diagram
+##### 1.4.5.4. Activity Diagram
 
 
 
@@ -63,6 +64,9 @@ The main goal of "Semantic Browse for Cuisines" is to create a friendly informat
 ### 2.2. Ufuk Altunbulak
 
 ### 2.3. Nazire Ata
+
+For this milestone, I worked on [Use Case Diagrams] with [Mehmet Efe], I was responsible for creating the icons, profile pages, search page, and recipe creation page #64. I also mentioned the process  I was not experienced in front-end development, I needed to do comprehensive research on JavaScript and React. The most challenging part was to get used to working with front-end but with the help and patience of my teammate Mehmet Efe, I managed to learn with a hands-on approach. I implemented the signup and login pages #91.
+Other than these, I wrote most of the [Meeting Notes] and wrote the template for [Milestone 2], and also updated the [Requirements] based on the feedback for Milestone 1 #67.
 
 ### 2.4. Enes Başer
 * Led the backend team, determining the future development plan and code structure.
