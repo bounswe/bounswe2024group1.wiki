@@ -42,11 +42,12 @@ The main goal of "Semantic Browse for Cuisines" is to create a friendly informat
 #### 1.4.3. Devops
 #### 1.4.4. Backend
   - _**Choosing a framework:**_ We have chosen Spring Boot as a backend framework because of the fact that most of us prefered Spring Boot over django in poll.
-  - _**Ease of setting up and building backend project:**_ For efficient development and test purposes, everyone in the group should have ability to handle the building and settig up development environment of backend project. So our project includes documentation in md format for [instructions of setting up and building project](https://github.com/bounswe/bounswe2024group1/blob/main/backend/README.md)
+  - _**Ease of setting up and building backend project:**_ For efficient development and test purposes, everyone in the group should have ability to handle the building and setting up development environment of backend project. So our project includes documentation in md format for [instructions of setting up and building project](https://github.com/bounswe/bounswe2024group1/blob/main/backend/README.md)
   - _**Determining the version of Java, Spring Boot :**_  As a backend team, we determined the versions as following:
      - Java 17 (More stable and reliable compared to newer ones)
      - Spring Boot 3.1.11 (Well documented and ease of implementation of Spring Security)
   - _**Periodic Wikidata SPARQL Query:**_  Backend team planned to fetch data with using Wikidata Query Service peridically and store these datas in database. So, this periodic data fetching mechanism handled with @Scheduled annotation in Spring Boot which also provides  options for time interval between process.
+  - _**API Specification :**_  We have defined an [API Specification](https://app.swaggerhub.com/apis/MehmetEfeAkca/Semantic-Cuisine/1.0.2) to ensure consistency and clarity in the development of RESTful endpoints, enhancing communication and collaboration among team members.
   - _**Spring Boot Guide and Documentation:**_ General information and configuration documentation about Spring Boot has been prepared to explain the general concepts to team members who lack experience. [Documentation Link 🔗](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Roadmap-and-Resources)
 #### 1.4.5. Diagrams
 ##### 1.4.5.1. Class Diagram
