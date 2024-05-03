@@ -105,7 +105,11 @@ Issue link : [#109](https://github.com/bounswe/bounswe2024group1/issues/109)
 ### 2.7. Boray Kasap
 
 ### 2.8. Yiğit Memceroktay
-
+* For milestone 2, I mainly worked with the mobile project. I was responsible for configuring expo and implementing the designs for the mobile pages and adding functionality to them.
+* Initialized and configured the mobile project.
+* Implemented the design for the Registration, Sign Up, Home and Search pages.
+* Added functionality to the pages such as login, registartion and search.
+* Created the activity diagrams for the project.
 ### 2.9. Yüksel Eren Şen
 
 ### 2.10. Atakan Yaşar
