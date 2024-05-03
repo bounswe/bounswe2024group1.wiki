@@ -55,6 +55,8 @@ In the implementation phase, the web and mobile application with user authentica
 ##### 1.4.5.1. Class Diagram
 During designing class diagram, we must consider the future development and ensure consistency between diagrams and future backend code structure. So, it took a bit longer time because we reviewed requirements many times and set meetings for get feedback for designed class diagram and rearragned it according to these feedbacks.
 ##### 1.4.5.2. Use Case Diagram
+The main challenge while creating the use case diagram was the looking at the project from the user's perspective. Switching from the system developer approach point of view to the user point of view was a little bit confusing for designing some parts of the diagram. Another challenge was assuring the consistency between the requirements and the diagram, we have made these two consistent via reviewing mechanism within the team.
+
 ##### 1.4.5.3. Sequence Diagram
 ##### 1.4.5.4. Activity Diagram
 
@@ -83,12 +85,19 @@ Other than these, I wrote most of the [Meeting Notes](https://github.com/bounswe
 * Prepared README.md for setting up and building backend app. Issue Link : [#88](https://github.com/bounswe/bounswe2024group1/issues/88)
 * Prepared [Backend Roadmap and Resources for Spring Boot](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Roadmap-and-Resources) Issue Link : [#87](https://github.com/bounswe/bounswe2024group1/issues/87)
 * Created the [class diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Class-Diagram) Issue Link : [#71](https://github.com/bounswe/bounswe2024group1/issues/71)
-* Commit history for implmentation tasks : [Commit history link 🔗 ](https://github.com/bounswe/bounswe2024group1/commits/develop?author=EnesBaserr)
+* Commit history for implementation tasks : [Commit history link 🔗 ](https://github.com/bounswe/bounswe2024group1/commits/develop?author=EnesBaserr)
 
 
 ### 2.5. Çağatay Çolak
 
 ### 2.6. Aslı Gök
+* Created the [use case diagram](https://github.com/bounswe/bounswe2024group1/wiki/Use-Case-Diagram) and finalized according to the review feedback of Mehmet Efe.
+Issue link : [#79](https://github.com/bounswe/bounswe2024group1/issues/79)
+* Reviewed the UI Design prepared by Mehmet Efe and Nazire.
+* Updated the Responsibility Assignment Matrix for the milestone.
+Issue link : [#109](https://github.com/bounswe/bounswe2024group1/issues/109)
+* Haven't involved in the code implementation yet, still in the learning phase.
+
 
 ### 2.7. Boray Kasap
 
