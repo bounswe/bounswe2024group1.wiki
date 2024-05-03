@@ -45,6 +45,14 @@ In the implementation phase, the web and mobile application with user authentica
 #### 1.4.1. Frontend
 #### 1.4.2. Mobile
 #### 1.4.3. Devops
+We believe that any time put into DevOps is time well spent in the long run. In this milestone, We've aimed to achieve a multitude of goals in the DevOps domain.
+
+To ensure that developers have the resources to develop efficiently and deploy confidently, a locally reproducible production environment and an easy-to-set-up development environment is paramount. In addition, a well-documented deployment workflow and preferably a CI/CD pipeline reduces the room for mistakes and allows developers to focus on code. It is also generally preferred that infrastructure is declared as code, both to serve as documentation and to allow a project to easily scale/replicate.
+
+We believe that we've achieved most of these goals in this milestone.
+
+Some of the challenges were finding the best practices in the ever-changing landscape of software engineering. There are many articles with old tooling and configuration that is no longer best practice. We've had to sift through these to find the best practices for our project.
+
 #### 1.4.4. Backend
   - _**Choosing a framework:**_ We have chosen Spring Boot as a backend framework because of the fact that most of us prefered Spring Boot over django in poll.
   - _**Ease of setting up and building backend project:**_ For efficient development and test purposes, everyone in the group should have ability to handle the building and setting up development environment of backend project. So our project includes documentation in md format for [instructions of setting up and building project](https://github.com/bounswe/bounswe2024group1/blob/main/backend/README.md)
