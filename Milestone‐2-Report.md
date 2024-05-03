@@ -154,6 +154,7 @@ I've worked on the [UI Design](https://github.com/bounswe/bounswe2024group1/issu
 
 
 ### 2.2. Ufuk Altunbulak
+I've worked on preparing class diagram.
 
 ### 2.3. Nazire Ata
 
