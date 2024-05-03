@@ -109,18 +109,10 @@ I've [written the contribution guide for the project](https://github.com/bounswe
 
 ##### Local docker compose
 
-After the frontend and the backend completed the work on their respective Dockerfiles, we decided to [unify these dockerfiles into two Compose files](https://github.com/bounswe/bounswe2024group1/issues/92), one for production and one for development. I took on this task as the lead in DevOps. In the process of doing so, I maintained contact with the backend team to ensure that we were on the same page about the process of setting up the development environment.
-
-I've built the development and production Dockerfiles for the frontend.
-
-I've done research on the best practices for setting up a development environment with Docker Compose. I've also written the `docker-compose.yml` files for both the production and development environments. I've also written the `Dockerfile` for the frontend and the backend.
-
-I built the production-like compose setup to be an nginx server that serves the frontend static files and reverse-proxies the `/api` path to the backend server. The backend is compiled into a `jar` file and served by a `java` container. The frontend is compiled into static files and served by an `nginx` container.
-
-I built the development compose setup to have the frontend's `vite` dev server which reverse-proxies `/api` to the backend container. The backend uses a `maven` image to install dependencies and serve a development server (which updates on recompile). The frontend's development server has hot reloading enabled which enables fast iteration.
-
-I've also ensured that the production environment's Dockerfiles are used in the production-like setup to maximize the consistency between the local environment and the production environment. This helps the team deploy with confidence once they've tested locally with the production.
-
+- I've built the development and production Dockerfiles for the frontend.
+- I [unified the frontend and backend dockerfiles into two Compose files](https://github.com/bounswe/bounswe2024group1/issues/92), one for production and one for development. In the process of doing so, I maintained contact with the backend team to ensure that we were on the same page about the process of setting up the development environment.
+- I've done research on the best practices for setting up a development environment with Docker Compose. I've also written the `docker-compose.yml` files for both the production and development environments. I've also written the `Dockerfile` for the frontend and the backend.
+- I've also ensured that the production environment's Dockerfiles are used in the production-like setup.
 ##### Deployment
 
 For the deployment, we've built our infrastructure on DigitalOcean using their Container Registry, App Platform, and Droplets services. I've [taken on the role of building the deployment workflow and the infrastructure](https://github.com/bounswe/bounswe2024group1/issues/92).
