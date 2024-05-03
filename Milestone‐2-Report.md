@@ -95,9 +95,11 @@ Other than these, I wrote most of the [Meeting Notes](https://github.com/bounswe
 ### 2.9. Yüksel Eren Şen
 
 ### 2.10. Atakan Yaşar
-
-
-
+* As a part of the backend team, discussed about backend implementations, tried to solve bugs with Enes Başer.
+* Contributed and reviewed class diagram.
+* Arranged [Project Roadmap](https://github.com/orgs/bounswe/projects/54/views/4)
+* Researched on Docker to build backend on local environment. 
+* Set up [Github Action](https://github.com/bounswe/bounswe2024group1/tree/devops/feature/119-backend-github-actions) workflows to automate the build
 
 
 
