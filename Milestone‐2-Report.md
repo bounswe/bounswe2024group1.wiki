@@ -65,8 +65,9 @@ During designing class diagram, we must consider the future development and ensu
 
 ### 2.3. Nazire Ata
 
-For this milestone, I worked on [Use Case Diagrams] with [Mehmet Efe], I was responsible for creating the icons, profile pages, search page, and recipe creation page #64. I also mentioned the process  I was not experienced in front-end development, I needed to do comprehensive research on JavaScript and React. The most challenging part was to get used to working with front-end but with the help and patience of my teammate Mehmet Efe, I managed to learn with a hands-on approach. I implemented the signup and login pages #91.
-Other than these, I wrote most of the [Meeting Notes] and wrote the template for [Milestone 2], and also updated the [Requirements] based on the feedback for Milestone 1 #67.
+For this milestone, I worked on [UI Design](https://github.com/bounswe/bounswe2024group1/issues/64#issuecomment-2079408936) with [Mehmet Efe](https://github.com/bounswe/bounswe2024group1/wiki/Mehmet-Efe-Ak%C3%A7a), I was responsible for creating the icons, profile pages, search page, and recipe creation page [#64](https://github.com/bounswe/bounswe2024group1/issues/64). I was not experienced in front-end development, I needed to do comprehensive research on JavaScript and React. The most challenging part was to get used to working with front-end but with the help and patience of my teammate Mehmet Efe, I managed to learn with a hands-on approach. I implemented the signup and login pages [#91](https://github.com/bounswe/bounswe2024group1/issues/91).
+
+Other than these, I wrote most of the [Meeting Notes](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes) and wrote the template for [Milestone 2](https://github.com/bounswe/bounswe2024group1/wiki/Milestone%E2%80%902-Report), and also updated the [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements) based on the feedback for Milestone 1 [#67](https://github.com/bounswe/bounswe2024group1/issues/67).
 
 ### 2.4. Enes Başer
 * Led the backend team, determining the future development plan and code structure.
