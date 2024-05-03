@@ -51,6 +51,12 @@ For the frontend, we've decided to use Vite for its speed and excellent develope
 - **The Boilerplate**: We've decided to use `shadcn-ui` for the UI components and TailwindCSS for styling. We've also added React Router for routing. As `shadcn-ui` is a custom UI library, we've also added the necessary types for TypeScript.
 - For the production setup, we've decided to go with the battle-tested Nginx web server. We have a classical SPA setup where the frontend is served by Nginx.
 - For tests, we've decided to use `vitest` which relies on `vite` as its backend. This enabled us to have tests run in the same build environment as all the other versions of the application.
+
+
+Some of the challenges for the frontend were deciding how to write tests. The frontend is hard to test, as its contract is to the user and not explicitly defined. Since our Requirements have no specific UI requirements, testing the UI is done by carefully deciding the contracts of the components and the best ways to test them.
+
+For this, we've decided to go with basic interaction with the UI and observing the effects on global state and the UI again. This created the most reliable and relevant testing environment for our current frontend development process.
+
 #### 1.4.2. Mobile
 - _**Choosing a mobile framework:**_ We chose expo as a mobile framework for our mobile project as it's easy to intialize and configure. Plus it does not require the installation of a mobile device emulator which can be a very tedious proccess.
 - _**Choosing a css framework:**_ Next challenge was to choose a good css framework. Eventually we decided on tailwind because of it's ease of use.
