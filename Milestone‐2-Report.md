@@ -44,6 +44,9 @@ In the implementation phase, the web and mobile application with user authentica
 ### 1.4 Challenges 
 #### 1.4.1. Frontend
 #### 1.4.2. Mobile
+- _**Choosing a mobile framework:**_ We chose expo as a mobile framework for our mobile project as it's easy to intialize and configure. Plus it does not require the installation of a mobile device emulator which can be a very tedious proccess.
+- _**Choosing a css framework:**_ Next challenge was to choose a good css framework. Eventually we decided on tailwind because of it's ease of use.
+- _**Typescript or Javascript:**_ We were conflicted between using javascript or typescript for the mobile project. We ended up using typescript because it has a type system.
 #### 1.4.3. Devops
 We believe that any time put into DevOps is time well spent in the long run. In this milestone, We've aimed to achieve a multitude of goals in the DevOps domain.
 
