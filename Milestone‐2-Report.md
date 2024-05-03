@@ -17,20 +17,20 @@ The main goal of "Semantic Browse for Cuisines" is to create a friendly informat
 
 | Deliverable | Status |
 | -------- | ------- |
-| [Github Repository]() | Completed |
-| [Deployed Application]() | Completed |
-| [Class Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Class-Diagram) | Completed |
-| [Use Case Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Use-Case-Diagram) | Completed |
-| [Sequence Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Sequence-Diagram) | Completed |
-| [Activity Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Activity-Diagram) | Completed |
+| [Github Repository]() | Completed ✔️|
+| [Deployed Application]() | Completed ✔️|
+| [Class Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Class-Diagram) | Completed ✔️ |
+| [Use Case Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Use-Case-Diagram) | Completed ✔️|
+| [Sequence Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Sequence-Diagram) | Completed ✔️|
+| [Activity Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Activity-Diagram) | Completed ✔️|
 | [Project Plan](https://github.com/orgs/bounswe/projects/54/views/4) | Completed |
-| [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group1/wiki/Responsibility-Assignment-Matrix) | Completed |
-| [Meeting Note 8](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-8) | Completed |
-| [Meeting Note 9](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-9) | Completed |
-| [Meeting Note 10](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-10) | Completed  |
-| [Meeting Note 11](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-11) | Completed |
-| [Backend Meeting Note 1](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Meeting-Note-1) | Completed |
-| [Backend Meeting Note 2](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Meeting-Note-2) | Completed |
+| [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group1/wiki/Responsibility-Assignment-Matrix) | Completed ✔️ |
+| [Meeting Note 8](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-8) | Completed ✔️|
+| [Meeting Note 9](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-9) | Completed ✔️|
+| [Meeting Note 10](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-10) | Completed  ✔️|
+| [Meeting Note 11](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-11) | Completed ✔️|
+| [Backend Meeting Note 1](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Meeting-Note-1) | Completed ✔️|
+| [Backend Meeting Note 2](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Meeting-Note-2) | Completed ✔️|
 
 ### 1.3 Lessons Learned 
 
@@ -49,6 +49,7 @@ The main goal of "Semantic Browse for Cuisines" is to create a friendly informat
 ### 2.3. Nazire Ata
 
 ### 2.4. Enes Başer
+
 
 ### 2.5. Çağatay Çolak
 
