@@ -29,8 +29,8 @@ The main goal of "Semantic Browse for Cuisines" is to create a friendly informat
 | [Meeting Note 9](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-9) | Completed ✔️|
 | [Meeting Note 10](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-10) | Completed  ✔️|
 | [Meeting Note 11](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-11) | Completed ✔️|
-| [Backend Meeting Note 1](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Meeting-Note-1) | Completed ✔️|
-| [Backend Meeting Note 2](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Meeting-Note-2) | Completed ✔️|
+| [Backend Meeting Note 1](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Meeting-Note-%E2%80%90-25.04.2024) | Completed ✔️|
+| [Backend Meeting Note 2](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Meeting-Note-2%E2%80%90-26.04.2024) | Completed ✔️|
 
 ### 1.3 Lessons Learned 
 
