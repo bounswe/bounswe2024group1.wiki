@@ -29,8 +29,6 @@ A third-year Computer Engineering student specialized in Algorithms.
 - [GitHub Profile](https://github.com/atakanyasar) 🔗
 
 ## Work Done
-### First Week/Assignment 1
-
 - Designed issue templates, pull request templates, and track issue templates.
 - Created [personal wiki page](https://github.com/bounswe/bounswe2024group1/wiki/Atakan-Ya%C5%9Far).
 - Added favorite repository to [wiki](https://github.com/bounswe/bounswe2024group1/wiki/Team-Members'-Favorite-Github-Repositories#microsoftvscode-visual-studio-code). 
