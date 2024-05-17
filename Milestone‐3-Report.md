@@ -43,6 +43,19 @@ One can create an account with their desired email address and password to sign 
 
 #### 1.5.4. Backend
 
+* During the implementation of our project, which involved adding recipes and fetching data from Wikidata for various cuisines and dishes, we encountered several significant challenges. 
+
+* One of the primary issues was handling the complex mappings in Spring JPA. Given the extensive and often nested relationships between entities such as ingredients, recipes,cuisines,comments,rates and upvotes, ensuring accurate and efficient mappings was crucial.
+
+*  We used annotations like @ManyToOne, @OneToMany, and @ManyToMany to define these relationships, but this introduced complexities, especially when dealing with bidirectional mappings. It was vital to avoid infinite recursion issues that could arise from cyclic dependencies due to @Data annotation and default toString methods which come along with @Data annotation. So, we handled by defining our custom toString methods.
+
+* Edge cases presented another layer of difficulty. For instance, some dishes had incomplete data in Wikidata, necessitating robust error handling and default value assignment to ensure the system's stability. Additionally, fetching data from Wikidata involved dealing with asynchronous calls and potential delays, which we mitigated by implementing timeouts and fallback mechanisms.
+
+* Defining Data Transfer Objects (DTOs) was essential for ensuring that our application's data flow was both secure and efficient. DTOs helped us to avoid exposing entity classes directly, thus reducing the risk of unintentional data manipulation. We designed DTOs to capture only the necessary fields required for our application's operations, ensuring minimal data transfer and enhancing performance.Also, we designed our DTOs according to our API Spec.
+
+* Overall, while the project posed significant challenges in terms of entity mapping, edge case handling, recursion management, and DTO definition, our strategic use of Spring JPA's features, robust error handling mechanisms, and careful design of data structures allowed us to develop a reliable and efficient system for managing recipes,cuisine,dish and all related-mapped  data.
+
+
 
 ## 2. Contributions
 ### 2.1 Mehmet Efe Akça
