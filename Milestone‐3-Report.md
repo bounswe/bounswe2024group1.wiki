@@ -65,6 +65,7 @@ One can create an account with their desired email address and password to sign 
 ### 2.1 Mehmet Efe Akça
 
 ### 2.2. Ufuk Altunbulak
+I have implemented the code that is responsible for adding a comment to recipe pages.
 
 ### 2.3. Nazire Ata
 The most important issues I worked on are [#146](https://github.com/bounswe/bounswe2024group1/issues/146) [#218](https://github.com/bounswe/bounswe2024group1/issues/218) and [#289](https://github.com/bounswe/bounswe2024group1/issues/289).
