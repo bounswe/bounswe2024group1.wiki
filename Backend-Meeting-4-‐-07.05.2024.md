@@ -6,6 +6,7 @@
 
 ### 📑  _Agenda_
 1. Focused on database mappings.
+2. Created Postman Workspace for team.
  
 
 ### 📌 _Action Items_
