@@ -77,10 +77,26 @@
 |------------|----------|----------------|------------|
 | Initial research on frontend | Documentation | 1 day        | 5 hours     |
 | [Create Signup and Login Pages](https://github.com/bounswe/bounswe2024group1/issues/91)| Design & Implementation | 2 hours        | 2 hours     |
-| [Create Feed Page](https://github.com/bounswe/bounswe2024group1/issues/120) | Design & Implementation | 3 hours        | ? hours     |
-| Prepare template for [Milestone-2 Report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone%E2%80%902-Report) | Documentation | 3 hours        | ? hours     |
+| [Create Feed Page](https://github.com/bounswe/bounswe2024group1/issues/120) | Design & Implementation | 3 hours        | 4 hours     |
+| Prepare template for [Milestone-2 Report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone%E2%80%902-Report) | Documentation | 1 hours        | 20 min     |
 
+## Week 13: (8-14 May)
 
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| [Implement Recipe Card UI](https://github.com/bounswe/bounswe2024group1/issues/146)| Design & Implementation | 1 hour        | 2 hours     |
+| [Implement Comment UI](https://github.com/bounswe/bounswe2024group1/issues/149)| Design & Implementation | 1 hour        | 1 hour     |
+| [Implement Comments Section UI](https://github.com/bounswe/bounswe2024group1/issues/152) | Design & Implementation | 1 hour        | 30 min     |
+
+## Week 12: (15-17 May)
+
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| [Implement Bookmarks Page UI](https://github.com/bounswe/bounswe2024group1/issues/218)| Design & Implementation | 1 hour        | 1 hour     |
+| [Implement Profile Card UI](https://github.com/bounswe/bounswe2024group1/issues/268)| Design & Implementation | 1 hour        | 1.5 hours     |
+| [Implement Bookmarkers UI](https://github.com/bounswe/bounswe2024group1/issues/273) | Design & Implementation | 1 hour        | 30 min     |
+| [Implement AddComment Component UI](https://github.com/bounswe/bounswe2024group1/issues/289) | Design & Implementation | 1 hour        | 1 hour     |
+| Prepare template for [Milestone-3 Report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone%E2%80%903-Report) | Documentation | 30 min        | 20 min     |
 
 
 
