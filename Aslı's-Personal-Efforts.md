@@ -29,4 +29,24 @@
 | I have created web and mobile mockups for the scenarios with Enes Başer using Figma as development tool [#55](https://github.com/bounswe/bounswe2024group1/issues/55). Mockups can bee seen under the scenarios at [this page](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Scenarios-&-Mockups). | Chore | 1 day | 2 days|
 
 
+## 2nd Customer Milestone 
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------| 
+| Created and worked on [Use Case Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Use-Case-Diagram) | Design | 1 week | 1 week|
+| Reviewed the UI Design [#64](https://github.com/bounswe/bounswe2024group1/issues/64)| Review | 45 mins | 30 mins|
+| Updated the RAM and wrote some parts of [Milestone 2-report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone%E2%80%902-Report) | Documentation| 45 mins | 1 hour|
+
+## 3rd Customer Milestone 
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------| 
+| Research on Frontend Development | Research | 1 week | 1 week|
+| Implemented Dish Page with Efe [#150](https://github.com/bounswe/bounswe2024group1/issues/150) | Implementation | 1 day | 1 day |
+| Wrote some parts of [Milestone 3-report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone%E2%80%903-Report) | Documentation| 45 mins | 30 mins|
+
+
+
+
+
+
+
 
