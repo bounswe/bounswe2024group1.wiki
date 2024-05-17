@@ -167,6 +167,9 @@ Formatting response type should exactly match with the expectation of frontend t
 ### 2.7. Boray Kasap
 
 _**Challenges**_
+The most important issues I worked on are #118 #175 and #233. My most important pull requests are #188 #189 and #253.
+
+I worked with the backend team. I wrote most of the unit tests and added github actions to frontend.
 
 The biggest challenge for me was lack of experience in backend development. First, I spent some time understanding how different components of Spring framework relate to each other. Watched some YouTube tutorials in that regard and tried to figure out how everything worked altogether in harmony from our existing codebase. Then I asked for help from Enes and Atakan. They helped me out a lot and I could contribute to some parts. Another challenge was adding GitHub Actions to the frontend part of our project. I was inexperienced in that also. Efe’s feedbacks made my job much easier. Apparently, helpful teammates are such a blessing.
 
