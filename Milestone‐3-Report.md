@@ -1,4 +1,4 @@
-# Milestone 2 Report
+# Milestone 3 Report
 
 ## 1. Executive Summary
 ### 1.1 Summary of project and current status
