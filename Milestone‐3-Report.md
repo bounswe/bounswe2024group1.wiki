@@ -3,8 +3,12 @@
 ## 1. Executive Summary
 ### 1.1 Summary of project and current status
 #### 1.1.1 Summary
+The "Semantic Browse for Cuisines" project is designed to discover, share, bookmark, and comment on the recipes of the cuisines. In a world where the exploration of global cuisines plays a significant role in cultural exchange, our project stands as an inspiration for people who are seeking to expand their culinary knowledge and connections. Our project's goal is to create a user-friendly platform that not only makes it easier to find diverse recipes but also encourages a community of culinary enthusiasts excited to share their culinary experiences.
 
 #### 1.1.2 Status
+We are currently at the implementation, validation and verification phases in the project lifecycle. In the current stage of the project,
+guest users are able to search for the dishes, view dish pages and view recipes at the explore feed. Also sign up, log in/log out functionalities have been implemented so guest users are able to become registered users when they sign up once and login to the system. Registered users are able to search for dishes, view recipes on the 'explore' feed, see profile pages of themselves and others, follow other users and see their recipes in the 'following' feed, rate recipes, comment on the recipes, bookmark recipes, like others' comments to the recipes, create new recipes.
+
 
 ### 1.2 Basic Functionality
 
