@@ -33,6 +33,10 @@
 
 # Milestone 2 🎯
 - [Milestone-2 Report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone%E2%80%902-Report)
+
+# Milestone 3 🎯
+- [Milestone-3 Report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone%E2%80%903-Report)
+
 ### [Software Design Diagrams ✨ ](https://github.com/bounswe/bounswe2024group1/wiki/Software-Design-Diagrams)
 - [Use Case Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Use-Case-Diagram)
 - [Sequence Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Sequence-Diagram)
