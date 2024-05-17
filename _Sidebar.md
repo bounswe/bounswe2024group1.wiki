@@ -10,6 +10,7 @@
 - [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements)
 
 ### [Meeting Notes 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes)
+*  [Frontend Meeting Note - 16.05.2024](https://github.com/bounswe/bounswe2024group1/wiki/Frontend-Meeting-%E2%80%90-16.05.2024)
 *  [Frontend Meeting Note - 14.05.2024](https://github.com/bounswe/bounswe2024group1/wiki/Frontend-Meeting-%E2%80%90-14.05.2024)
 *  [Backend Meeting Note 6 - 11.05.2024](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Meeting-6-%E2%80%90-11.05.2024)
 *  [Backend Meeting Note 5 - 10.05.2024](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Meeting-5-%E2%80%90-10.05.2024)
