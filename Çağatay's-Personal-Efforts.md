@@ -7,3 +7,8 @@
 | Creating [Elicitation Questions Page](https://github.com/bounswe/bounswe2024group1/wiki/Elicitation-Questions) | Documentation | 15 min | 15 min
 | Taking the [9th](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-9) and [10th](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-10) meeting notes during the meeting, then uploaded. | Documentation | 20 min | 20 min
 | Creating [Sequence Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Sequence-Diagram) | Documentation | 5 hours | 7 hours
+| Learning SpringBoot | Research | 5hr | 5hr  |
+| Implement POST upvote API | Design & Implementation | 1 hour | 2 hours |
+| Implement DELETE upvote API | Design & Implementation | 1 hour | 1 hours |
+| Implement POST comments API | Design & Implementation | 1 hour | 2 hours |
+
