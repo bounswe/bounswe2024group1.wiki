@@ -193,6 +193,17 @@ The biggest challenge for me was lack of experience in backend development. Firs
 
 ### 2.10. Atakan Yaşar
 
+The most important issues:
+- [#126](https://github.com/bounswe/bounswe2024group1/issues/126)
+- [#119](https://github.com/bounswe/bounswe2024group1/issues/119)
+- 
+
+The most important pull requests:
+- [#245](https://github.com/bounswe/bounswe2024group1/pull/245)
+- [#256](https://github.com/bounswe/bounswe2024group1/pull/259)
+- [#312](https://github.com/bounswe/bounswe2024group1/pull/312)
+
+
 ## Honor Code Statements
 
 ### ENES BASER
