@@ -193,15 +193,30 @@ The biggest challenge for me was lack of experience in backend development. Firs
 
 ### 2.10. Atakan Yaşar
 
-The most important issues:
-- [#126](https://github.com/bounswe/bounswe2024group1/issues/126)
-- [#119](https://github.com/bounswe/bounswe2024group1/issues/119)
-- 
+| Most important issues |
+|------------|
+| [#126](https://github.com/bounswe/bounswe2024group1/issues/126) |
+| [#271](https://github.com/bounswe/bounswe2024group1/issues/271) |
+| [#313](https://github.com/bounswe/bounswe2024group1/issues/313) |
 
-The most important pull requests:
-- [#245](https://github.com/bounswe/bounswe2024group1/pull/245)
-- [#256](https://github.com/bounswe/bounswe2024group1/pull/259)
-- [#312](https://github.com/bounswe/bounswe2024group1/pull/312)
+| Most important pull requests |
+|------------|
+|[#245](https://github.com/bounswe/bounswe2024group1/pull/245)  |
+|[#259](https://github.com/bounswe/bounswe2024group1/pull/259)  |
+|[#312](https://github.com/bounswe/bounswe2024group1/pull/312)  |
+ 
+| Implemented APIs | Related Issue | Related Pull Request |
+|------------|-----------|-----------|
+| GET /recipes/{recipeId}/bookmarks | [#178](https://github.com/bounswe/bounswe2024group1/issues/178)| [#187](https://github.com/bounswe/bounswe2024group1/pull/187)  
+| POST /recipes/{recipeId}/bookmarks | [#179](https://github.com/bounswe/bounswe2024group1/issues/179)| [#186](https://github.com/bounswe/bounswe2024group1/pull/186) 
+| DELETE /recipes/{recipeId}/bookmarks | [#180](https://github.com/bounswe/bounswe2024group1/issues/180)| [#259](https://github.com/bounswe/bounswe2024group1/pull/259) 
+| GET /dishes/{dishId} | [#294](https://github.com/bounswe/bounswe2024group1/issues/294) | [#295](https://github.com/bounswe/bounswe2024group1/pull/295) 
+| PUT /users/{userId} | [#302](https://github.com/bounswe/bounswe2024group1/issues/302) | [#303](https://github.com/bounswe/bounswe2024group1/pull/303) 
+
+| Implemented Unit Tests | Related Issue | Related Pull Request |
+|------------|-----------|-----------|
+| Dish Controller Unit Test | [#311](https://github.com/bounswe/bounswe2024group1/issues/311)| [#312](https://github.com/bounswe/bounswe2024group1/pull/312)  
+
 
 
 ## Honor Code Statements
