@@ -167,6 +167,16 @@ Formatting response type should exactly match with the expectation of frontend t
 
 ### 2.5. Çağatay Çolak
 
+| Task       | Related Issue |
+|------------|----------
+| Implement POST upvote API | [#285](https://github.com/bounswe/bounswe2024group1/issues/285)|
+| Implement DELETE upvote API | [#284](https://github.com/bounswe/bounswe2024group1/issues/284)|
+| Implement POST comments API | [#177](https://github.com/bounswe/bounswe2024group1/issues/177)|
+
+I have worked with the backend team and wrote the apis related with the comments and upvote features. Here is my [personal effort page](https://github.com/bounswe/bounswe2024group1/wiki/%C3%87a%C4%9Fatay's-Personal-Efforts).
+
+The main difficulty that I faced was the framework we worked on, as I have no experience with Spring Boot. However, since I know the fundamentals of backend and web development, I easily adapted to the framework and was able to start writing some endpoints.
+
 ### 2.6. Aslı Gök
 
 ### 2.7. Boray Kasap
