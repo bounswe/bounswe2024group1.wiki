@@ -205,7 +205,7 @@ The biggest challenge for me was lack of experience in backend development. Firs
 |[#259](https://github.com/bounswe/bounswe2024group1/pull/259)  |
 |[#312](https://github.com/bounswe/bounswe2024group1/pull/312)  |
  
-| Implemented APIs | Related Issue | Related Pull Request |
+| Implemented APIs | Sample Requests and Responses | Related Pull Request |
 |------------|-----------|-----------|
 | GET /recipes/{recipeId}/bookmarks | [#178](https://github.com/bounswe/bounswe2024group1/issues/178)| [#187](https://github.com/bounswe/bounswe2024group1/pull/187)  
 | POST /recipes/{recipeId}/bookmarks | [#179](https://github.com/bounswe/bounswe2024group1/issues/179)| [#186](https://github.com/bounswe/bounswe2024group1/pull/186) 
