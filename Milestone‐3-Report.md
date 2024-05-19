@@ -193,6 +193,11 @@ I have worked with the backend team and wrote the apis related with the comments
 The main difficulty that I faced was the framework we worked on, as I have no experience with Spring Boot. However, since I know the fundamentals of backend and web development, I easily adapted to the framework and was able to start writing some endpoints.
 
 ### 2.6. Aslı Gök
+The most important issues: [#150](https://github.com/bounswe/bounswe2024group1/issues/150), [#147](https://github.com/bounswe/bounswe2024group1/issues/147).
+
+I was in the frontend team with Efe and Nazire, tried to learn the basics of frontend development and worked on some pages.
+
+The main difficulty I have encountered during the course was that I had no experience in most topics regarding the implementation, so learning them in a very limited time and implementing simultaneously were so challenging which I couldn't manage well. At least I have tried with the help of my teammates, so I am happy for that. My other contributions can be seen under [my personal effort page](https://github.com/bounswe/bounswe2024group1/wiki/Asl%C4%B1's-Personal-Efforts)
 
 ### 2.7. Boray Kasap
 
