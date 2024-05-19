@@ -1,4 +1,4 @@
-## Week 1: (13-19 February)
+## Week 1: (12-18 February)
 
 | Task                                                                                   | Type            | Estimated Time | Time Taken |
 |----------------------------------------------------------------------------------------|-----------------|----------------|------------|
@@ -12,7 +12,7 @@
 | Filled in my favorite repo in the Favorite Repos page                                  | Research        | 15 min         | 15 min     |
 
 ---
-## Week 2: (20-27 February)
+## Week 2: (19-25 February)
 
 | Task                                                 | Type            | Estimated Time | Time Taken |
 |------------------------------------------------------|-----------------|----------------|------------|
@@ -20,21 +20,21 @@
 | Reopened and closed issue for my favorite GitHub repo| Task Management | 10 min         | 10 min     |
 | Added personal pages to the sidebar                  | Documentation   | 10 min         | 20 min     |
 
-## Week 3: (28 February - 5 March)
+## Week 3: (26 February - 53 March)
 
 | Task                                                                                       | Type     | Estimated Time | Time Taken |
 |--------------------------------------------------------------------------------------------|----------|----------------|------------|
 | Did preliminary research for SparQL, Wikidata, Linked Data                                 | Research | 1 hrs          | 1 hrs      |
 
 
-## Week 4: (6-12 March)
+## Week 4: (4-10 March)
 | Task                                                                                       | Type     | Estimated Time | Time Taken |
 |--------------------------------------------------------------------------------------------|----------|----------------|------------|
 | Did additional research for our domain and the specific use-cases of Wikidata in our domain| Research | 1.5 hrs        | 2 hrs      |
 | Introducted Wikidata to the team in our requirements design meeting                     | Meeting  | 30 min           | 30 min    |
 
 
-## Week 5: (13-18 March)
+## Week 5: (11-17 March)
 
 | Task                                                                                   | Type            | Estimated Time | Time Taken |
 |----------------------------------------------------------------------------------------|-----------------|----------------|------------|
@@ -45,3 +45,55 @@
 |       Chore          |          10 min      | 10 min       |
 | Reviewed the mockups and put in comments for points of improvement.  |       Chore          |          30 min      | 30 min       |
 | Built a filter modal page in mockups.  |       Chore          |          15 min      | 25 min       |
+
+## Week 6: (18-24 March)
+
+| Task                                                                                   | Type            | Estimated Time | Time Taken |
+|----------------------------------------------------------------------------------------|-----------------|----------------|------------| Reviewed requirements.  |       Chore          |          15 min      | 25 min       |
+
+## Week 7: (25-31 March)
+
+| Task                                                                                   | Type            | Estimated Time | Time Taken |
+|----------------------------------------------------------------------------------------|-----------------|----------------|------------|
+
+## Week 8: (25-31 March)
+
+| Task                                                                                   | Type            | Estimated Time | Time Taken |
+|----------------------------------------------------------------------------------------|-----------------|----------------|------------|
+
+## Week 10: (1-7 April)
+
+| Task                                                                                   | Type            | Estimated Time | Time Taken |
+|----------------------------------------------------------------------------------------|-----------------|----------------|------------|
+
+
+## Week 11: (8-14 April)
+
+| Task                                                                                   | Type            | Estimated Time | Time Taken |
+|----------------------------------------------------------------------------------------|-----------------|----------------|------------|
+
+## Week 9: (15-21 April)
+
+| Task                                                                                   | Type            | Estimated Time | Time Taken |
+|----------------------------------------------------------------------------------------|-----------------|----------------|------------|
+
+## Week 12: (22-28 April)
+
+| Task                                                                                   | Type            | Estimated Time | Time Taken |
+|----------------------------------------------------------------------------------------|-----------------|----------------|------------|
+
+## Week 13: (22-28 April)
+
+| Task                                                                                   | Type            | Estimated Time | Time Taken |
+|----------------------------------------------------------------------------------------|-----------------|----------------|------------|
+
+
+## Week 14: (29-5 May)
+
+| Task                                                                                   | Type            | Estimated Time | Time Taken |
+|----------------------------------------------------------------------------------------|-----------------|----------------|------------|
+
+## Week 15: (29-5 May)
+
+| Task                                                                                   | Type            | Estimated Time | Time Taken |
+|----------------------------------------------------------------------------------------|-----------------|----------------|------------|
