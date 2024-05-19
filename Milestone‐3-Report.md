@@ -210,7 +210,9 @@ In terms of devops, I've set up an [S3 Mock in our Docker Compose](https://githu
 
 I've also reviewed all the PRs I was asked for a review on.
 
-I've closed a total of [19 issues since the second milestone](https://github.com/bounswe/bounswe2024group1/issues?q=is:issue+assignee:mmtftr+closed:%3E2024-04-30+is:closed+)
+I've closed a total of [19 issues since the second milestone](https://github.com/bounswe/bounswe2024group1/issues?q=is:issue+assignee:mmtftr+closed:%3E2024-04-30+is:closed+).
+
+I've merged a total of [26 PRs since the second milestone](https://github.com/bounswe/bounswe2024group1/pulls?q=is:pr+assignee:mmtftr+closed:%3E2024-05-01+is:merged+).
 #### Challenges faced
 
 During implementation, I realized that manually implementing API calls was error-prone and time-consuming. This is why I've researched and found a tool that generates API client code from OpenAPI specs. The challenge here was finding the correct tool and configuring it to work with our project. Many tools either didn't have the featureset we needed or were not well-documented. I ended up finding one that fits our use case and had to adjust the API spec slightly to work with that tool. This tool saved us a lot of time and effort in the long run and sped up implementation massively by making API calls a breeze.
