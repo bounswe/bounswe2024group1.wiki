@@ -17,12 +17,12 @@ guest users are able to search for the dishes, view dish pages and view recipes 
 
 | Deliverable | Status |
 | -------- | ------- |
-| [Github Repository]() | Completed ✔️|
-| [Release Tag]() | Completed ✔️|
-| [Deployed Application]() | Completed ✔️|
-| [APK for Mobile Application]() | Completed ✔️|
-| [API Documentation]() | Completed ✔️|
-| [Requirements]() | Completed ✔️|
+| [Github Repository](https://github.com/bounswe/bounswe2024group1) | Completed ✔️|
+| [Release Tag](https://github.com/bounswe/bounswe2024group1/releases/tag/Group1-Practice-App-Release-v0.2) | Completed ✔️|
+| [Deployed Application](https://semantic-cuisine-wh4f2.ondigitalocean.app/) | Completed ✔️|
+| [APK for Mobile Application](https://github.com/bounswe/bounswe2024group1/releases/download/Group1-Practice-App-Release-v0.2/application-7f6a1907-6751-49d6-9f4f-6ae246e7acbe.apk) | Completed ✔️|
+| [API Documentation](https://github.com/bounswe/bounswe2024group1/blob/main/swagger/openapi.yml) | Completed ✔️|
+| [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements) | Completed ✔️|
 | [Class Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Class-Diagram) | Completed ✔️ |
 | [Use Case Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Use-Case-Diagram) | Completed ✔️|
 | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Sequence-Diagram) | Completed ✔️|
