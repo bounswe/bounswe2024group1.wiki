@@ -392,6 +392,8 @@ The biggest challenge for me was lack of experience in backend development. Firs
 | Implement Navigation UI | [#284](https://github.com/bounswe/bounswe2024group1/issues/211)|
 | Implement Recipe Creation Page| [#212](https://github.com/bounswe/bounswe2024group1/issues/212)|
 ### My Top 3 most important pull requests
+| Task       | Related Issue |
+|------------|----------
 | Implement The Design For The Bookmarks Page | [#299](https://github.com/bounswe/bounswe2024group1/pull/299)|
 | Implement The Navigation System For the Mobile Project | [#300](https://github.com/bounswe/bounswe2024group1/pull/300)|
 | Implement The Search Functionality For the Mobile Project | [#304](https://github.com/bounswe/bounswe2024group1/pull/304)|
