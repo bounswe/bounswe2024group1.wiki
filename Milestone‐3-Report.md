@@ -40,10 +40,20 @@ One can create an account with their desired email address and password to sign 
 ### 1.5 Challenges, Strategies, and Reflections
 
 ### 1.5.1. Frontend
+For the frontend, we had several challenges such as proper error handling, API incompatibility, missing validation checks, and onboarding of developers into the project.
+
+For the error handling, our challenge was handling the various types of errors that can happen (i.e. network errors, api errors, internal server errors, parsing errors) and convert the error into a common format which would allow us to show it to the user. We decided to build our custom fetcher that validates and handles errors in a safe manner and returns the errors in a unified structure. We further added unit tests to ensure that edge cases are validated and that this critical part of the project is validated continuously.
+
+For API incompatibility, our biggest challenge was when backend and frontend disagreed on the API contract. Sometimes the API specification had missing items, so we had to add them or adjust them on the API spec. We created a new WhatsApp group to quickly fix these disagreements. This group consisted of the members that worked on the API integration part of the implementation on the backend and frontend teams.
+
+For validation checks, a big challenge was correctly rendering UI depending on the authentication state of the application. Some authentication required buttons like “Follow” “Bookmark” must only be shown when authenticated.
+
+Finally, we had challenges with onboarding developers in the frontend team. For this, we organized a meeting (Frontend Meeting 3) where the lead introduced the codebase and the repository was set up in each member’s machine. We also talked about good practices in general in Web development.
 
 #### 1.5.2. Mobile
 
 #### 1.5.3. DevOps
+For devops, the challenges we faced were mostly with usage of CI which is Github Actions. After the addition of CI to our workflow, we had cases where team members forgot to check CI before merging their code into the `develop` branch. We also had problems with commit hooks, they were not working correctly in some cases and were not as strict as the CI which led to commits passing `pre-commit` checks but failing CI. We went through several iterations of the CI and the `pre-commit` hook to fix these issues.
 
 #### 1.5.4. Backend
 
