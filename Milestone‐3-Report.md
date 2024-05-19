@@ -34,7 +34,7 @@ guest users are able to search for the dishes, view dish pages and view recipes 
 
 
 ### 1.4 Information to Test the Application
-One can create an account with their desired email address and password to sign up and test our application in any way they like.
+Information on the basic functionality of our application can be found in our wiki [here](https://github.com/bounswe/bounswe2024group1/wiki/Basic-Functionality)
 
 
 ### 1.5 Challenges, Strategies, and Reflections
