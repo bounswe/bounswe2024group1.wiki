@@ -68,8 +68,18 @@ One can create an account with their desired email address and password to sign 
 I have implemented the code that is responsible for adding a comment to recipe pages.
 
 ### 2.3. Nazire Ata
-The most important issues I worked on are [#146](https://github.com/bounswe/bounswe2024group1/issues/146) [#218](https://github.com/bounswe/bounswe2024group1/issues/218) and [#289](https://github.com/bounswe/bounswe2024group1/issues/289).
-My most important pull requests are [#240](https://github.com/bounswe/bounswe2024group1/pull/240) [#256](https://github.com/bounswe/bounswe2024group1/pull/256) and [#291](https://github.com/bounswe/bounswe2024group1/pull/291).
+**Most important issues I worked on:**
+
+- [#146](https://github.com/bounswe/bounswe2024group1/issues/146) - Implement Recipe Card UI
+- [#289](https://github.com/bounswe/bounswe2024group1/issues/289) - Implement AddComments Component UI
+- [#314](https://github.com/bounswe/bounswe2024group1/issues/314) - Implement Unit Test for Bookmarkers
+
+**My most important pull requests:**
+
+- [#240](https://github.com/bounswe/bounswe2024group1/pull/240) - Comment & Comments Page
+- [#256](https://github.com/bounswe/bounswe2024group1/pull/256) - Bookmarks Page
+- [#273](https://github.com/bounswe/bounswe2024group1/pull/273) - Bookmarkers Component
+
 	
 I worked on the frontend part of this project under Mehmet Efe’s leadership, and I implemented many components that can be found on my [Personal Efforts](https://github.com/bounswe/bounswe2024group1/wiki/Nazire's-Personal-Efforts) page. 
 
