@@ -373,7 +373,19 @@ I worked with the backend team. I wrote most of the unit tests and added github 
 The biggest challenge for me was lack of experience in backend development. First, I spent some time understanding how different components of Spring framework relate to each other. Watched some YouTube tutorials in that regard and tried to figure out how everything worked altogether in harmony from our existing codebase. Then I asked for help from Enes and Atakan. They helped me out a lot and I could contribute to some parts. Another challenge was adding GitHub Actions to the frontend part of our project. I was inexperienced in that also. Efe’s feedbacks made my job much easier. Apparently, helpful teammates are such a blessing.
 
 ### 2.8. Yiğit Memceroktay
+I mostly worked on the mobile side of the project
+### My Top 3 most important issues
+| Task       | Related Issue |
+|------------|----------
+| Implement The Design For The Bookmarks Page | [#209](https://github.com/bounswe/bounswe2024group1/issues/209)|
+| Implement Navigation UI | [#284](https://github.com/bounswe/bounswe2024group1/issues/211)|
+| Implement Recipe Creation Page| [#212](https://github.com/bounswe/bounswe2024group1/issues/212)|
+### My Top 3 most important pull requests
+| Implement The Design For The Bookmarks Page | [#299](https://github.com/bounswe/bounswe2024group1/pull/299)|
+| Implement The Navigation System For the Mobile Project | [#300](https://github.com/bounswe/bounswe2024group1/pull/300)|
+| Implement The Search Functionality For the Mobile Project | [#304](https://github.com/bounswe/bounswe2024group1/pull/304)|
 
+One of the biggest challenges I faced during the mobile project was dealing with miscommunication with a team member who was supposed to work alongside me. This individual did not meet their responsibilities, which led to a significant increase in my workload. As a result, I found myself having to take on much more than initially planned. This experience was quite stressful and required me to manage my time and resources more effectively to ensure the project was completed on time However, the project could not be completed on time. Reflecting on this situation, I learned the importance of clear communication and accountability within a team. It highlighted the need for regular check-ins and updates to ensure everyone is on track and aware of their tasks. 
 ### 2.9. Yüksel Eren Şen
 
 ### 2.10. Atakan Yaşar
