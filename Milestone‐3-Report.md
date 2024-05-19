@@ -234,7 +234,20 @@ The biggest challenge for me was lack of experience in backend development. Firs
 |  [Backend Meeting Note 6 - 11.05.2024](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Meeting-6-%E2%80%90-11.05.2024)|
 |  [Backend Meeting Note 5 - 10.05.2024](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Meeting-5-%E2%80%90-10.05.2024)|
 |  [Backend Meeting Note 4 - 07.05.2024](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Meeting-4-%E2%80%90-07.05.2024)|
-|  [Frontend Meeting Note 3 - 07.05.2024](https://github.com/bounswe/bounswe2024group1/wiki/Frontend-Meeting-3-%E2%80%90-07.05.2024)|
+|  [Backend Meeting Note 3 - 06.05.2024](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Meeting-3-%E2%80%90-06.05.2024)|
+
+_**Teamwork**_
+* Worked with Enes for planning of backend implementations.
+* Helped and reviewed Boray's and Ufuk's contributions.
+* Communicated with Efe for solving production bugs.
+
+_**Lessons Learned**_
+* Avoid cyclic dependencies for both backend services and entity mappings, which may cause infinite recursion. We should have designed them more carefully.
+* Override toString method for safety in case of cyclic dependency.
+* Do not forget OnCascade and text limit annotations.
+* Avoid duplication of DTOs. There may be a lot of them at the end, which may cause complexity while solving bugs.
+* Don't postpone unit test.
+
 
 ## Honor Code Statements
 
