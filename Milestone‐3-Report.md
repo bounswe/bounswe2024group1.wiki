@@ -225,7 +225,16 @@ The biggest challenge for me was lack of experience in backend development. Firs
 | Make Dishes Nullable | [#287](https://github.com/bounswe/bounswe2024group1/issues/287)| [#288](https://github.com/bounswe/bounswe2024group1/pull/288) |  
 | Critical Bugs Appeared on Deployment | [#313](https://github.com/bounswe/bounswe2024group1/issues/313)| [#317](https://github.com/bounswe/bounswe2024group1/pull/317) |  
 
+| Devops | Related Issue | Related Pull Request |
+|------------|-----------|-----------|
+| CI/CD for backend | [#119](https://github.com/bounswe/bounswe2024group1/issues/119)| [#132](https://github.com/bounswe/bounswe2024group1/pull/132), [#310](https://github.com/bounswe/bounswe2024group1/pull/310)  |
 
+| Meeting Notes |
+|------------|
+|  [Backend Meeting Note 6 - 11.05.2024](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Meeting-6-%E2%80%90-11.05.2024)|
+|  [Backend Meeting Note 5 - 10.05.2024](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Meeting-5-%E2%80%90-10.05.2024)|
+|  [Backend Meeting Note 4 - 07.05.2024](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Meeting-4-%E2%80%90-07.05.2024)|
+|  [Frontend Meeting Note 3 - 07.05.2024](https://github.com/bounswe/bounswe2024group1/wiki/Frontend-Meeting-3-%E2%80%90-07.05.2024)|
 
 ## Honor Code Statements
 
