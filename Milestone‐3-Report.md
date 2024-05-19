@@ -250,6 +250,13 @@ I have implemented the code that is responsible for adding a comment to recipe p
 
 This is the first and only unit test I ever wrote, and it has 2 simple tests in it. The first test is to see if an error state is displayed when there is an error, and the second one basically tests if the Bookmarkers component will pop up on click. I had a hard time understanding how vi.mock works, but with the help of Efe, I managed to write these simple tests. I believe it was good practice for future projects.
 
+**Descriptions of third-party APIs and the API functions**
+
+To get the bookmarkers of a recipe with id 1, the API call looks like:
+
+GET /api/v1/recipes/1/bookmarks and it returns a response with content type application/json in the form:
+
+
 	
 I worked on the frontend part of this project under Mehmet Efe’s leadership, and I implemented many components that can be found on my [Personal Efforts](https://github.com/bounswe/bounswe2024group1/wiki/Nazire's-Personal-Efforts) page. 
 
