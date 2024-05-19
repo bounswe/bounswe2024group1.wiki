@@ -46,7 +46,7 @@ For the error handling, our challenge was handling the various types of errors t
 
 For API incompatibility, our biggest challenge was when backend and frontend disagreed on the API contract. Sometimes the API specification had missing items, so we had to add them or adjust them on the API spec. We created a new WhatsApp group to quickly fix these disagreements. This group consisted of the members that worked on the API integration part of the implementation on the backend and frontend teams.
 
-For validation checks, a big challenge was correctly rendering UI depending on the authentication state of the application. Some authentication required buttons like “Follow” “Bookmark” must only be shown when authenticated.
+For validation checks, a big challenge was correctly rendering UI depending on the authentication state of the application. Some authentication required buttons like “Follow” “Bookmark” must only be shown when authenticated. We resolved this by reviewing this several times and cross-checking with the UI design.
 
 Finally, we had challenges with onboarding developers in the frontend team. For this, we organized a meeting (Frontend Meeting 3) where the lead introduced the codebase and the repository was set up in each member’s machine. We also talked about good practices in general in Web development.
 
