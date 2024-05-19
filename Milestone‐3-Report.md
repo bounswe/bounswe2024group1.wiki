@@ -27,7 +27,7 @@ guest users are able to search for the dishes, view dish pages and view recipes 
 | [Use Case Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Use-Case-Diagram) | Completed ✔️|
 | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Sequence-Diagram) | Completed ✔️|
 | [Activity Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Activitiy-Diagrams) | Completed ✔️|
-| [Project Plan]() | Completed ✔️|
+| [Project Plan](https://github.com/orgs/bounswe/projects/54/views/4?sliceBy%5Bvalue%5D=Customer+Milestone+3) | Completed ✔️|
 | [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group1/wiki/Responsibility-Assignment-Matrix) | Completed ✔️ |
 
 ### 1.3 Instructions to Build & Deploy 
