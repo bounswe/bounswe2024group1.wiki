@@ -82,6 +82,7 @@ I have implemented the code that is responsible for adding a comment to recipe p
 
 
 **Description of Bookmarkers.test.tsx:**
+
 This is the first and only unit test I ever wrote, and it has 2 simple tests in it. The first test is to see if an error state is displayed when there is an error, and the second one basically tests if the Bookmarkers component will pop up on click. I had a hard time understanding how vi.mock works, but with the help of Efe, I managed to write these simple tests. I believe it was good practice for future projects.
 
 	
