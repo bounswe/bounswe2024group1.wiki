@@ -215,7 +215,15 @@ The biggest challenge for me was lack of experience in backend development. Firs
 
 | Implemented Unit Tests | Related Issue | Related Pull Request |
 |------------|-----------|-----------|
-| Dish Controller Unit Test | [#311](https://github.com/bounswe/bounswe2024group1/issues/311)| [#312](https://github.com/bounswe/bounswe2024group1/pull/312)  
+| Dish Controller Unit Test | [#311](https://github.com/bounswe/bounswe2024group1/issues/311)| [#312](https://github.com/bounswe/bounswe2024group1/pull/312)  |
+
+| Solved Bugs | Related Issue | Related Pull Request |
+|------------|-----------|-----------|
+| Missing Field GET recipe API | [#243](https://github.com/bounswe/bounswe2024group1/issues/243)| [#251](https://github.com/bounswe/bounswe2024group1/pull/251) |  
+| Missing Fields in Response GET /users/me | [#250](https://github.com/bounswe/bounswe2024group1/issues/250)| [#265](https://github.com/bounswe/bounswe2024group1/pull/265) |  
+| Refactor of Recipe Entity | [#271](https://github.com/bounswe/bounswe2024group1/issues/271)| [#272](https://github.com/bounswe/bounswe2024group1/pull/272), [#282](https://github.com/bounswe/bounswe2024group1/pull/282) |  
+| Make Dishes Nullable | [#287](https://github.com/bounswe/bounswe2024group1/issues/287)| [#288](https://github.com/bounswe/bounswe2024group1/pull/288) |  
+| Critical Bugs Appeared on Deployment | [#313](https://github.com/bounswe/bounswe2024group1/issues/313)| [#317](https://github.com/bounswe/bounswe2024group1/pull/317) |  
 
 
 
@@ -251,5 +259,12 @@ Related to the submission of all the project deliverables for the project of the
 
 - I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
 
+### ATAKAN YASAR
 
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, ATAKAN YASAR , declare that:
 
+- I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
+
+- All the material that I am submitting related to my project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by myself.
+
+- I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
