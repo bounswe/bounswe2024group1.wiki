@@ -61,6 +61,7 @@
 - [Yiğit Memceroktay](https://github.com/bounswe/bounswe2024group1/wiki/Yi%C4%9Fit's-Personal-Efforts)
 - [Ufuk Altunbulak](https://github.com/bounswe/bounswe2024group1/wiki/Ufuk-Altunbulak's-Personal-Efforts)
 - [Boray Kasap](https://github.com/bounswe/bounswe2024group1/wiki/Boray's-Personal-Efforts)
+- [Atakan Yasar](https://github.com/bounswe/bounswe2024group1/wiki/Atakan's-Personal-Efforts)
 
 
 ### [Assignments ✏️  ](https://github.com/bounswe/bounswe2024group1/wiki/Assignments)
