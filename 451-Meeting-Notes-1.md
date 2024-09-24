@@ -1,4 +1,4 @@
-## 📅  Date
+## 📅  Date 24.09.2024
 ### ✔️ _Participant List_
 
 - [X] Mehmet Efe AKCA
