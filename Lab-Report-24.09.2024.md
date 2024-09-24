@@ -16,13 +16,13 @@
 
 2. Choose one standard to adopt from W3C, Web Annotation Data Model, Activity Streams 2.0, or WCAG 2.2.
 
-3. Update Personal Effort Pages
+3. Update Personal Pages
 
 4. Update Effort Pages
 
 5. Organize old wikipages
 
-6. Archieve old github repo
+6. Archive old github repo
 
 7. Update communication plan
 
