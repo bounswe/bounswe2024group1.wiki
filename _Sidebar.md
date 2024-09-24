@@ -19,7 +19,7 @@
 - [Mehmet Efe Akça](https://github.com/bounswe/bounswe2024group1/wiki/Mehmet-Efe-Ak%C3%A7a)
 - [Tarık Can Özden](https://github.com/bounswe/bounswe2024group1/wiki/Tar%C4%B1k-Can-%C3%96zden)
 - [Aslı Gök](https://github.com/bounswe/bounswe2024group1/wiki/Asl%C4%B1-G%C3%B6k)
-- [Nazire Ata]
+- [Nazire Ata](https://github.com/bounswe/bounswe2024group1/wiki/Nazire-Ata)
 - [Enes Başer]
 - [Atakan Yaşar](https://github.com/bounswe/bounswe2024group1/wiki/Atakan-Yasar)
 - [Ahmet Enes Semerci]
