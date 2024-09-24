@@ -26,7 +26,9 @@
 
 7. Update communication plan
 
-8. Discussed requirements:
+8. Feedbacks about issue and pull request templates
+
+9. Discussed requirements:
 * - A feed for followed content and new questions by language
 *  - email/password login for user authentication.
 *  - Posts should include programming language tags, with features for comments, upvotes/downvotes, editing, and deletion by users.
