@@ -19,7 +19,7 @@
 - [Aslı Gök](https://github.com/bounswe/bounswe2024group1/wiki/Asl%C4%B1-G%C3%B6k)
 - [Nazire Ata]
 - [Enes Başer]
-- [Atakan Yaşar]
+- [Atakan Yaşar](https://github.com/bounswe/bounswe2024group1/wiki/Atakan-Yasar)
 - [Ahmet Enes Semerci]
 - [Çağatay Çolak](https://github.com/bounswe/bounswe2024group1/wiki/%C3%87a%C4%9Fatay-%C3%87olak)
 
