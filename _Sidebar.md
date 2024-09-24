@@ -12,6 +12,9 @@
 - [Wikidata Query Service Guidlines and Resources ❓](https://github.com/bounswe/bounswe2024group1/wiki/Wikidata-API-and-Wikidata-Query-Service-Guidlines)
 - [Communication Plan ☎️ ](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan)
 
+### [Responsibility Assigment Matrix ☑️ ](https://github.com/bounswe/bounswe2024group1/wiki/Responsibility-Assignment-Matrix)
+
+
 <details>
 <summary> 352 Sidebar </summary>
 
