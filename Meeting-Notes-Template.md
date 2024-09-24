@@ -2,14 +2,12 @@
 ### ✔️ _Participant List_
 
 - [X] Mehmet Efe AKCA
-- [X] Ufuk ALTUNBULAK
 - [X] Nazire ATA
 - [X] Enes BASER
 - [X] Cagatay COLAK
 - [X] Aslı GOK
-- [X] Boray KASAP
-- [X] Yiğit OKTAY
-- [X] Yüksel Eren SEN
+- [X] Tarık Can Özden
+- [X] Ahmet Enes Semerci
 - [X] Atakan YASAR
 
 ### 📑  _Agenda_
