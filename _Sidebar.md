@@ -19,7 +19,7 @@
 ### Personal Pages 🌟
 - [Mehmet Efe Akça]
 - [Tarık Can Özden]
-- [Aslı Gök]
+- [Aslı Gök](https://github.com/bounswe/bounswe2024group1/wiki/Asl%C4%B1-G%C3%B6k)
 - [Nazire Ata]
 - [Enes Başer]
 - [Atakan Yaşar]
