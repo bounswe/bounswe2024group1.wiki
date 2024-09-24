@@ -1,3 +1,5 @@
+# [Welcome 🏡](https://github.com/bounswe/bounswe2024group1/wiki)
+
 ### [CMPE352 ARCHIVE](https://github.com/bounswe/bounswe2024group1/wiki/CMPE352-ARCHIVE)
 
 
@@ -5,6 +7,10 @@
 
 *  [Meeting Note 1 - 18.02.2024](https://github.com/bounswe/bounswe2024group1/wiki/451-Meeting-Notes-1)
 
+### [Guidelines and Resources 🗺️ ](https://github.com/bounswe/bounswe2024group1/wiki/352-Guidlines-and-Resources)
+- [Issue Creation Guidlines ❓ ](https://github.com/bounswe/bounswe2024group1/wiki/Issue%E2%80%90Creation%E2%80%90Guidlines)
+- [Wikidata Query Service Guidlines and Resources ❓](https://github.com/bounswe/bounswe2024group1/wiki/Wikidata-API-and-Wikidata-Query-Service-Guidlines)
+- [Communication Plan ☎️ ](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan)
 
 <details>
 <summary> 352 Sidebar </summary>
