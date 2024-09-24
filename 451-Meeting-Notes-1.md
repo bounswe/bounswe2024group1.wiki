@@ -41,5 +41,6 @@
 3. Updated Communication and General Plan
 4. Opened issue for templates [#322](https://github.com/bounswe/bounswe2024group1/issues/322)
 5. Closed expiring issues and branches
+6. Updated Personal Pages
 
 ### ➕ _Additional Notes_
