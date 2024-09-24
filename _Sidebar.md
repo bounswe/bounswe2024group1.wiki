@@ -21,7 +21,7 @@
 - [Enes Başer]
 - [Atakan Yaşar]
 - [Ahmet Enes Semerci]
-- [Çağatay Çolak]
+- [Çağatay Çolak](https://github.com/bounswe/bounswe2024group1/wiki/%C3%87a%C4%9Fatay-%C3%87olak)
 
 ### Document Templates 📂
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-Template)
