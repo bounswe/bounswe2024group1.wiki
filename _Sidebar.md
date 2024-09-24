@@ -1,7 +1,13 @@
+### [CMPE352 ARCHIVE](https://github.com/bounswe/bounswe2024group1/wiki/CMPE352-ARCHIVE)
+
+
+### [Meeting Notes 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/451-Meeting-Notes)
+
+*  [Meeting Note 1 - 18.02.2024](https://github.com/bounswe/bounswe2024group1/wiki/451-Meeting-Notes-1)
+
+
 <details>
 <summary> 352 Sidebar </summary>
-
-## [CMPE352 ARCHIVE](https://github.com/bounswe/bounswe2024group1/wiki/CMPE352-ARCHIVE)
 
 ### [Guidelines and Resources 🗺️ ](https://github.com/bounswe/bounswe2024group1/wiki/352-Guidlines-and-Resources)
 - [Contribution Guide](https://github.com/bounswe/bounswe2024group1/wiki/352-Contribution-Guide)
