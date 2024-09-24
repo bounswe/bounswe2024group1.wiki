@@ -11,6 +11,8 @@
 - [Issue Creation Guidlines ❓ ](https://github.com/bounswe/bounswe2024group1/wiki/Issue%E2%80%90Creation%E2%80%90Guidlines)
 - [Wikidata Query Service Guidlines and Resources ❓](https://github.com/bounswe/bounswe2024group1/wiki/Wikidata-API-and-Wikidata-Query-Service-Guidlines)
 - [Communication Plan ☎️ ](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan)
+- [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements
+)
 
 ### [Responsibility Assigment Matrix ☑️ ](https://github.com/bounswe/bounswe2024group1/wiki/Responsibility-Assignment-Matrix)
 
@@ -28,6 +30,7 @@
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-Template)
 - [Personal Wiki Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Wiki-Template)
 - [Personal Effort Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Effort-Template)
+
 
 <details>
 <summary> 352 Sidebar </summary>
