@@ -27,11 +27,11 @@
 7. Update communication plan
 
 8. Discussed requirements:
-- A feed for followed content and new questions by language
-- email/password login for user authentication.
-- Posts should include programming language tags, with features for comments, upvotes/downvotes, editing, and deletion by users.
-- Allow users to follow and unfollow each other, enabling interaction across the platform.
-- Semantic search for direct requirements such as mapping "functional" to functional programming language families, with further exploration of semantic data.
+* - A feed for followed content and new questions by language
+*  - email/password login for user authentication.
+*  - Posts should include programming language tags, with features for comments, upvotes/downvotes, editing, and deletion by users.
+*  - Allow users to follow and unfollow each other, enabling interaction across the platform.
+*  - Semantic search for direct requirements such as mapping "functional" to functional programming language families, with further exploration of semantic data.
 
 ### 📌 _Action Items_
 1. 
