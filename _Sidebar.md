@@ -1,8 +1,5 @@
 # [Welcome 🏡](https://github.com/bounswe/bounswe2024group1/wiki)
 
-### [CMPE352 ARCHIVE](https://github.com/bounswe/bounswe2024group1/wiki/CMPE352-ARCHIVE)
-
-
 ### [Meeting Notes 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/451-Meeting-Notes)
 
 *  [Meeting Note 1 - 18.02.2024](https://github.com/bounswe/bounswe2024group1/wiki/451-Meeting-Notes-1)
@@ -26,11 +23,12 @@
 - [Ahmet Enes Semerci]
 - [Çağatay Çolak]
 
-## Document Templates 📂
+### Document Templates 📂
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-Template)
 - [Personal Wiki Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Wiki-Template)
 - [Personal Effort Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Effort-Template)
 
+### [CMPE352 ARCHIVE](https://github.com/bounswe/bounswe2024group1/wiki/CMPE352-ARCHIVE)
 
 <details>
 <summary> 352 Sidebar </summary>
