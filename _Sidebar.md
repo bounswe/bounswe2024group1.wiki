@@ -14,6 +14,15 @@
 
 ### [Responsibility Assigment Matrix ☑️ ](https://github.com/bounswe/bounswe2024group1/wiki/Responsibility-Assignment-Matrix)
 
+### Personal Pages 🌟
+- [Mehmet Efe Akça]
+- [Tarık Can Özden]
+- [Aslı Gök]
+- [Nazire Ata]
+- [Enes Başer]
+- [Atakan Yaşar]
+- [Ahmet Enes Semerci]
+- [Çağatay Çolak]
 
 <details>
 <summary> 352 Sidebar </summary>
