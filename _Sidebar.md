@@ -14,7 +14,7 @@
 ### [Responsibility Assigment Matrix ☑️ ](https://github.com/bounswe/bounswe2024group1/wiki/Responsibility-Assignment-Matrix)
 
 ### Personal Pages 🌟
-- [Mehmet Efe Akça]
+- [Mehmet Efe Akça](https://github.com/bounswe/bounswe2024group1/wiki/Mehmet-Efe-Ak%C3%A7a)
 - [Tarık Can Özden]
 - [Aslı Gök](https://github.com/bounswe/bounswe2024group1/wiki/Asl%C4%B1-G%C3%B6k)
 - [Nazire Ata]
