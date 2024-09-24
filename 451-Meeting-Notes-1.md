@@ -40,6 +40,6 @@
 2. Organized Homepage
 3. Updated Communication and General Plan
 4. Opened issue for templates [#322](https://github.com/bounswe/bounswe2024group1/issues/322)
-5. Opened issue for requirement editing in a collaborative environment for teamwork [#323](https://github.com/bounswe/bounswe2024group1/issues/323)
+5. Closed expiring issues and branches
 
 ### ➕ _Additional Notes_
