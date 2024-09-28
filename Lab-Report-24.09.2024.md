@@ -43,13 +43,13 @@ Towards the first customer milestone, we've planned to deliver the work in the f
 
 Team assignments:
 
-Atakan Yasar - Backend/Mobile
-Asli Gok - Frontend
-Cagatay Colak - Backend
-Enes Baser - Backend
-Nazire Ata - Frontend
-Mehmet Efe Akca - Frontend/Mobile
-Tarik Can Ozden - Frontend
+- Atakan Yasar - Backend/Mobile
+- Asli Gok - Frontend
+- Cagatay Colak - Backend
+- Enes Baser - Backend
+- Nazire Ata - Frontend
+- Mehmet Efe Akca - Frontend/Mobile
+- Tarik Can Ozden - Frontend
 
 ### 📌 _Action Items_
 1. Organized Sidebar [🔗 Issue Link](https://github.com/bounswe/bounswe2024group1/issues/328)
