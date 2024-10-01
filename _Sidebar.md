@@ -30,6 +30,9 @@
 - [Personal Wiki Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Wiki-Template)
 - [Personal Effort Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Effort-Template)
 
+### [Researches 🌐](https://github.com/bounswe/bounswe2024group1/wiki/451-Researches)
+* [Research - W3C Standards](https://github.com/bounswe/bounswe2024group1/wiki/451-Research-%E2%80%90--W3C-Standards)
+
 ### [CMPE352 ARCHIVE](https://github.com/bounswe/bounswe2024group1/wiki/CMPE352-ARCHIVE)
 
 <details>
