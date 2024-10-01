@@ -17,8 +17,17 @@
 2. Discussed the selection of W3C standard of the project
  
 
-7. Elicited requirements with client, received following deliverables (not exhaustive):
+3. Elicited requirements with client, received following deliverables (not exhaustive):
 *  - Implement a recommendation algorithm
+
+4. Discussed recommendation algorithms that can be used:
+   - Vectorization of the users & posts with programming languages to find cosine similarity: 
+        * For each user (0 for languages not followed and 1 for languages followed), 
+        * For each posted question (0 if language not in tags and 1 if language in tags)
+   - Vectorization of the posts with doc2vec embeddings:
+        * Users' vectors can be the average of the vectors of liked posts.
+        * Posts' vectors can be calculated by concatenating title and descriptions with doc2vec embeddings.
+
 
 
 
