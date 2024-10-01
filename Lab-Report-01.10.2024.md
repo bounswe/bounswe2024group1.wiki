@@ -27,8 +27,7 @@
    - Vectorization of the posts with doc2vec embeddings:
         * Users' vectors can be the average of the vectors of liked posts.
         * Posts' vectors can be calculated by concatenating title and descriptions with doc2vec embeddings.
-
-
+   - Graph based recommendations using Graph Databases.
 
 
 ### 📌 _Action Items_
