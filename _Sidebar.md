@@ -2,6 +2,7 @@
 
 ### [Meeting Notes 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/451-Meeting-Notes)
 
+*  [Meeting Note 2 - 01.10.2024](https://github.com/bounswe/bounswe2024group1/wiki/451-Meeting-Notes-2)
 *  [Meeting Note 1 - 24.09.2024](https://github.com/bounswe/bounswe2024group1/wiki/451-Meeting-Notes-1)
 
 ### [Lab Report-2  📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Lab-Report-01.10.2024)
