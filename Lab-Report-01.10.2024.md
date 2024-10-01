@@ -34,3 +34,7 @@
 ### 📌 _Action Items_
 1. Created Customer Milestone-1 
 
+## References
+- [🔗  pgvector](https://docs.spring.io/spring-ai/reference/api/vectordbs/pgvector.html)
+- [🔗  TF-IDF ](https://medium.com/@dhanyakrishnan8109/search-with-tf-idf-algorithm-in-information-retrieval-systems-d18e7d1e25c3)
+- [🔗  Grahp DB](https://docs.tigergraph.com/graph-ml/3.9/similarity-algorithms/cosine-similarity-of-neighborhoods-batch)
