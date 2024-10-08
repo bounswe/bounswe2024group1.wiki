@@ -30,8 +30,10 @@
 4. Enes and Atakan will prepare Wikidata:SPARQL query  
 5. Frontend and Mobile project will be initialized.
 6. Devops structure will be built.
-7. Packages used during implementation period, will be determined.   
+7. Packages used during implementation period, will be determined. 
+8. Roadmap is initialized in Project tab at Wiki. It will be further detailed.
 
 
 ## References
 - [:link: Judge0](https://github.com/judge0/judge0)
+- [:link: Roadmap](https://github.com/orgs/bounswe/projects/73/views/2)
