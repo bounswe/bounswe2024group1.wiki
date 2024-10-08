@@ -19,5 +19,7 @@
 
 ### 📌 _Action Items_
 1. Updated the Requirements Specification document [🔗 Document Link](https://docs.google.com/document/d/11sfnuuFubBtVJHK5ImGJnsxv02XV4UADdsJBXsu_tbk/edit#heading=h.xfwtbycy6ilt)
+2. Nazire, Tarık , Aslı will create scenarios and mockups for the project.
+3. Created Lab Report 3
 
 ### ➕ _Additional Notes_
