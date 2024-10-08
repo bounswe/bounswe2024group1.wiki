@@ -17,7 +17,7 @@
 2. Discussed the plan for 1st Customer Meeting Presentation
 3. Reviewed requirements docs and discussed with T.A.
 4. Discussed recommendation mechanism in various approach and their feasibility through open source tools.
-5. Planned infrastructure setup , deployment process and development process.
+5. Planned infrastructure setup, deployment process and development process.
 6. Discussed Code editor for both non-executable and executable code snippets including wheter customer will be provided a seperate code editor window.
 7. Defined which programming languages will be listed in the context of execution of code snippets. (Most popular ones)
 8. Read documents about open source code execution APIs. 
