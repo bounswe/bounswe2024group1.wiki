@@ -12,8 +12,10 @@
 
 ### 📑  _Agenda_
 
-1. Create Requirements Specification document.
-
+1. Plan for the 1st customer presentation, creating issues, etc.
+2. Update requirements document
+3. Create scenario mockups
+4. Create a lab report
 
 ### 📌 _Action Items_
 1. Updated the Requirements Specification document [🔗 Document Link](https://docs.google.com/document/d/11sfnuuFubBtVJHK5ImGJnsxv02XV4UADdsJBXsu_tbk/edit#heading=h.xfwtbycy6ilt)
