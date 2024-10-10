@@ -1,0 +1,1 @@
+[Here](https://www.figma.com/file/HaoiukjGfJB7iAWhmQAQua/Sequence-Diagrams_2024Group1?type=whiteboard&node-id=0-1&t=JA21jqZp6GeiO2oE-0) is the sequence diagram for our project to demonstrate interactions between objects for a given scenario.
