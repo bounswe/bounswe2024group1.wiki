@@ -42,6 +42,9 @@
 - [Personal Wiki Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Wiki-Template)
 - [Personal Effort Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Effort-Template)
 
+### [Software Design Diagrams ✨ ](https://github.com/bounswe/bounswe2024group1/wiki/Software-Design-Diagrams)
+- [Sequence Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Sequence-Diagram)
+
 ### [Researches 🌐](https://github.com/bounswe/bounswe2024group1/wiki/451-Researches)
 * [Research - W3C Standards](https://github.com/bounswe/bounswe2024group1/wiki/451-Research-%E2%80%90--W3C-Standards)
 
