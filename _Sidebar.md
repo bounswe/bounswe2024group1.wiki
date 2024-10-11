@@ -45,6 +45,7 @@
 ### [Software Design Diagrams ✨ ](https://github.com/bounswe/bounswe2024group1/wiki/Software-Design-Diagrams)
 - [Sequence Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Sequence-Diagram)
 - [Use Case Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Use-Case-Diagram)
+- [Activity Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Activity-Diagram)
 
 ### [Researches 🌐](https://github.com/bounswe/bounswe2024group1/wiki/451-Researches)
 * [Research - W3C Standards](https://github.com/bounswe/bounswe2024group1/wiki/451-Research-%E2%80%90--W3C-Standards)
