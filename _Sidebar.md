@@ -38,6 +38,15 @@
 - [Atakan Yaşar](https://github.com/bounswe/bounswe2024group1/wiki/Atakan-Yasar)
 - [Çağatay Çolak](https://github.com/bounswe/bounswe2024group1/wiki/%C3%87a%C4%9Fatay-%C3%87olak)
 
+### [Personal Efforts Pages 🌟](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Efforts)
+- [Mehmet Efe Akça](https://github.com/bounswe/bounswe2024group1/wiki/Efe's-Personal-Efforts)
+- [Nazire Ata](https://github.com/bounswe/bounswe2024group1/wiki/Nazire's-Personal-Efforts)
+- [Enes Başer](https://github.com/bounswe/bounswe2024group1/wiki/Enes's-Personal-Efforts)
+- [Çağatay Çolak](https://github.com/bounswe/bounswe2024group1/wiki/%C3%87a%C4%9Fatay's-Personal-Efforts)
+- [Aslı Gök](https://github.com/bounswe/bounswe2024group1/wiki/Asl%C4%B1's-Personal-Efforts)
+- [Tarık Can Özden](https://github.com/bounswe/bounswe2024group1/wiki/Tarık's-Personal-Efforts)
+- [Atakan Yasar](https://github.com/bounswe/bounswe2024group1/wiki/Atakan's-Personal-Efforts)
+
 ### Document Templates 📂
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-Template)
 - [Personal Wiki Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Wiki-Template)
