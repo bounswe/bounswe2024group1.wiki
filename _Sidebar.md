@@ -35,7 +35,6 @@
 - [Nazire Ata](https://github.com/bounswe/bounswe2024group1/wiki/Nazire-Ata)
 - [Enes Başer](https://github.com/bounswe/bounswe2024group1/wiki/Enes-BASER's-Personal-Page)
 - [Atakan Yaşar](https://github.com/bounswe/bounswe2024group1/wiki/Atakan-Yasar)
-- [Ahmet Enes Semerci]
 - [Çağatay Çolak](https://github.com/bounswe/bounswe2024group1/wiki/%C3%87a%C4%9Fatay-%C3%87olak)
 
 ### Document Templates 📂
