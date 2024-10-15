@@ -16,10 +16,27 @@
 2. We have started to design the Class Diagram which is our last remaining design diagram.
 3. Efe gave us a small introduction about the build and the deployment structures of all parts of the project.
 4. Every team member built the project on our local devices.
+5. Discussed what to show to the customer at the Customer Presentation.
 
 
 
 ### 📌 _Action Items_
+1. As the result of the discussion held during the lab hours, these features will be shown to the customer during the demo:
+- Sign-up / Login
+- Tag Page
+- Question Page
+- Search
+
+2. Frontend team will be implement these with mock data: 
+- Sign-up / Login
+- Tag Page
+- Question Page
+- Search Page 
+- Profile Page
+- Answer View
+- Question / Tag / Answer Cards 
+
+3. Decided not to show Question/ Answer creation steps at the demo.
 
 
 
