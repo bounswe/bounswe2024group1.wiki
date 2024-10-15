@@ -20,7 +20,7 @@
 | Task       | Type     | Estimated Time | Time Taken |
 |------------|----------|----------------|------------|
 | [Create Scenario and Mockups](https://github.com/bounswe/bounswe2024group1/issues/320) | Chore | 30 min         | 20 min     |
-| [Update Requirements](https://github.com/bounswe/bounswe2024group1/issues/326) (cont.)| Chore | 1.5 hours         | 2 hours     |
+| [Update Requirements](https://github.com/bounswe/bounswe2024group1/issues/326) (cont.)| Documentation | 1.5 hours         | 2 hours     |
 
 ## Week 1: (24 - 30 September)
 
@@ -28,6 +28,6 @@
 |------------|----------|----------------|------------|
 | [Closing expired issues](https://github.com/bounswe/bounswe2024group1/issues/320) | Chore | 30 min         | 20 min     |
 | [Update README](https://github.com/bounswe/bounswe2024group1/issues/326) | Chore | 30 min         | 20 min     |
-| [Update Requirements](https://github.com/bounswe/bounswe2024group1/issues/326) | Chore | 1.5 hours         | 2 hours     |
+| [Update Requirements](https://github.com/bounswe/bounswe2024group1/issues/326) | Documentation | 1.5 hours         | 2 hours     |
 
 
