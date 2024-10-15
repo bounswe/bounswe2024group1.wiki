@@ -27,17 +27,20 @@
 - Question Page
 - Search
 
-2. Frontend team will be implement these with mock data: 
-- Sign-up / Login
-- Tag Page
-- Question Page
-- Search Page 
-- Profile Page
-- Answer View
+2. Frontend team will implement these with mock data for the demo: 
+- Sign-up / Login (Nazire)
+- Tag Page (Aslı)
+- Question Page (Efe)
+- Search Page (Tarık)
+- Profile Page (Nazire)
+- Answer View (Efe)
 - Question / Tag / Answer Cards 
 
-3. Decided not to show Question/ Answer creation steps at the demo.
+3. Backend team will implement these:
+- Sign-up / Login
+- Wikidata SparQL queries
 
-
+4. Decided not to show Question/ Answer creation steps at the demo.
+5. Get feedback for software design diagrams from the teaching assistant until the milestone.
 
 ## References
