@@ -18,6 +18,8 @@
 
 * [Milestone Scenarios & Mockups 🖌️](https://github.com/bounswe/bounswe2024group1/wiki/Scenario-Mockups)
 * [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements)
+* [Software Design Diagrams ✨ ](https://github.com/bounswe/bounswe2024group1/wiki/Software-Design-Diagrams)
+
 
 
 ### [Guidelines and Resources 🗺️ ](https://github.com/bounswe/bounswe2024group1/wiki/352-Guidlines-and-Resources)
