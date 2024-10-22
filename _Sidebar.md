@@ -15,8 +15,6 @@
 * [Lab Report-4 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Lab-Report-15.10.2024)
 
 ### Milestone 1 🎯
-
-* [Milestone Scenarios & Mockups 🖌️](https://github.com/bounswe/bounswe2024group1/wiki/Scenario-Mockups)
 * [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements)
 * [Software Design Diagrams ✨ ](https://github.com/bounswe/bounswe2024group1/wiki/Software-Design-Diagrams)
 
@@ -28,6 +26,7 @@
 - [Communication Plan ☎️ ](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan)
 - [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements
 )
+- [Scenarios & Mockups 🖌️](https://github.com/bounswe/bounswe2024group1/wiki/Scenario-Mockups)
 
 ### [Responsibility Assigment Matrix ☑️ ](https://github.com/bounswe/bounswe2024group1/wiki/Responsibility-Assignment-Matrix)
 
