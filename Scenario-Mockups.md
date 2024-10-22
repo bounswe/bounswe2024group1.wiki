@@ -36,8 +36,6 @@ John is a junior developer working on a small project using Python. While coding
 10. Over time, John continues participating in discussions, follows other experts, and builds a profile in the community.
 
 
-Here’s a use case scenario for an expert user aiming to build reputation points by answering questions:
-
 **Criteria:**
 
 ---
