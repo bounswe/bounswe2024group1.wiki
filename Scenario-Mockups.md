@@ -34,9 +34,19 @@ John is a junior developer working on a small project using Python. While coding
 9. Over time, John continues participating in discussions, follows other experts, and builds a profile in the community.
 
 
-**Criteria:**
+</details>
+<details>
+<summary> Mockup </summary>
 
----
+![WhatsApp Image 2024-10-25 at 17 11 10 (1)](https://github.com/user-attachments/assets/14d16cac-7bd4-4645-94cd-9c692948c410)
+
+![WhatsApp Image 2024-10-25 at 17 11 10 (2)](https://github.com/user-attachments/assets/e7132d1a-ec72-42ac-a77b-36d13cba6183)
+
+![WhatsApp Image 2024-10-25 at 17 11 11](https://github.com/user-attachments/assets/67a0dc96-5d7d-45f7-bbce-0f970396cc1e)
+
+![WhatsApp Image 2024-10-25 at 17 11 11 (1)](https://github.com/user-attachments/assets/12c93056-f23d-4aeb-a9fd-a7003379ffcd)
+
+</details>
 
 ## 2nd Use Case Scenario (Registered User):
 
@@ -73,8 +83,12 @@ Sofia is a senior software engineer with over 10 years of experience in system p
 5. Within a few hours, Sofia’s answer is upvoted by several users, earning her reputation points.
 6. Later, Sofia tries to answer new questions about C++ best practices, debugging tips, and memory management. As she continues to answer these, building her reputation in the process.
 
+</details>
+<details>
+<summary> Mockup </summary>
 
-**Criteria:**
+![WhatsApp Image 2024-10-25 at 17 11 11 (2)](https://github.com/user-attachments/assets/f44a9a5d-2b0b-46fc-b8ce-eb1ff2ed8c9e)
+</details>
 
 ## 3rd Use Case Scenario(Registered User)
 
@@ -111,6 +125,14 @@ Alex is a computer science student who frequently uses the app for studying and 
 6. Alex bookmarks the answer for later review, as it’s relevant to his current assignment on JavaScript recursion.
 7. He also upvotes Dr. Smith’s answer to show support and help boost her reputation on the platform.
 8. After reviewing her answers, Alex feels more confident in applying the techniques Dr. Smith shared and continues to follow her for future insights.
+
+</details>
+<details>
+<summary> Mockup </summary>
+
+![WhatsApp Image 2024-10-25 at 17 11 10](https://github.com/user-attachments/assets/36d676ee-1bfa-4bcb-9ed7-716416dd4867)
+
+</details>
 
 ## 4th Use Case Scenario(Registered User)
 
