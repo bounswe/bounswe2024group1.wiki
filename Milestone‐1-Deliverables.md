@@ -41,6 +41,8 @@ The improvements suggested by the customers will be discussed in the next team m
 
    - [:link: [Frontend] Implement Tag Page #362](https://github.com/bounswe/bounswe2024group1/issues/362) [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/419)
 
+   - [:link: [Frontend] Implement Profile Page #364](https://github.com/bounswe/bounswe2024group1/issues/362) [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/412)
+
    - [:link: [Frontend] Implement Answer View #365](https://github.com/bounswe/bounswe2024group1/issues/365) [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/403)
 
    - [:link: [Frontend] Implement Tag Search #367](https://github.com/bounswe/bounswe2024group1/issues/367) [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/409)
@@ -67,7 +69,7 @@ The improvements suggested by the customers will be discussed in the next team m
 	* [[Frontend] Implement Login/Signup Flow#359](https://github.com/bounswe/bounswe2024group1/issues/359)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/393)
    	* [[Frontend] Implement Profile Page #364](https://github.com/bounswe/bounswe2024group1/issues/364) [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/412)
 
-- Issues that I reviewed
+- Issues that reviewed
 	* [[Frontend] Implement Tag Page #362](https://github.com/bounswe/bounswe2024group1/issues/362)
 	* [[Frontend] Implement Answer Card #368](https://github.com/bounswe/bounswe2024group1/issues/368)
 	* [[Frontend] Implement Quesion Card #369](https://github.com/bounswe/bounswe2024group1/issues/369)
@@ -79,7 +81,7 @@ The improvements suggested by the customers will be discussed in the next team m
 	* [Create Sequence Diagrams](https://github.com/bounswe/bounswe2024group1/issues/349)
 	* [Scope out Requirements work](https://github.com/bounswe/bounswe2024group1/issues/326)
 
-- Pull requests that you have created, merged, and reviewed:
+- Pull requests that have been created, merged, and reviewed:
   - [ **All merged PR links** ](https://github.com/bounswe/bounswe2024group1/pulls?q=is%3Apr+is%3Aclosed+assignee%3ANazireAta+milestone%3A%22451+-+Customer+Milestone+1%22+)
   - [:link: Implement Profile Page](https://github.com/bounswe/bounswe2024group1/pull/393)
   - [:link: Implement Login/Signup Flow](https://github.com/bounswe/bounswe2024group1/pull/393)
