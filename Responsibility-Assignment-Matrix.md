@@ -32,14 +32,14 @@ Legend:
 | Implementing User Authentication and Authorization                                        | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | 🟡             | ⚪             | ⚪             |
 | Implementing Profile Configuration                                        | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | 🔵             | ⚪             | ⚪             |
 | **Frontend </>**                                      |                 |                |                |                |                |                |                 |                 |                |
-| Frontend Configuration                                        | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Frontend Configuration                                        | 🟢             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
 | Implementing Sign up and Login Pages                                        | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
-| Implementing Main Page                                        | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
-| Implementing Profile Page                                       | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
-| Implementing Question Page                                       | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Implementing Home Page                                        | 🟢             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Implementing Profile Page                                       | 🟢             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Implementing Question Page                         | 🟢             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
 | **Mobile 📱**                                      |                 |                |                |                |                |                |                 |                 |                |
-| Mobile Configuration                                        | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
-| Implementing the Design for User Authentication Page                                        | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Mobile Configuration                                   | 🟢             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Implementing the Design for User Authentication Page   | 🟢             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
 | **Dockerization and Deployment 🏆**                                      |                 |                |                |                |                |                |                 |                 |                |
 | Dockerizing Backend                                        | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
 | Dockerizing Frontend                                        | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
