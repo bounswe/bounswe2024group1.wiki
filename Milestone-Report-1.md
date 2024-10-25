@@ -196,9 +196,11 @@ Reviewed requirements,class diagrams to check if there is mismatch between our f
 ### Çağatay Çolak
 #### Responsibilities
 <!-- Describe main responsibilities within the team -->
+I mainly worked on the diagrams part of the project and helped Enes Başer with the backend by writing endpoints for our project.
 
 #### Main Contributions
 <!-- Overview of contributions to the project -->
+My contributions to the project's first milestone include creating diagrams, researching concepts and documenting them, writing new endpoints, and editing things.
 
 #### Code-related significant issues
 * Implement GET users/{userId}/following (#417)
