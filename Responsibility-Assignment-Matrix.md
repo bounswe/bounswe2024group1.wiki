@@ -8,25 +8,25 @@ Legend:
 |---------------------------------------------------|-----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
 | **Meetings 🤝**                                     |                 |                |                |                |                |                |                 |                 |                |
 | Meeting 1                                         | 🔵             | ⚪             | 🔵             | 🔵             | 🔵             | 🔵             | 🔵             | ⚪             |
-| Meeting 2                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
-| Meeting 3                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
-| Meeting 4                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Meeting 2                                         | ⚪             | 🔵             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Meeting 3                                         | ⚪             | 🔵             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Meeting 4                                         | ⚪             | 🔵             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
 | **Documentation 📝**                                      |                 |                |                |                |                |                |                 |                 |                |
-| Organizing Side Bar                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Organizing Side Bar                                         | ⚪             | 🔵             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
 | Creating RAM Page                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
 | Documenting Requirements                                       | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
 | Researching and Documenting Research - W3C Standards                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
 | **Milestone 1 🎯**                                      |                 |                |                |                |                |                |                 |                 |                |
 | Creating Project Plan                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
 | Creating RAM                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
-| Creating Mockups                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
-| Creating Scenarios                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
-| Writing Milestone Report                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Creating Mockups                                         | ⚪             | 🟢             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Creating Scenarios                                         | ⚪             | 🟡             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Writing Milestone Report                                         | ⚪             | 🔵             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
 | **Software Design Diagrams ✨**                                      |                 |                |                |                |                |                |                 |                 |                |
 | Creating Activity Diagram                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
-| Creating Sequence Diagram                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Creating Sequence Diagram                                         | ⚪             | 🟡             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
 | Creating Class Diagram                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
-| Creating Use-Case Diagram                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Creating Use-Case Diagram                                         | ⚪             | 🟡             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
 | **Backend 🖥️**                                      |                 |                |                |                |                |                |                 |                 |                |
 | Backend Configuration                                        | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
 | Implementing User Authentication and Authorization                                        | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
