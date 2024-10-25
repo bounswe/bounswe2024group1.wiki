@@ -88,6 +88,15 @@ The improvements suggested by the customers will be discussed in the next team m
    - [:link: [Backend] Implement users/{userId}/followers GET endpoint #408](https://github.com/bounswe/bounswe2024group1/issues/408)
    - [:link: [Backend] Add SelfFollowing feature #425](https://github.com/bounswe/bounswe2024group1/issues/425)
  - Additional information: To contribute mobile project, tried to build the mobile project. But failed to build it even though tried to solve the problem for ~10 hours.
+---
+ - Name: Tarık Can Özden
+ - Responsibilities: Worked on functional requirements, milestone scenarios and research.
+ - Main contributions: Wrote milestone scenarios and functional requirements for personalized recommendation system.
+ - Issues:
+   - [:link: Personalized Recommendation System](https://github.com/bounswe/bounswe2024group1/issues/345)
+   - [:link: Milestone Scenarios](https://github.com/bounswe/bounswe2024group1/issues/347)
+
+ - Additional information: Researched personalized recommendation systems, document embedding techniques and encoder-only models like BERT for text similarities.
 --- 
 
 ## **The Software**
