@@ -254,25 +254,27 @@ My contributions to the project's first milestone include creating diagrams, res
 ### Tarık Can Özden
 #### Responsibilities
 <!-- Describe main responsibilities within the team -->
+Worked on functional requirements, milestone scenarios and research.
+
 
 #### Main Contributions
 <!-- Overview of contributions to the project -->
+Wrote milestone scenarios and functional requirements for personalized recommendation system.
+
 
 #### Code-related significant issues
 <!-- List significant code-related issues resolved -->
 
 #### Non-code related significant issues
-* Create Scenario and Mockups (#347)
-* Figma UI Design (#346)
-* Functional Requirements: Personalized Recommendation System (#345)
-
+   - [:link: Personalized Recommendation System](https://github.com/bounswe/bounswe2024group1/issues/345)
+   - [:link: Milestone Scenarios](https://github.com/bounswe/bounswe2024group1/issues/347)
 
 #### Pull Requests
-Created and merged:
-* implemented signup and login pages and their tests in #393
-* Frontend/feature/364 implement profile page in #412
+
 
 <!-- Add reviewed PRs if any -->
 
 #### Additional Information
 <!-- Add any additional contributions or notes -->
+Researched personalized recommendation systems, document embedding techniques and encoder-only models like BERT for text similarities.
+
