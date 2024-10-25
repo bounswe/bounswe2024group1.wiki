@@ -1,6 +1,7 @@
 # Customer Milestone 1 Report
 
 <!-- Add a brief introduction about the milestone and its goals -->
+This milestone was focused on design, documentation and frontend/mobile development. We prioritized these to make sure we can show a demo with the most significant features. This allowed us to get feedback from the customer and to set the right direction for the project.
 
 ## Project Status
 <!-- Summarize the current state of the project. Include:
@@ -8,11 +9,11 @@
 - What is currently in progress
 - Major challenges encountered
 - Any deviations from original plan -->
-We mainly focused on the documentation deliverables for this milestone, as well as the backend, and frontend. We decided on what to show on our Customer Milestone presentation and focused on developing the features that we wanted to display.
- 
+We mainly focused on the documentation deliverables for this milestone, as well as the backend, mobile and frontend. We decided on what to show on our Customer Milestone presentation and focused on developing the features that we wanted to display.
+
 In backend development, we implemented user management endpoints (GET, POST, PUT, DELETE for followers/following, Sign-up, Sign-in, and self-following) and introduced security filters for JWT-based authentication. Additionally, we worked on continuous deployment setup, fixed CI for the backend, and ensured authorization for all GET requests. On the frontend, we implemented components including the Profile Page, Question and Answer Cards, and Tag Search functionalities, alongside implementing the initial mobile components for the Answer, Question, and Tag views.
 
-The documentation and DevOps teams also created our project structure by editing last year's requirements for this year’s specific needs. We also worked hard to create the Design Diagrams, in the light of the feedback we received for last year’s diagrams. We prepared use case, sequence, and activity diagrams, as well as detailing system, functional, and non-functional requirements. Additionally, the team organized the sidebar structure for CMPE451 documentation and set up templates for team-specific document workflows. 
+The documentation and DevOps teams also created our project structure by editing last year's requirements for this year’s specific needs. We also worked hard to create the Design Diagrams, in the light of the feedback we received for last year’s diagrams. We prepared use case, sequence, and activity diagrams, as well as detailing system, functional, and non-functional requirements. Additionally, the team organized the sidebar structure for CMPE451 documentation and set up templates for team-specific document workflows.
 
 ### Planned Changes
 <!-- Detail any changes planned for the next phase based on:
@@ -20,6 +21,35 @@ The documentation and DevOps teams also created our project structure by editing
 - Customer feedback
 - Team capacity
 - Lessons learned -->
+Based on our customer feedback and team discussions, we plan to make the following changes in our next development phase:
+
+1. **Tag System Refinement**
+   - Develop clear policies for tag creation and management
+   - Integrate Wikidata for programming language and framework tags
+   - Establish guidelines for user-created tags vs. system tags
+
+2. **Question Classification System**
+   - Implement difficulty levels (Beginner, Medium, Hard)
+   - Add categorization by computational concepts
+   - Create a structured taxonomy for question types
+
+3. **Development Process Improvements**
+   - Adopt a more iterative approach with regular customer feedback
+   - Create and review mockups before implementation
+   - Schedule regular customer check-ins for feature validation
+
+4. **Technical Enhancements**
+   - Prioritize implementation of computational elements
+   - Develop framework for code execution and testing
+   - Enhance tag-based search and filtering capabilities
+
+5. **Documentation and UI Updates**
+   - Clarify optional vs. required fields in registration
+   - Improve user guidance for tag usage
+   - Consider adding library-specific documentation sections
+
+These changes will be prioritized based on technical dependencies and team capacity, with implementation beginning in the next sprint cycle.
+
 
 ## Customer Feedback and Reflections
 <!-- Add the main points from the customer demo:
@@ -68,15 +98,33 @@ The feedback highlighted several key areas for improvement and clarification in 
 - Following a more iterative development process with regular customer feedback
 ### **Suggested Improvements**
 
-The improvements suggested by the customers will be discussed in the next team meeting and actions will be taken as soon as possible.
-* Deciding on specifications about tags: Can users create their own tags? Or do we only use WikiData to fetch tags?
-* Adding “levels” for questions: Beginner, Medium, Hard.
-* Including tags for libraries
+Based on customer feedback, we have identified several key improvements to be implemented:
+
+1. **Tag System Specifications**
+   - Evaluate and define tag creation policies:
+     - Consider hybrid approach combining Wikidata tags and user-created tags
+     - Establish clear guidelines for tag management and moderation
+     - Define validation process for user-submitted tags
+
+2. **Question Difficulty Classification**
+   - Implement a three-tier difficulty system:
+     - Beginner level for fundamental concepts
+     - Medium level for intermediate challenges
+     - Hard level for advanced problems
+   - Add clear criteria for each difficulty level
+   - Allow question authors to set appropriate difficulty tags
+
+3. **Library Documentation Support**
+   - Expand tag system to include software libraries and frameworks
+   - Consider dedicated sections for popular libraries
+   - Enable filtering questions by library/framework tags
+
+These improvements will be prioritized and discussed in detail during the next team meeting to create concrete implementation plans.
 
 
 ## List and Status of Deliverables
 ### **Frontend Features**
-   - [:link: Figma UI Design #346](https://github.com/bounswe/bounswe2024group1/issues/346) 
+   - [:link: Figma UI Design #346](https://github.com/bounswe/bounswe2024group1/issues/346)
 
    - [:link: Set Up Frontend #353](https://github.com/bounswe/bounswe2024group1/issues/353) [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/354)
 
@@ -117,6 +165,14 @@ The following requirements have been implemented in this milestone:
 - Design documents
 - Test coverage
 - Deployment status -->
+Our [README](https://github.com/bounswe/bounswe2024group1/blob/main/README.md) contains the information about the project structure, deployment instructions, and other relevant information.
+
+Each subdirectory (frontend/mobile/backend) has its own README file that contains information about the directory structure, deployment instructions, and other relevant information. These can be accessed via [backend](https://github.com/bounswe/bounswe2024group1/blob/main/backend/README.md), [frontend](https://github.com/bounswe/bounswe2024group1/blob/main/frontend/README.md), and [mobile](https://github.com/bounswe/bounswe2024group1/blob/main/mobile/README.md).
+
+Our CI runs can be accessed via [Actions](https://github.com/bounswe/bounswe2024group1/actions).
+
+The deployment can be accessed [here](https://programming-languages-forum-ahwzj.ondigitalocean.app/)
+
 #### Software Design Diagrams
 - [Sequence Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Sequence-Diagram)
 - [Use Case Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Use-Case-Diagram)
@@ -129,6 +185,28 @@ The following requirements have been implemented in this milestone:
 - What needed to be adjusted
 - Impact of any changes
 - Lessons learned for future planning -->
+### What Went According to Plan
+- The team successfully followed the planned development phases, starting with requirements gathering and moving through design, implementation, and testing.
+- The division of work between frontend, backend, and mobile teams was executed effectively.
+- Most planned features for this milestone were completed on time.
+- Code reviews were conducted regularly with knowledge sharing.
+
+### What Needed Adjustment
+- Initial timeline estimates for some complex features like code snippets and tag integration needed to be extended.
+- We had to adjust our approach to mobile development, opting to reuse frontend code where possible to improve efficiency.
+- The deployment process required more time than initially planned due to configuration challenges.
+
+### Impact of Changes
+- The decision to reuse frontend code in mobile development accelerated our mobile app development significantly.
+- Extended timelines for complex features resulted in higher quality implementations but pushed some lower-priority features to future milestones.
+- Additional time spent on the continuous deployment setup will benefit future deployments through the simplified deployment process.
+
+### Lessons Learned
+- More buffer time should be allocated for complex features and deployment tasks in future planning.
+- Early setup of development environments and CI/CD pipelines is crucial for smooth project progression.
+- Regular code reviews and pair programming sessions help maintain code quality and knowledge sharing.
+- Better estimation of task complexity is needed for more accurate timeline planning.
+
 
 ## Tools and Process Evaluation
 <!-- Evaluate the effectiveness of:
@@ -137,6 +215,31 @@ The following requirements have been implemented in this milestone:
 - Project management approach
 - CI/CD pipeline
 - Testing strategies -->
+
+### Development Tools
+- **IDEs and Code Editors**: Visual Studio Code proved highly effective for development across all platforms. Its extensions and debugging capabilities significantly improved productivity.
+- **Git and GitHub**: Version control and collaboration worked smoothly. GitHub's project management features, including issues and pull requests, were instrumental in organizing work.
+- **Docker**: Containerization helped maintain consistency across development environments and simplified deployment.
+- **Github Actions**: Automated testing and deployment workflows have been implemented successfully.
+
+### Communication Tools
+- **Whatsapp**: Served as our primary communication platform. The ability to hold polls was used effectively.
+
+### Project Management Approach
+- **GitHub Projects**: Used for task tracking and sprint planning. The Kanban board visualization helped identify bottlenecks.
+- **Code Review Process**: Mandatory reviews for all PRs ensured code quality and knowledge sharing.
+
+### CI/CD Pipeline
+- **GitHub Actions**: Automated testing and deployment workflows significantly reduced manual effort.
+- **Deployment Strategy**: Continuous deployment to DigitalOcean worked well after initial setup challenges.
+- **Areas for Improvement**: Need to add more automated tests and implement staging environments.
+
+### Testing Strategies
+- **Unit Testing**: Implemented for backend services and frontend components using Vitest.
+- **Manual Testing**: Comprehensive testing of UI flows and mobile features.
+- **Future Improvements**: Need to increase test coverage and implement end-to-end testing.
+
+
 ## Individual Contributions
 
 ### Mehmet Efe Akça
@@ -246,7 +349,7 @@ Created Class diagram, Backend CI and reviewed backend pull requests.
 - Additional information: To contribute mobile project, tried to build the mobile project. But failed to build it even though tried to solve the problem for ~10 hours.
 ### Enes Başer
 #### Responsibilities
-Generally dealed with backend, database structure & security part of the web. Also being responsible for determining field names and and classes in Wikidata which we will be using. 
+Generally dealed with backend, database structure & security part of the web. Also being responsible for determining field names and and classes in Wikidata which we will be using.
 
 #### Main Contributions
 Reviewed requirements,class diagrams to check if there is mismatch between our future plan. Mostly, contributed to implementing backend part & help other team members to solve some problems happened in backend.
@@ -260,7 +363,7 @@ Reviewed requirements,class diagrams to check if there is mismatch between our f
 	* [Implement users/me endpoint](https://github.com/bounswe/bounswe2024group1/issues/391)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/392)
 	* [Create Class Diagram](https://github.com/bounswe/bounswe2024group1/issues/352)
 * There are also some other issues that I dealed with which did not demonstrated during demo.
-* [:link:Whole commit history link for development for Milestone 1](https://github.com/bounswe/bounswe2024group1/commits/develop?author=EnesBaserr&since=2024-10-15&until=2024-10-25) 
+* [:link:Whole commit history link for development for Milestone 1](https://github.com/bounswe/bounswe2024group1/commits/develop?author=EnesBaserr&since=2024-10-15&until=2024-10-25)
 - Issues that reviewed
 	* [:link: Backend Add SelfFollowing feature ]( https://github.com/bounswe/bounswe2024group1/issues/425 )
 	* [:link: Initialize code snippets](https://github.com/bounswe/bounswe2024group1/issues/371)
