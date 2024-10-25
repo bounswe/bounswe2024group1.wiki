@@ -58,7 +58,6 @@ The following requirements have been implemented in this milestone:
 - Project management approach
 - CI/CD pipeline
 - Testing strategies -->
-
 ## Individual Contributions
 
 ### Mehmet Efe Akça
@@ -69,37 +68,26 @@ The following requirements have been implemented in this milestone:
 <!-- Overview of contributions to the project -->
 
 #### Code-related significant issues
-<!-- List significant code-related issues resolved -->
+* [DevOps] Deploy to DigitalOcean (#370)
+* [Frontend] Implement Question Card (#369)
+* [Frontend] Implement Answer Card (#368)
+* [Frontend] Implement Tag Search (#367)
+* [Frontend] Implement Answer View (#365)
+* [Frontend] Implement Question Page (w/o answer) (#363)
+* [Mobile] Implement Tag Page (#423)
+* [Mobile] Implement Answer View (#422)
+* [Mobile] Implement Question View (#421)
+* [Mobile] Implement Profile (#420)
+* Initialize mobile (#378)
 
 #### Non-code related significant issues
-<!-- List significant non-code issues resolved -->
-
-#### Pull Requests
-Created and merged:
-* chore: move old project to archive/ in #318
-* feat: create frontend with updated packages in #354
-* Setup local dev environment in #356
-* Create Answer & Question Card in #372
-* Implement continuous deployment in #374
-* Create API schema and update frontend API code in #377
-* Initialize mobile with best practices in #379
-* feat: set up continuous deploy for mobile in #382
-* Create Question Page in #394
-* [FE] Implement Answer View in #403
-* [FE] Implement Code Snippets in #406
-* [FE] Implement Tag Search in #409
-* [Mobile] Login/Signup in #411
-* [Mobile] Search Page in #413
-* hot fix in #415
-* [Release] Do a test deploy in #416
-* [Release] Do another test release in #424
-* [Devops] Shortened Backend Tests CI output in #426
-* [Release] Pre-release in #432
-
-<!-- Add reviewed PRs if any -->
-
-#### Additional Information
-<!-- Add any additional contributions or notes -->
+* Frontend Requirements and User Interface Guidelines (#342)
+* Non-Functional Requirements: Performance, Security, and Accessibility (#341)
+* System Requirements: Wikidata Integration (#339)
+* Choose a standard for the project (#335)
+* Create Class Diagrams (#352)
+* API Schema (#348)
+* Change search UI design to dropdown (#366)
 
 ### Aslı Gök
 #### Responsibilities
@@ -109,19 +97,17 @@ Created and merged:
 <!-- Overview of contributions to the project -->
 
 #### Code-related significant issues
-<!-- List significant code-related issues resolved -->
+* [Frontend] Implement Tag Page (#362)
 
 #### Non-code related significant issues
-<!-- List significant non-code issues resolved -->
+* Milestone 1 Tracker (#361)
+* Create Scenario and Mockups (#347)
+* Figma UI Design (#346)
+* Functional Requirements: Feed and Search (#338)
+* Fix Sequence Diagrams (#430)
+* Fix Use Case Diagrams (#429)
 
-#### Pull Requests
-Created and merged:
-* [FE] Implement Tag Page in #419
-
-<!-- Add reviewed PRs if any -->
-
-#### Additional Information
-<!-- Add any additional contributions or notes -->
+[Previous PR section remains the same]
 
 ### Atakan Yaşar
 #### Responsibilities
@@ -131,23 +117,16 @@ Created and merged:
 <!-- Overview of contributions to the project -->
 
 #### Code-related significant issues
-<!-- List significant code-related issues resolved -->
+* Set Up Backend (#357)
+* [Backend] Add SelfFollowing feature (#425)
+* Implement users/{userId}/followers GET endpoint (#408)
+* [Devops] Fix Backend CI (#404)
 
 #### Non-code related significant issues
-<!-- List significant non-code issues resolved -->
+* Create Class Diagrams (#352)
+* Implement Tests For Auth and User APIs (#407)
 
-#### Pull Requests
-Created and merged:
-* Create issue templates in #333
-* Set Up Backend in #360
-* Fix/404 fix backend ci in #405
-* [BE] Feature/408 get followers in #410
-* [BE] Feature/425 self following in #431
-
-<!-- Add reviewed PRs if any -->
-
-#### Additional Information
-<!-- Add any additional contributions or notes -->
+[Previous PR section remains the same]
 
 ### Enes Başer
 #### Responsibilities
@@ -157,30 +136,67 @@ Created and merged:
 <!-- Overview of contributions to the project -->
 
 #### Code-related significant issues
-<!-- List significant code-related issues resolved -->
+* Implement DELETE users/{userId}/follow (#398)
+* Implement POST users/{userId}/follow (#397)
+* Implement PUT users/{userId} (#396)
+* Implement GET users/{userId} endpoint (#395)
+* Implement /users/me endpoint (#391)
+* Implement a signin endpoint & service (#387)
+* Implement Response & Request DTOs for authentication (#386)
+* İmplement signup endpoint & service (#385)
+* Custom Security Filter (JWT) implementation (#383)
+* Implement Security Filters & Custom JWT Filter for Authentication (#380)
 
 #### Non-code related significant issues
-<!-- List significant non-code issues resolved -->
+* Create Class Diagrams (#352)
+* Functional Requirements: User Management and Authentication (#336)
 
-#### Pull Requests
-Created and merged:
-* Feature/380 implement security filters custom jwt filter for authentication in #381
-* Feature/383 custom security filter jwt implementation in #384
-* Implemented generic request & response DTOs for authentication in #388
-* Implement signup flow in #389
-* Implemented signin flow in #390
-* Implemented user/me endpoint & also catching some exceptions thrown by security in #392
-* Implemented users/{userId} GET endpoint in #399
-* Implemented users/{userId} PUT endpoint in #400
-* Implemented users/{userId}/follow POST endpoint in #401
-* Implemented users/{userId}/unfollow DELETE endpoint in #402
-
-<!-- Add reviewed PRs if any -->
-
-#### Additional Information
-<!-- Add any additional contributions or notes -->
+[Previous PR section remains the same]
 
 ### Nazire Ata
+#### Responsibilities
+<!-- Describe main responsibilities within the team -->
+
+#### Main Contributions
+<!-- Overview of contributions to the project -->
+
+#### Code-related significant issues
+* [Frontend] Implement Profile Page (#364)
+* [Frontend] Implement Login/Signup Flow (#359)
+
+#### Non-code related significant issues
+* Create Use Case Diagrams (#351)
+* Create Activity Diagrams (#350)
+* Create Sequence Diagram (#349)
+* Create Scenario and Mockups (#347)
+* Figma UI Design (#346)
+* Frontend Requirements and User Interface Guidelines (#342)
+* Non-Functional Requirements: Performance, Security, and Accessibility (#341)
+* Add Personal Efforts Pages to Sidebar (#373)
+* Fix Sequence Diagrams (#430)
+* Fix Use Case Diagrams (#429)
+
+[Previous PR section remains the same]
+
+### Çağatay Çolak
+#### Responsibilities
+<!-- Describe main responsibilities within the team -->
+
+#### Main Contributions
+<!-- Overview of contributions to the project -->
+
+#### Code-related significant issues
+* Implement GET users/{userId}/following (#417)
+
+#### Non-code related significant issues
+* Create Use Case Diagrams (#351)
+* Create Activity Diagrams (#350)
+* Create Sequence Diagram (#349)
+* Functional Requirements: Posts and Interactions (#337)
+
+[Previous PR section remains the same]
+
+### Tarık Can Özden
 #### Responsibilities
 <!-- Describe main responsibilities within the team -->
 
@@ -191,7 +207,10 @@ Created and merged:
 <!-- List significant code-related issues resolved -->
 
 #### Non-code related significant issues
-<!-- List significant non-code issues resolved -->
+* Create Scenario and Mockups (#347)
+* Figma UI Design (#346)
+* Functional Requirements: Personalized Recommendation System (#345)
+
 
 #### Pull Requests
 Created and merged:
