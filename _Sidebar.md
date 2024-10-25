@@ -18,18 +18,14 @@
 * [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements)
 * [Software Design Diagrams ✨ ](https://github.com/bounswe/bounswe2024group1/wiki/Software-Design-Diagrams)
 * [Milestone Report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Report-1)
-
-
+* [Scenarios & Mockups 🖌️](https://github.com/bounswe/bounswe2024group1/wiki/Scenario-Mockups)
+* [Responsibility Assigment Matrix ☑️ ](https://github.com/bounswe/bounswe2024group1/wiki/Responsibility-Assignment-Matrix)
 
 ### [Guidelines and Resources 🗺️ ](https://github.com/bounswe/bounswe2024group1/wiki/352-Guidlines-and-Resources)
 - [Issue Creation Guidlines ❓ ](https://github.com/bounswe/bounswe2024group1/wiki/Issue%E2%80%90Creation%E2%80%90Guidlines)
 - [Wikidata Query Service Guidlines and Resources ❓](https://github.com/bounswe/bounswe2024group1/wiki/Wikidata-API-and-Wikidata-Query-Service-Guidlines)
 - [Communication Plan ☎️ ](https://github.com/bounswe/bounswe2024group1/wiki/Communication-Plan)
-- [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements
-)
-- [Scenarios & Mockups 🖌️](https://github.com/bounswe/bounswe2024group1/wiki/Scenario-Mockups)
-
-### [Responsibility Assigment Matrix ☑️ ](https://github.com/bounswe/bounswe2024group1/wiki/Responsibility-Assignment-Matrix)
+- [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements)
 
 ### Personal Pages 🌟
 - [Mehmet Efe Akça](https://github.com/bounswe/bounswe2024group1/wiki/Mehmet-Efe-Ak%C3%A7a)
@@ -53,12 +49,6 @@
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-Template)
 - [Personal Wiki Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Wiki-Template)
 - [Personal Effort Template](https://github.com/bounswe/bounswe2024group1/wiki/Personal-Effort-Template)
-
-### [Software Design Diagrams ✨ ](https://github.com/bounswe/bounswe2024group1/wiki/Software-Design-Diagrams)
-- [Sequence Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Sequence-Diagram)
-- [Use Case Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Use-Case-Diagram)
-- [Activity Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Activity-Diagram)
-- [Class Diagram](https://drive.google.com/file/d/1zA3Jx5Lm9HvZ41KHNUTcYI22U8Qi0IIE/view?usp=sharing)
 
 ### [Researches 🌐](https://github.com/bounswe/bounswe2024group1/wiki/451-Researches)
 * [Research - W3C Standards](https://github.com/bounswe/bounswe2024group1/wiki/451-Research-%E2%80%90--W3C-Standards)
