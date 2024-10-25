@@ -27,6 +27,45 @@ The documentation and DevOps teams also created our project structure by editing
 - What improvements were suggested
 - Any clarifications provided
 - How this feedback will be incorporated -->
+
+During the customer demo, we received valuable feedback and questions about various aspects of our system:
+
+1. **Registration Location Field**
+   - Question: Why is location asked during registration?
+   - Clarification: We explained that location is an optional field during registration
+
+2. **Programming Language Focus**
+   - Question: When will programming language specific elements be implemented?
+   - Response: We explained our plans to:
+     - Implement filtering by frameworks and programming languages
+     - Connect questions to tags fetched from Wikidata
+     - Support computational elements in the system
+   - Customer emphasized the importance of supporting computational elements
+
+3. **Tag System Implementation**
+   - Question: Will users be able to create their own tags?
+   - This sparked an important discussion about tag management
+   - Customer suggested avoiding a fully user-community based approach like Stack Overflow
+   - Need to establish clear guidelines for tag creation and management
+
+4. **Development Process Suggestion**
+   - Recommendation to create mockups and schedule customer appointments before deep implementation
+   - This will help align development with customer expectations early on
+
+5. **Question Categorization**
+   - Suggestion to implement difficulty levels (Beginner, Medium, Hard)
+   - Additional suggestion to categorize by computational concepts (recursion, dynamic programming, etc.)
+   - Team agreed this would be valuable addition
+
+6. **Library Documentation**
+   - Question about including sub-forums for libraries
+   - This remains under consideration for future development
+
+The feedback highlighted several key areas for improvement and clarification in our requirements and implementation plans. The team particularly noted the importance of:
+- Establishing clear tag management policies
+- Implementing question difficulty levels
+- Supporting computational elements more explicitly
+- Following a more iterative development process with regular customer feedback
 ### **Suggested Improvements**
 
 The improvements suggested by the customers will be discussed in the next team meeting and actions will be taken as soon as possible.
