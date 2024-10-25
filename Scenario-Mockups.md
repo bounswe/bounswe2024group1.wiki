@@ -23,17 +23,15 @@ John is a junior developer working on a small project using Python. While coding
 - John has internet access and a basic understanding of programming.
 
 **Actions:**
-
-1. John opens the app and navigates to the forum section.
-2. John tries to post a question about algorithm efficiency in Python versus C++ but is prompted to create an account.
-3. John clicks the **"Sign Up"** button and is taken to the account creation page.
-4. He enters his details (name, email, password) and completes the registration process.
-5. Once registered, John receives a welcome email confirming his account.
-6. John logs in and navigates back to the forum.
-7. He posts his question: "Is there a way to improve the time complexity of my algorithm in Python, or should I rewrite it in C++?" with the tags of C++ and Python.
-8. A few hours later, John receives notifications of responses. Other users suggest optimizing his Python code but also provide example code snippets in C++.
-9. John finds one response particularly helpful and decides to follow that user for future posts.
-10. Over time, John continues participating in discussions, follows other experts, and builds a profile in the community.
+1. John opens the system and tries to post a question about algorithm efficiency in Python versus C++ but is prompted to create an account.
+2. John clicks the **"Sign Up"** button and is taken to the account creation page.
+3. He enters his details (name, email, password) and completes the registration process.
+4. Once registered, John receives a welcome email confirming his account.
+5. John logs in and navigates back to the question creation.
+6. He posts his question: "Is there a way to improve the time complexity of my algorithm in Python, or should I rewrite it in C++?" with the tags of C++ and Python.
+7. A few hours later, John sees other users' answers. Other users suggest optimizing his Python code but also provide example code snippets in C++.
+8. John finds one answer particularly helpful and decides to follow that user for future posts.
+9. Over time, John continues participating in discussions, follows other experts, and builds a profile in the community.
 
 
 **Criteria:**
@@ -63,19 +61,18 @@ Sofia is a senior software engineer with over 10 years of experience in system p
 
 **Pre-conditions:**
 
-- Sofia is a registered user of the app.
+- Sofia is a registered user of the system.
 - Sofia has a complete user profile and understands how the reputation system works.
 
 **Actions:**
 
-1. Sofia logs into the app and heads straight to the forum section.
-2. She filters the forum to display questions tagged under "C++"
+1. Sofia logs into the system and heads straight to the search.
+2. She filters the search results to display questions tagged under "C++"
 3. Sofia spots a question from a user asking about the best way to manage memory in C++ using smart pointers.
 4. Sofia writes a detailed answer explaining the use of `std::unique_ptr` and `std::shared_ptr`, providing examples and best practices.
 5. Within a few hours, Sofia’s answer is upvoted by several users, earning her reputation points.
-6. The original questioner marks her answer as "Accepted," granting Sofia additional points for her helpful response.
-7. Later, Sofia receives notifications for new questions about C++ best practices, debugging tips, and memory management. She continues to answer these, building her reputation in the process.
-8. She uses her growing reputation to become a recognized expert in other areas, such as multi-threading and concurrency, by answering more advanced questions in those fields.
+6. Later, Sofia tries to answer new questions about C++ best practices, debugging tips, and memory management. As she continues to answer these, building her reputation in the process.
+
 
 **Criteria:**
 
@@ -92,12 +89,12 @@ Sofia is a senior software engineer with over 10 years of experience in system p
 
 **Context:**
 
-Alex is a computer science student who frequently uses the app for studying and researching different programming concepts. His professor, Dr. Jane Smith, is active on the platform, often answering complex questions related to functional programming and JavaScript optimization. Alex likes to follow Dr. Smith’s posts to stay updated on her insights, as her contributions often help him with his coursework.
+Alex is a computer science student who frequently uses the app for studying and researching different programming concepts. His professor, Dr. Jane Smith, is active on the platform, often answering complex questions related to functional programming and JavaScript optimization. Alex likes to follow Dr. Smith to stay updated on her insights, as her contributions often help him with his coursework.
 
 **User Goals:**
 
 - Alex wants to check the recent answers and upvotes his professor has received on the app.
-- He plans to review Dr. Smith’s recent posts for helpful information related to his assignments.
+- He plans to review Dr. Smith’s recent answers for helpful information related to his assignments.
 
 **Pre-conditions:**
 
@@ -106,14 +103,14 @@ Alex is a computer science student who frequently uses the app for studying and 
 
 **Actions:**
 
-1. Alex logs into the  app using his student account.
+1. Alex logs into the system using his student email address.
 2. From the homepage, he searches for Dr. Smith.
 3. Alex clicks on Dr. Smith’s profile to view her latest answers and their upvote counts.
 4. Alex starts following Dr. Smith's profile.
 5. He notices that one of Dr. Smith’s answers on **“Optimizing Recursion in JavaScript”** has gained significant traction, with multiple upvotes and comments praising her explanation.
 6. Alex bookmarks the answer for later review, as it’s relevant to his current assignment on JavaScript recursion.
 7. He also upvotes Dr. Smith’s answer to show support and help boost her reputation on the platform.
-8. After reviewing her posts, Alex feels more confident in applying the techniques Dr. Smith shared and continues to follow her for future insights.
+8. After reviewing her answers, Alex feels more confident in applying the techniques Dr. Smith shared and continues to follow her for future insights.
 
 ## 4th Use Case Scenario(Registered User)
 
@@ -141,15 +138,15 @@ Sarah is working on her programming languages homework, which requires her to ex
 
 **Actions:**
 
-1. Sarah logs into the Programming Languages Browser app and goes to the **Search** section.
+1. Sarah logs into the Programming Languages Browser system and goes to the **Search** section.
 2. She types **“Functional Programming Languages”** into the search bar.
 3. The app provides a list of functional programming languages, including **Haskell**, **Lisp**, **Scala**, **Erlang**, and **OCaml**.
-4. Sarah clicks on **Haskell** to view detailed information about its functional programming features, such as immutability, first-class functions, and lazy evaluation.
-5. She also explores **Lisp**, learning about its use of recursion, symbolic expression manipulation, and its historical significance as one of the earliest functional programming languages.
+4. Sarah clicks on **Haskell** to view detailed information about the language.
+5. She also explores **Lisp**, by looking at the related questions & answers learning about its use of recursion, symbolic expression manipulation, and its historical significance as one of the earliest functional programming languages.
 6. Sarah takes notes on the differences between these languages, including how Haskell emphasizes pure functions while Lisp is known for its flexibility with macros.
 7. To deepen her understanding, Sarah visits the Questions section and finds discussions on how functional programming compares to object-oriented programming.
-8. Sarah reads expert answers and examples in the forum to better understand how functional languages handle state management and concurrency.
-9. Satisfied with the information she’s gathered, Sarah saves key articles and forum posts to her account for easy reference while completing her assignment.
+8. Sarah reads expert answers to better understand how functional languages handle state management and concurrency.
+9. Satisfied with the information she’s gathered, Sarah saves the links of some questions & answers to her account for easy reference while completing her assignment.
 10. Finally, she logs out of the app, feeling confident that she now has enough material to finish her homework.
 
 
@@ -180,16 +177,15 @@ Mark is working on optimizing a piece of backend code for a web application that
 
 **Actions:**
 
-1. Mark logs into the app.
-2. He creates a new post with the title: "Need Help Optimizing Python Code for Large Data Processing."
+1. Mark logs into the system.
+2. He creates a new question with the title: "Need Help Optimizing Python Code for Large Data Processing."
 3. In his post, Mark provides a description of his code's purpose and the specific performance issues he’s facing. He also shares the relevant code snippet, highlighting the areas where he believes optimization might be needed (e.g., loop efficiency, memory usage, or data structure choice).
 4. Mark tags his post with "Python" to ensure it reaches the right audience.
-5. Within a couple of hours, Mark starts receiving responses from experienced programmers and Python experts.
+5. Within a couple of hours, Mark starts receiving answers from experienced programmers and Python experts.
 6. One user suggests switching from using regular lists to **NumPy** arrays to improve memory efficiency and processing speed.
 7. Another user provides advice on optimizing the nested loops in his code by using **list comprehensions** and **generator functions** to reduce memory overhead.
 8. A third user shares a benchmarking tool that Mark can use to measure the performance of his current code and track improvements.
 9. Mark upvotes the most helpful answers and thanks the users for their contributions.
-10. After trying out the suggestions, Mark notices a significant improvement in both memory usage and processing speed. He updates his post, sharing his results and marking the most effective solution as “Accepted.”
-11. Encouraged by the support, Mark continues to engage in the community by answering other users’ questions on topics he’s knowledgeable about.
+10. Encouraged by the support, Mark continues to engage in the community by answering other users’ questions on topics he’s knowledgeable about.
 
 
