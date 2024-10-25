@@ -23,7 +23,7 @@ John is a junior developer working on a small project using Python. While coding
 - John has internet access and a basic understanding of programming.
 
 **Actions:**
-1. John opens the system and searchs a question about algorithm efficiency in Python versus C++,he founds a related question with the tags of C++ and Python.then he realizes he know the answer and wants to post his answer, but is prompted to create an account.
+1. John opens the system and searchs a question about algorithm efficiency in Python versus C++,he founds a related question with the tags of C++ and Python, then he realizes he know the answer and wants to post his answer, but is prompted to create an account.
 2. John clicks the **"Sign Up"** button and is taken to the account creation page.
 3. He enters his details (name, email, password) and completes the registration process.
 4. Once registered, John receives a welcome email confirming his account.
