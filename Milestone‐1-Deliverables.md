@@ -43,6 +43,16 @@
 
 - Additional information: Reserached about appropriate SPARQL Query to retrieve information from Wikidata which will be one of the most important and also challenging feature. Also handled  exceptions thrown by Security Filter ( not same level with Htpp Exceptions) was challenging. [Exception- 1](https://docs.spring.io/spring-security/site/docs/current/api/org/springframework/security/web/AuthenticationEntryPoint.html) [Exception-2](https://docs.spring.io/spring-security/site/docs/current/api/org/springframework/security/access/AccessDeniedException.html)
 ---
+ - Name: Atakan Yaşar
+ - Responsibilities: Worked on backend, database and bugs.
+ - Main Contributions: Created Class diagram, Backend CI and reviewed backend pull requests.
+ - Issues:
+   - [:link: [Backend] Set Up Backend #357](https://github.com/bounswe/bounswe2024group1/issues/357)
+   - [:link: [Devops] Fix Backend CI #404](https://github.com/bounswe/bounswe2024group1/issues/404)
+   - [:link: [Backend] Implement users/{userId}/followers GET endpoint #408](https://github.com/bounswe/bounswe2024group1/issues/408)
+   - [:link: [Backend] Add SelfFollowing feature #425](https://github.com/bounswe/bounswe2024group1/issues/425)
+ - Additional information: To contribute mobile project, tried to build the mobile project. But failed to build it even though tried to solve the problem for ~10 hours.
+--- 
 
 ## **The Software**
 
