@@ -14,18 +14,18 @@ Legend:
 | **Documentation 📝**                                      |                 |                |                |                |                |                |                 |                 |                |
 | Organizing Side Bar                                         | ⚪             | 🔵             | ⚪             |   🔵            |   🔵           | 🔵             | ⚪             | ⚪             |
 | Creating RAM Page                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | 🔵             | ⚪             | ⚪             |
-| Documenting Requirements                                       | ⚪             | ⚪             | ⚪             |   🔵            |    🔵           | 🟡             | ⚪             | ⚪             |
-| Researching and Documenting Research - W3C Standards                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | 🔵             | ⚪             | ⚪             |
+| Documenting Requirements                                       | 🟢             | ⚪             | ⚪             |   🔵            |    🔵           | 🟡             | ⚪             | ⚪             |
+| Researching and Documenting Research - W3C Standards                                         | 🟢             | ⚪             | ⚪             | ⚪             | ⚪             | 🔵             | ⚪             | ⚪             |
 | **Milestone 1 🎯**                                      |                 |                |                |                |                |                |                 |                 |                |
-| Creating Project Plan                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Creating Project Plan                                         | 🟢             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
 | Creating RAM                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | 🔵             | ⚪             | ⚪             |
 | Creating Mockups                                         | ⚪             | 🟢             | ⚪             | ⚪             |   🔵            | ⚪             | ⚪             | ⚪             |
 | Creating Scenarios                                         | ⚪             | 🟡             | ⚪             | ⚪             |   🔵          | ⚪             | ⚪             | ⚪             |
-| Writing Milestone Report                                         | ⚪             | 🔵             | ⚪             |   🔵         | ⚪             | ⚪             | ⚪             | ⚪             |
+| Writing Milestone Report                                         | 🟢             | 🔵             | ⚪             |   🔵         | ⚪             | ⚪             | ⚪             | ⚪             |
 | **Software Design Diagrams ✨**                                      |                 |                |                |                |                |                |                 |                 |                |
 | Creating Activity Diagram                                         | ⚪             | ⚪             | ⚪             |   ⚪           |    🔵           | 🔵             | ⚪             | ⚪             |
 | Creating Sequence Diagram                                         | ⚪             | 🟡             | ⚪             |   ⚪           |   🔵            | 🔵             | ⚪             | ⚪             |
-| Creating Class Diagram                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Creating Class Diagram                                         | 🔵             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
 | Creating Use-Case Diagram                                         | ⚪             | 🟡             | ⚪             |  ⚪            |   🔵            | 🔵             | ⚪             | ⚪             |
 | **Backend 🖥️**                                      |                 |                |                |                |                |                |                 |                 |                |
 | Backend Configuration                                        | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
@@ -33,7 +33,7 @@ Legend:
 | Implementing Profile Configuration                                        | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | 🔵             | ⚪             | ⚪             |
 | **Frontend </>**                                      |                 |                |                |                |                |                |                 |                 |                |
 | Frontend Configuration                                        | 🟢             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
-| Implementing Sign up and Login Pages                                        | ⚪             | ⚪             | ⚪             |   ⚪           |    🔵            | ⚪             | ⚪             | ⚪             |
+| Implementing Sign up and Login Pages                                        |              | 🔵            | ⚪             |   ⚪           |    🔵            | ⚪             | ⚪             | ⚪             |
 | Implementing Home Page                                        | 🟢             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
 | Implementing Profile Page                                       | 🟢             | ⚪             | ⚪             |    ⚪           |    🔵           | ⚪             | ⚪             | ⚪             |
 | Implementing Question Page                         | 🟢             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
@@ -42,6 +42,6 @@ Legend:
 | Implementing the Design for User Authentication Page   | 🟢             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
 | **Dockerization and Deployment 🏆**                                      |                 |                |                |                |                |                |                 |                 |                |
 | Dockerizing Backend                                        | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
-| Dockerizing Frontend                                        | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
-| Unifing Dockerization                                        | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
-| Deployment via DigitalOcean                                       | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Dockerizing Frontend                                        | 🟢             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Unifing Dockerization                                        | 🟢            | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
+| Deployment via DigitalOcean                                       | 🟢             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
