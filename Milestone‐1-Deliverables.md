@@ -58,7 +58,35 @@ The improvements suggested by the customers will be discussed in the next team m
 
 ## **Individual Contributions**
 ---
-- Name : ENES BAŞER
+### NAZIRE ATA
+- Responsibilities: Mainly responsible for the frontend, also led the design diagrams team.
+- Main contributions: Updated last year’s requirements to fit this year’s project, implemented some of the pages that we decided to present, worked on most of the design diagrams.
+
+- Code-related significant issues:
+- Issues that resolved
+	* [[Frontend] Implement Login/Signup Flow#359](https://github.com/bounswe/bounswe2024group1/issues/359)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/393)
+   	* [[Frontend] Implement Profile Page #364](https://github.com/bounswe/bounswe2024group1/issues/364) [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/412)
+
+- Issues that I reviewed
+	* [[Frontend] Implement Tag Page #362](https://github.com/bounswe/bounswe2024group1/issues/362)
+	* [[Frontend] Implement Answer Card #368](https://github.com/bounswe/bounswe2024group1/issues/368)
+	* [[Frontend] Implement Quesion Card #369](https://github.com/bounswe/bounswe2024group1/issues/369)
+	* [Customer Milestone Report 1 #433](https://github.com/bounswe/bounswe2024group1/issues/433)
+
+- Non-code-related significant issues:
+	* [Create Use Case Diagrams](https://github.com/bounswe/bounswe2024group1/issues/351)
+	* [Create Activity Diagrams](https://github.com/bounswe/bounswe2024group1/issues/350)
+	* [Create Sequence Diagrams](https://github.com/bounswe/bounswe2024group1/issues/349)
+	* [Scope out Requirements work](https://github.com/bounswe/bounswe2024group1/issues/326)
+
+- Pull requests that you have created, merged, and reviewed:
+  - [ **All merged PR links** ](https://github.com/bounswe/bounswe2024group1/pulls?q=is%3Apr+is%3Aclosed+assignee%3ANazireAta+milestone%3A%22451+-+Customer+Milestone+1%22+)
+  - [:link: Implement Profile Page](https://github.com/bounswe/bounswe2024group1/pull/393)
+  - [:link: Implement Login/Signup Flow](https://github.com/bounswe/bounswe2024group1/pull/393)
+---
+
+
+### ENES BAŞER
 - Responsibilities: Generally dealed with backend, database structure & security part of the web. Also being responsible for determining field names and and classes in Wikidata which we will be using. 
 - Main contributions: Reviewed requirements,class diagrams to check if there is mismatch between our future plan. Mostly, contributed to implementing backend part & help other team members to solve some problems happened in backend.
 - Code-related significant issues:
@@ -96,7 +124,7 @@ The improvements suggested by the customers will be discussed in the next team m
 
 - Additional information: Reserached about appropriate SPARQL Query to retrieve information from Wikidata which will be one of the most important and also challenging feature. Also handled  exceptions thrown by Security Filter ( not same level with Htpp Exceptions) was challenging. [Exception- 1](https://docs.spring.io/spring-security/site/docs/current/api/org/springframework/security/web/AuthenticationEntryPoint.html) [Exception-2](https://docs.spring.io/spring-security/site/docs/current/api/org/springframework/security/access/AccessDeniedException.html)
 ---
- - Name: Atakan Yaşar
+### Atakan Yaşar
  - Responsibilities: Worked on backend, database and bugs.
  - Main Contributions: Created Class diagram, Backend CI and reviewed backend pull requests.
  - Issues:
@@ -106,7 +134,7 @@ The improvements suggested by the customers will be discussed in the next team m
    - [:link: [Backend] Add SelfFollowing feature #425](https://github.com/bounswe/bounswe2024group1/issues/425)
  - Additional information: To contribute mobile project, tried to build the mobile project. But failed to build it even though tried to solve the problem for ~10 hours.
 ---
- - Name: Tarık Can Özden
+### Tarık Can Özden
  - Responsibilities: Worked on functional requirements, milestone scenarios and research.
  - Main contributions: Wrote milestone scenarios and functional requirements for personalized recommendation system.
  - Issues:
