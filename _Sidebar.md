@@ -17,7 +17,7 @@
 ### Milestone 1 🎯
 * [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements)
 * [Software Design Diagrams ✨ ](https://github.com/bounswe/bounswe2024group1/wiki/Software-Design-Diagrams)
-* [Milestone Report](https://github.com/bounswe/bounswe2024group1/wiki/Milestione-Report-1)
+* [Milestone Report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Report-1)
 
 
 
