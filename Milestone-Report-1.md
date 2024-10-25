@@ -204,10 +204,13 @@ Reviewed requirements,class diagrams to check if there is mismatch between our f
 * Implement GET users/{userId}/following (#417)
 
 #### Non-code related significant issues
+* Create Responsibility Assignment Matrix (RAM) (#435)
 * Create Use Case Diagrams (#351)
 * Create Activity Diagrams (#350)
 * Create Sequence Diagram (#349)
 * Functional Requirements: Posts and Interactions (#337)
+* Research and Document W3C Standards (#344)
+* Create 'Guidelines and Resources', 'Personal Pages', 'Document Templates' and 'Researches' pages for the new term and edit the sidebar to make it clear by removing the 352 related contents (#328, #329, #330, #331, #332, #343)
 
 [Previous PR section remains the same]
 
