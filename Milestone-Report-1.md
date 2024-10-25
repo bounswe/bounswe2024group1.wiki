@@ -127,9 +127,11 @@ The following requirements have been implemented in this milestone:
 ### Aslı Gök
 #### Responsibilities
 <!-- Describe main responsibilities within the team -->
+For this milestone, I was mainly responsible for UI design on Figma with Nazire, creating scenarios and mockups with Nazire and Tarık and I was in frontend development team.
 
 #### Main Contributions
 <!-- Overview of contributions to the project -->
+I have designed UI and reviewed/fixed software design diagrams with Nazire, also created mockups for the scenarios by hand, implemented Tag page in frontend for the demo, taken notes regarding the customer feedback during the demo and shared with the team for future developments.
 
 #### Code-related significant issues
 * [Frontend] Implement Tag Page (#362)
