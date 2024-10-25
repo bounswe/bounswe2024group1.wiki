@@ -30,7 +30,7 @@ John is a junior developer working on a small project using Python. While coding
 5. John logs in and navigates back to the question.
 6. He posts his answer to the question: "Is there a way to improve the time complexity of my algorithm in Python, or should I rewrite it in C++?" 
 7. A few hours later, John sees other users' answers for the same question. Other users suggest optimizing his Python code but also provide example code snippets in C++.
-8. John finds one answer particularly helpful and decides to follow that user for future posts.
+8. John finds one answer particularly helpful and decides to follow that user for future answers.
 9. Over time, John continues participating in discussions, follows other experts, and builds a profile in the community.
 
 
