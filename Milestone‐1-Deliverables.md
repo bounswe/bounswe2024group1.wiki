@@ -33,6 +33,23 @@ The improvements suggested by the customers will be discussed in the next team m
 ## **Deliverables Status**
 ---
 ### **Frontend Features**
+   - [:link: Figma UI Design #346](https://github.com/bounswe/bounswe2024group1/issues/346) 
+
+   - [:link: Set Up Frontend #353](https://github.com/bounswe/bounswe2024group1/issues/353) [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/354)
+
+   - [:link: [Frontend] Implement Login/Signup Flow #359](https://github.com/bounswe/bounswe2024group1/issues/359) [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/393)
+
+   - [:link: [Frontend] Implement Tag Page #362](https://github.com/bounswe/bounswe2024group1/issues/362) [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/419)
+
+   - [:link: [Frontend] Implement Answer View #365](https://github.com/bounswe/bounswe2024group1/issues/365) [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/403)
+
+   - [:link: [Frontend] Implement Tag Search #367](https://github.com/bounswe/bounswe2024group1/issues/367) [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/409)
+
+   - [:link: [Frontend] Implement Answer Card #368](https://github.com/bounswe/bounswe2024group1/issues/368) [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/372)
+
+   - [:link: [Frontend] Implement Question Card #369](https://github.com/bounswe/bounswe2024group1/issues/369) [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/372)
+
+   - [:link: [Frontend] Implement Code Snippets #371](https://github.com/bounswe/bounswe2024group1/issues/371) [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/406)
 
 
 
