@@ -111,47 +111,62 @@ The following requirements have been implemented in this milestone:
 
 ### Atakan Yaşar
 #### Responsibilities
-<!-- Describe main responsibilities within the team -->
+Worked on backend, database and bugs.
 
 #### Main Contributions
-<!-- Overview of contributions to the project -->
+Created Class diagram, Backend CI and reviewed backend pull requests.
 
 #### Code-related significant issues
-* Set Up Backend (#357)
-* [Backend] Add SelfFollowing feature (#425)
-* Implement users/{userId}/followers GET endpoint (#408)
-* [Devops] Fix Backend CI (#404)
+- [:link: [Backend] Set Up Backend #357](https://github.com/bounswe/bounswe2024group1/issues/357)
+- [:link: [Devops] Fix Backend CI #404](https://github.com/bounswe/bounswe2024group1/issues/404)
+- [:link: [Backend] Implement users/{userId}/followers GET endpoint #408](https://github.com/bounswe/bounswe2024group1/issues/408)
+- [:link: [Backend] Add SelfFollowing feature #425](https://github.com/bounswe/bounswe2024group1/issues/425)
 
 #### Non-code related significant issues
-* Create Class Diagrams (#352)
-* Implement Tests For Auth and User APIs (#407)
+- [:link: Create Class Diagrams #352](https://github.com/bounswe/bounswe2024group1/issues/352)
 
-[Previous PR section remains the same]
-
+- Additional information: To contribute mobile project, tried to build the mobile project. But failed to build it even though tried to solve the problem for ~10 hours.
 ### Enes Başer
 #### Responsibilities
-<!-- Describe main responsibilities within the team -->
+Generally dealed with backend, database structure & security part of the web. Also being responsible for determining field names and and classes in Wikidata which we will be using. 
 
 #### Main Contributions
-<!-- Overview of contributions to the project -->
+Reviewed requirements,class diagrams to check if there is mismatch between our future plan. Mostly, contributed to implementing backend part & help other team members to solve some problems happened in backend.
 
 #### Code-related significant issues
-* Implement DELETE users/{userId}/follow (#398)
-* Implement POST users/{userId}/follow (#397)
-* Implement PUT users/{userId} (#396)
-* Implement GET users/{userId} endpoint (#395)
-* Implement /users/me endpoint (#391)
-* Implement a signin endpoint & service (#387)
-* Implement Response & Request DTOs for authentication (#386)
-* İmplement signup endpoint & service (#385)
-* Custom Security Filter (JWT) implementation (#383)
-* Implement Security Filters & Custom JWT Filter for Authentication (#380)
-
+- Issues that resolved
+	* [Implement Security Filters](https://github.com/bounswe/bounswe2024group1/issues/380)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/381)
+	* [Custom JWT Filter Implementation](https://github.com/bounswe/bounswe2024group1/issues/383)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/384)
+	* [Implement signin signup endpoints & services ](https://github.com/bounswe/bounswe2024group1/issues/385)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/390)
+	* [Implement Response & Request DTOs for authentication](https://github.com/bounswe/bounswe2024group1/issues/386)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/388)
+	* [Implement users/me endpoint](https://github.com/bounswe/bounswe2024group1/issues/391)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/392)
+	* [Create Class Diagram](https://github.com/bounswe/bounswe2024group1/issues/352)
+* There are also some other issues that I dealed with which did not demonstrated during demo.
+* [:link:Whole commit history link for development for Milestone 1](https://github.com/bounswe/bounswe2024group1/commits/develop?author=EnesBaserr&since=2024-10-15&until=2024-10-25) 
+- Issues that reviewed
+	* [:link: Backend Add SelfFollowing feature ]( https://github.com/bounswe/bounswe2024group1/issues/425 )
+	* [:link: Initialize code snippets](https://github.com/bounswe/bounswe2024group1/issues/371)
+	* [:link: Implement Tag Search ](https://github.com/bounswe/bounswe2024group1/issues/367)
+	* [:link: Implement Answer View l](https://github.com/bounswe/bounswe2024group1/issues/365)
+	* [:link: Inıtıalize Question W/O Answer](https://github.com/bounswe/bounswe2024group1/issues/363)
 #### Non-code related significant issues
-* Create Class Diagrams (#352)
-* Functional Requirements: User Management and Authentication (#336)
+* Reviewed requirements and helped to design class diagram.
+- Pull requests that you have created, merged, and reviewed:
+  - [ **All merged PR links** ](https://github.com/bounswe/bounswe2024group1/pulls?q=is%3Apr+is%3Aclosed+assignee%3AEnesBaserr+milestone%3A%22451+-+Customer+Milestone+1%22)
+  - [:link: Implement Security Filters](https://github.com/bounswe/bounswe2024group1/pull/381)
+  - [:link: Custom JWT Filter Implementation](https://github.com/bounswe/bounswe2024group1/pull/384)
+  - [:link: Implement signin endpoint & service](https://github.com/bounswe/bounswe2024group1/pull/390)
+  - [:link: Implement signup endpoint & service](https://github.com/bounswe/bounswe2024group1/pull/389)
+  - [:link: Implement Response & Request DTOs for authentication](https://github.com/bounswe/bounswe2024group1/pull/388)
+  - [:link: Implement users/me endpoint](https://github.com/bounswe/bounswe2024group1/pull/392)
+  - [:link: Implement users/{userId} GET endpoint ](https://github.com/bounswe/bounswe2024group1/pull/399)
+  - [:link: Implemented users/{userId} PUT endpoint](https://github.com/bounswe/bounswe2024group1/pull/400)
+  - [:link: Implemented users/{userId}/follow POST endpoint ](https://github.com/bounswe/bounswe2024group1/pull/401)
+  - [:link: Implemented users/{userId}/unfollow DELETE endpoint](https://github.com/bounswe/bounswe2024group1/pull/402)
+  - [:link: All reviewed PR links](https://github.com/bounswe/bounswe2024group1/pulls?q=is%3Apr+is%3Aclosed+milestone%3A%22451+-+Customer+Milestone+1%22+reviewed-by%3A%40me)
 
-[Previous PR section remains the same]
+
+- Additional information: Reserached about appropriate SPARQL Query to retrieve information from Wikidata which will be one of the most important and also challenging feature. Also handled  exceptions thrown by Security Filter ( not same level with Htpp Exceptions) was challenging. [Exception- 1](https://docs.spring.io/spring-security/site/docs/current/api/org/springframework/security/web/AuthenticationEntryPoint.html) [Exception-2](https://docs.spring.io/spring-security/site/docs/current/api/org/springframework/security/access/AccessDeniedException.html)
 
 ### Nazire Ata
 #### Responsibilities
