@@ -29,6 +29,13 @@ The improvements suggested by the customers will be discussed in the next team m
 
 
 
+---
+## **Deliverables Status**
+---
+### **Frontend Features**
+
+
+
 
 ---
 
