@@ -97,32 +97,69 @@ The following requirements have been implemented in this milestone:
 
 ### Mehmet Efe Akça
 #### Responsibilities
-<!-- Describe main responsibilities within the team -->
+I was responsible for the frontend, mobile and devops. I coordinated the deployments to production and mobile builds. I also coordinated the milestone report effort.
+
 
 #### Main Contributions
-<!-- Overview of contributions to the project -->
+
+
+In terms of design, I contributed to the requirements tasks majorly. I and Nazire utilized last year's requirements to create a starting point for this year's requirements. Then, we split the rest of the work into issues and assigned them to the team. We also took on a couple of these issues to speed up the process.
+
+On the frontend, I set up the repo with best practices, by updating to latest packages and adding linting. I implemented the question page, answer view, tag search, code snippets, login/signup, and search page.
+
+On the mobile side, I set up the mobile repo with best practices, with gluestack-ui components and Nativewind (This allowed us to speed up by reusing frontend code). I implemented the tag page, answer view, question view, and profile page by reusing frontend code.
+
+On the devops side, I set up the DigitalOcean environment and configured the CI/CD pipeline. I also contributed to speeding up the backend tests by suppressing logs (which were overhead).
 
 #### Code-related significant issues
-* [DevOps] Deploy to DigitalOcean (#370)
-* [Frontend] Implement Question Card (#369)
-* [Frontend] Implement Answer Card (#368)
-* [Frontend] Implement Tag Search (#367)
-* [Frontend] Implement Answer View (#365)
-* [Frontend] Implement Question Page (w/o answer) (#363)
-* [Mobile] Implement Tag Page (#423)
-* [Mobile] Implement Answer View (#422)
-* [Mobile] Implement Question View (#421)
-* [Mobile] Implement Profile (#420)
-* Initialize mobile (#378)
+* Customer Milestone Report 1 [#433](https://github.com/bounswe/bounswe2024group1/issues/433)
+* [DevOps] Deploy to DigitalOcean [#370](https://github.com/bounswe/bounswe2024group1/issues/370)
+* [DevOps] Set up Local Development [#355](https://github.com/bounswe/bounswe2024group1/issues/355)
+* Set up Frontend [#353](https://github.com/bounswe/bounswe2024group1/issues/353)
+* [Frontend] Implement Code Snippets [#371](https://github.com/bounswe/bounswe2024group1/issues/371)
+* [Frontend] Implement Question Card [#369](https://github.com/bounswe/bounswe2024group1/issues/369)
+* [Frontend] Implement Answer Card [#368](https://github.com/bounswe/bounswe2024group1/issues/368)
+* [Frontend] Implement Tag Search [#367](https://github.com/bounswe/bounswe2024group1/issues/367)
+* [Frontend] Implement Answer View [#365](https://github.com/bounswe/bounswe2024group1/issues/365)
+* [Frontend] Implement Question Page (w/o answer) [#363](https://github.com/bounswe/bounswe2024group1/issues/363)
+* [Frontend] Implement Login/Signup Flow [#359](https://github.com/bounswe/bounswe2024group1/issues/359)
+* [Mobile] Implement Tag Page [#423](https://github.com/bounswe/bounswe2024group1/issues/423)
+* [Mobile] Implement Answer View [#422](https://github.com/bounswe/bounswe2024group1/issues/422)
+* [Mobile] Implement Question View [#421](https://github.com/bounswe/bounswe2024group1/issues/421)
+* [Mobile] Implement Profile [#420](https://github.com/bounswe/bounswe2024group1/issues/420)
+* Initialize mobile [#378](https://github.com/bounswe/bounswe2024group1/issues/378)
+* Implement Continuous Deployment [#375](https://github.com/bounswe/bounswe2024group1/issues/375)
 
 #### Non-code related significant issues
-* Frontend Requirements and User Interface Guidelines (#342)
-* Non-Functional Requirements: Performance, Security, and Accessibility (#341)
-* System Requirements: Wikidata Integration (#339)
-* Choose a standard for the project (#335)
-* Create Class Diagrams (#352)
-* API Schema (#348)
-* Change search UI design to dropdown (#366)
+* Frontend Requirements and User Interface Guidelines [#342](https://github.com/bounswe/bounswe2024group1/issues/342) (Documentation)
+* Non-Functional Requirements: Performance, Security, and Accessibility [#341](https://github.com/bounswe/bounswe2024group1/issues/341) (Documentation)
+* System Requirements: Wikidata Integration [#339](https://github.com/bounswe/bounswe2024group1/issues/339) (Documentation)
+* Choose a standard for the project [#335](https://github.com/bounswe/bounswe2024group1/issues/335) (Chore)
+* Create Class Diagrams [#352](https://github.com/bounswe/bounswe2024group1/issues/352) (Medium Priority Documentation)
+* API Schema [#348](https://github.com/bounswe/bounswe2024group1/issues/348) (Backend Documentation)
+* Change search UI design to dropdown [#366](https://github.com/bounswe/bounswe2024group1/issues/366) (Medium Priority Design)
+
+### Merged PRs
+- [[Release] Pre-release](https://github.com/bounswe/bounswe2024group1/pull/432)
+- [[DevOps] Test PR Validation](https://github.com/bounswe/bounswe2024group1/pull/427)
+- [[Devops] Shortened Backend Tests CI output](https://github.com/bounswe/bounswe2024group1/pull/426)
+- [[Release] Do another test release](https://github.com/bounswe/bounswe2024group1/pull/424)
+- [[Release] Do a test deploy](https://github.com/bounswe/bounswe2024group1/pull/416)
+- [hot fix](https://github.com/bounswe/bounswe2024group1/pull/415)
+- [[Mobile] Search Page](https://github.com/bounswe/bounswe2024group1/pull/413)
+- [[Mobile] Login/Signup](https://github.com/bounswe/bounswe2024group1/pull/411)
+- [[FE] Implement Tag Search](https://github.com/bounswe/bounswe2024group1/pull/409)
+- [[FE] Implement Code Snippets](https://github.com/bounswe/bounswe2024group1/pull/406)
+- [[FE] Implement Answer View](https://github.com/bounswe/bounswe2024group1/pull/403)
+- [[FE] Create Question Page](https://github.com/bounswe/bounswe2024group1/pull/394)
+- [Continuous Deployment for Mobile](https://github.com/bounswe/bounswe2024group1/pull/382)
+- [Initialize mobile with best practices](https://github.com/bounswe/bounswe2024group1/pull/379)
+- [Create API schema and update frontend API code](https://github.com/bounswe/bounswe2024group1/pull/377)
+- [Implement continuous deployment](https://github.com/bounswe/bounswe2024group1/pull/374)
+- [Create Answer & Question Card](https://github.com/bounswe/bounswe2024group1/pull/372)
+- [Test Release](https://github.com/bounswe/bounswe2024group1/pull/358)
+- [Setup local dev environment](https://github.com/bounswe/bounswe2024group1/pull/356)
+- [feat: create frontend with updated packages](https://github.com/bounswe/bounswe2024group1/pull/354)
 
 ### Aslı Gök
 #### Responsibilities
