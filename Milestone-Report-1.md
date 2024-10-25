@@ -144,7 +144,7 @@ I have designed UI and reviewed/fixed software design diagrams with Nazire, also
 * Fix Sequence Diagrams (#430)
 * Fix Use Case Diagrams (#429)
 
-[Previous PR section remains the same]
+
 
 ### Atakan Yaşar
 #### Responsibilities
