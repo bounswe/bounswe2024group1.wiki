@@ -117,6 +117,11 @@ The following requirements have been implemented in this milestone:
 - Design documents
 - Test coverage
 - Deployment status -->
+#### Software Design Diagrams
+- [Sequence Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Sequence-Diagram)
+- [Use Case Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Use-Case-Diagram)
+- [Activity Diagram](https://github.com/bounswe/bounswe2024group1/wiki/Activity-Diagram)
+- [Class Diagram](https://drive.google.com/file/d/1zA3Jx5Lm9HvZ41KHNUTcYI22U8Qi0IIE/view?usp=sharing)
 
 ## Project Plan Evaluation
 <!-- Evaluate how well the team followed the project plan:
