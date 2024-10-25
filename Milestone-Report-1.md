@@ -27,6 +27,13 @@ The documentation and DevOps teams also created our project structure by editing
 - What improvements were suggested
 - Any clarifications provided
 - How this feedback will be incorporated -->
+### **Suggested Improvements**
+
+The improvements suggested by the customers will be discussed in the next team meeting and actions will be taken as soon as possible.
+* Deciding on specifications about tags: Can users create their own tags? Or do we only use WikiData to fetch tags?
+* Adding “levels” for questions: Beginner, Medium, Hard.
+* Including tags for libraries
+
 
 ## List and Status of Deliverables
 
