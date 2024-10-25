@@ -206,29 +206,31 @@ Reviewed requirements,class diagrams to check if there is mismatch between our f
 - Additional information: Reserached about appropriate SPARQL Query to retrieve information from Wikidata which will be one of the most important and also challenging feature. Also handled  exceptions thrown by Security Filter ( not same level with Htpp Exceptions) was challenging. [Exception- 1](https://docs.spring.io/spring-security/site/docs/current/api/org/springframework/security/web/AuthenticationEntryPoint.html) [Exception-2](https://docs.spring.io/spring-security/site/docs/current/api/org/springframework/security/access/AccessDeniedException.html)
 
 ### Nazire Ata
-#### Responsibilities
-<!-- Describe main responsibilities within the team -->
+- Responsibilities: Mainly responsible for the frontend, also led the design diagrams team.
+- Main contributions: Updated last year’s requirements to fit this year’s project, implemented some of the pages that we decided to present, worked on most of the design diagrams.
 
-#### Main Contributions
-<!-- Overview of contributions to the project -->
+- Code-related significant issues:
+- Issues that resolved
+	* [[Frontend] Implement Login/Signup Flow#359](https://github.com/bounswe/bounswe2024group1/issues/359)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/393)
+   	* [[Frontend] Implement Profile Page #364](https://github.com/bounswe/bounswe2024group1/issues/364) [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/412)
 
-#### Code-related significant issues
-* [Frontend] Implement Profile Page (#364)
-* [Frontend] Implement Login/Signup Flow (#359)
+- Issues that reviewed
+	* [[Frontend] Implement Tag Page #362](https://github.com/bounswe/bounswe2024group1/issues/362)
+	* [[Frontend] Implement Answer Card #368](https://github.com/bounswe/bounswe2024group1/issues/368)
+	* [[Frontend] Implement Quesion Card #369](https://github.com/bounswe/bounswe2024group1/issues/369)
+	* [Customer Milestone Report 1 #433](https://github.com/bounswe/bounswe2024group1/issues/433)
 
-#### Non-code related significant issues
-* Create Use Case Diagrams (#351)
-* Create Activity Diagrams (#350)
-* Create Sequence Diagram (#349)
-* Create Scenario and Mockups (#347)
-* Figma UI Design (#346)
-* Frontend Requirements and User Interface Guidelines (#342)
-* Non-Functional Requirements: Performance, Security, and Accessibility (#341)
-* Add Personal Efforts Pages to Sidebar (#373)
-* Fix Sequence Diagrams (#430)
-* Fix Use Case Diagrams (#429)
+- Non-code-related significant issues:
+	* [Create Use Case Diagrams](https://github.com/bounswe/bounswe2024group1/issues/351)
+	* [Create Activity Diagrams](https://github.com/bounswe/bounswe2024group1/issues/350)
+	* [Create Sequence Diagrams](https://github.com/bounswe/bounswe2024group1/issues/349)
+	* [Scope out Requirements work](https://github.com/bounswe/bounswe2024group1/issues/326)
 
-[Previous PR section remains the same]
+- Pull requests that have been created, merged, and reviewed:
+  - [ **All merged PR links** ](https://github.com/bounswe/bounswe2024group1/pulls?q=is%3Apr+is%3Aclosed+assignee%3ANazireAta+milestone%3A%22451+-+Customer+Milestone+1%22+)
+  - [:link: Implement Profile Page](https://github.com/bounswe/bounswe2024group1/pull/393)
+  - [:link: Implement Login/Signup Flow](https://github.com/bounswe/bounswe2024group1/pull/393)
+---
 
 ### Çağatay Çolak
 #### Responsibilities
