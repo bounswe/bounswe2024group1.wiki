@@ -66,7 +66,7 @@ Sofia is a senior software engineer with over 10 years of experience in system p
 
 **Actions:**
 
-1. Sofia logs into the system and heads straight to the search.
+1. Sofia opens the system and heads straight to the search.
 2. She filters the search results to display questions tagged under "C++"
 3. Sofia spots a question from a user asking about the best way to manage memory in C++ using smart pointers.
 4. Sofia writes a detailed answer explaining the use of `std::unique_ptr` and `std::shared_ptr`, providing examples and best practices.
