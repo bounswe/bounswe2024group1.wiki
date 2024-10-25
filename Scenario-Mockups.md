@@ -23,13 +23,13 @@ John is a junior developer working on a small project using Python. While coding
 - John has internet access and a basic understanding of programming.
 
 **Actions:**
-1. John opens the system and tries to post a question about algorithm efficiency in Python versus C++ but is prompted to create an account.
+1. John opens the system and searchs a question about algorithm efficiency in Python versus C++,he founds a related question with the tags of C++ and Python.then he realizes he know the answer and wants to post his answer, but is prompted to create an account.
 2. John clicks the **"Sign Up"** button and is taken to the account creation page.
 3. He enters his details (name, email, password) and completes the registration process.
 4. Once registered, John receives a welcome email confirming his account.
-5. John logs in and navigates back to the question creation.
-6. He posts his question: "Is there a way to improve the time complexity of my algorithm in Python, or should I rewrite it in C++?" with the tags of C++ and Python.
-7. A few hours later, John sees other users' answers. Other users suggest optimizing his Python code but also provide example code snippets in C++.
+5. John logs in and navigates back to the question.
+6. He posts his answer to the question: "Is there a way to improve the time complexity of my algorithm in Python, or should I rewrite it in C++?" 
+7. A few hours later, John sees other users' answers for the same question. Other users suggest optimizing his Python code but also provide example code snippets in C++.
 8. John finds one answer particularly helpful and decides to follow that user for future posts.
 9. Over time, John continues participating in discussions, follows other experts, and builds a profile in the community.
 
