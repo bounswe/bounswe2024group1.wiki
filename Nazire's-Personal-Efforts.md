@@ -1,8 +1,17 @@
+## Week 4: (22 - 28 October)
+
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| [Customer Milestone Report 1](https://github.com/bounswe/bounswe2024group1/issues/433) | Chore| 1 hour         | 1 hour     |
+| [Review and Fix Sequence Diagrams](https://github.com/bounswe/bounswe2024group1/issues/430) | Chore| 30 mins         | 30 mins     |
+| [Review and Fix Use Case Diagrams](https://github.com/bounswe/bounswe2024group1/issues/429) | Chore| 20 mins         | 20 mins     |
+| [Implement Login/Signup Flow](https://github.com/bounswe/bounswe2024group1/issues/364) | Frontend | 2 hours         | 2 hours     |
+
 ## Week 4: (15 - 21 October)
 
 | Task       | Type     | Estimated Time | Time Taken |
 |------------|----------|----------------|------------|
-| [Add Personal Pages to Sidebar](https://github.com/bounswe/bounswe2024group1/issues/373) | Chore| 10 mins         | 10 mins     |
+| [Add Personal Efforts Pages to Sidebar](https://github.com/bounswe/bounswe2024group1/issues/373) | Chore| 10 mins         | 10 mins     |
 | [Implement Profile Page](https://github.com/bounswe/bounswe2024group1/issues/364) | Frontend | 1 hour         | 1 hour     |
 
 ## Week 3: (08 - 14 October)
