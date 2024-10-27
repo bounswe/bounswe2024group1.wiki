@@ -8,11 +8,11 @@ Legend:
 |---------------------------------------------------|-----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
 | **Meetings 🤝**                                     |                 |                |                |                |                |                |                 |                 |                |
 | Meeting 1                                         | 🔵             | ⚪             | 🔵             | 🔵             | 🔵             | 🔵             | 🔵             | ⚪             |
-| Meeting 2                                         | ⚪             | 🔵             | ⚪             | 🔵             |  🔵            | 🔵             | ⚪             | ⚪             |
-| Meeting 3                                         | ⚪             | 🔵             | ⚪             | 🔵             | 🔵             | 🔵             | ⚪             | ⚪             |
-| Meeting 4                                         | ⚪             | 🔵             | ⚪             | 🔵             |  🔵            | 🔵             | ⚪             | ⚪             |
+| Meeting 2                                         | ⚪             | 🔵             | 🔵             | 🔵             |  🔵            | 🔵             | ⚪             | ⚪             |
+| Meeting 3                                         | ⚪             | 🔵             | 🔵             | 🔵             | 🔵             | 🔵             | ⚪             | ⚪             |
+| Meeting 4                                         | ⚪             | 🔵             | 🔵             | 🔵             |  🔵            | 🔵             | ⚪             | ⚪             |
 | **Documentation 📝**                                      |                 |                |                |                |                |                |                 |                 |                |
-| Organizing Side Bar                                         | ⚪             | 🔵             | ⚪             |   ⚪            |   🔵           | 🔵             | ⚪             | ⚪             |
+| Organizing Side Bar                                         | ⚪             | 🔵             | 🔵             |   ⚪            |   🔵           | 🔵             | ⚪             | ⚪             |
 | Creating RAM Page                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | 🔵             | ⚪             | ⚪             |
 | Documenting Requirements                                       | 🟢             | ⚪             | ⚪             |   🔵            |    🔵           | 🟡             | ⚪             | ⚪             |
 | Researching and Documenting Research - W3C Standards                                         | 🟢             | ⚪             | ⚪             | ⚪             | ⚪             | 🔵             | ⚪             | ⚪             |
@@ -21,11 +21,11 @@ Legend:
 | Creating RAM                                         | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | 🔵             | ⚪             | ⚪             |
 | Creating Mockups                                         | ⚪             | 🟢             | ⚪             | ⚪             |   🔵            | ⚪             | ⚪             | ⚪             |
 | Creating Scenarios                                         | ⚪             | 🟡             | ⚪             | ⚪             |   🔵          | ⚪             | ⚪             | ⚪             |
-| Writing Milestone Report                                         | 🟢             | 🔵             | ⚪             |   🔵         | ⚪             | ⚪             | ⚪             | ⚪             |
+| Writing Milestone Report                                         | 🟢             | 🔵             | 🔵             |   🔵         | ⚪             | ⚪             | ⚪             | ⚪             |
 | **Software Design Diagrams ✨**                                      |                 |                |                |                |                |                |                 |                 |                |
 | Creating Activity Diagram                                         | ⚪             | ⚪             | ⚪             |   ⚪           |    🔵           | 🔵             | ⚪             | ⚪             |
 | Creating Sequence Diagram                                         | ⚪             | 🟡             | ⚪             |   ⚪           |   🔵            | 🔵             | ⚪             | ⚪             |
-| Creating Class Diagram                                         | 🔵             | ⚪             | ⚪             | 🔵              | ⚪             | ⚪             | ⚪             | ⚪             |
+| Creating Class Diagram                                         | 🔵             | ⚪             | 🟢             | 🔵              | ⚪             | ⚪             | ⚪             | ⚪             |
 | Creating Use-Case Diagram                                         | ⚪             | 🟡             | ⚪             |  ⚪            |   🔵            | 🔵             | ⚪             | ⚪             |
 | **Backend 🖥️**                                      |                 |                |                |                |                |                |                 |                 |                |
 | Backend Configuration                                        | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             | ⚪             |
