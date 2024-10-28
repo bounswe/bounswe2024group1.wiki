@@ -1,3 +1,9 @@
+## Week 5: (29 October - 4 November)
+
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| [Create SPARQL Queries](https://github.com/bounswe/bounswe2024group1/issues/444) | Backend| 2 hours         | 3 hours     |
+
 ## Week 4: (22 - 28 October)
 
 | Task       | Type     | Estimated Time | Time Taken |
