@@ -54,8 +54,8 @@ Question Categorization
 - Suggest Exercism exercises by difficulty and programming languages 
 
 ## Action Items
-- Research educational resources for programming languages (like Exercism) to integrate into our platform (medium priority)
-- Update Requirements:
+- Research educational resources for programming languages (like Exercism) to integrate into our platform (medium priority) -- EB
+- Update Requirements: -- NA
    - to have new subtypes for Tags
    - to list by-difficulty filtering features in: Question Search Page, Tag Page
    - to have new page for Tag Create
@@ -63,14 +63,14 @@ Question Categorization
    - to show difficulty level in Question Page
    - to show different fieldsets for each Tag type
    - to list the fieldsets for each Tag type.
-- Update existing mockups: Question Create
-- Integrate these changes into Project Plan (high priority)
-- Update design diagrams (Class, Usecase):
+- Update existing mockups: Question Create -- AG
+- Integrate these changes into Project Plan (high priority) -- MEA
+- Update design diagrams (Class, Usecase): -- EB/MEA/AY
    - difficulty in Question (filter, in create, in Question fields)
    - Create Tag
    - Tag subtypes
    - exercism suggestions
-- Create new mockups for (top priority):
+- Create new mockups for (top priority): -- AG
    - Tag creation.
    - Exercism exercise suggestion.
    - Computer science term tag page.
