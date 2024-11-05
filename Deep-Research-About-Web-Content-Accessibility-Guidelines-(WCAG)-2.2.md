@@ -69,6 +69,3 @@ Use automated tools and manual testing to ensure compliance:
 
 
 
-
-
-prepared by 
