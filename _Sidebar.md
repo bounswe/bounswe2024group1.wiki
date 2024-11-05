@@ -52,7 +52,7 @@
 
 ### [Researches 🌐](https://github.com/bounswe/bounswe2024group1/wiki/451-Researches)
 * [Research - W3C Standards](https://github.com/bounswe/bounswe2024group1/wiki/451-Research-%E2%80%90--W3C-Standards)
-* [Research - WCAG 2.2](https://github.com/bounswe/bounswe2024group1/wiki/WCAG-2.2)
+* [Research - WCAG 2.2](https://github.com/bounswe/bounswe2024group1/wiki/Deep-Research-About-Web-Content-Accessibility-Guidelines-(WCAG)-2.2)
 
 
 ### [CMPE352 ARCHIVE](https://github.com/bounswe/bounswe2024group1/wiki/CMPE352-ARCHIVE)
