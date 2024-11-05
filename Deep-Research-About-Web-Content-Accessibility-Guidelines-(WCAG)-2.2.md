@@ -85,3 +85,32 @@ WCAG levels help prioritize which guidelines should be met based on legal and us
   - Elimination of time limits where possible.
   - Enhanced requirements for minimizing cognitive load.
 
+### Level Examples
+
+**Level AAA**
+  -  Users are warned of the duration of any  [user inactivity](https://www.w3.org/TR/WCAG22/#dfn-user-inactivity "any continuous period of time where no user actions occur")  that could cause data loss, unless the data is preserved for more than 20 hours when the user does not take any actions.
+[:link:Reference](https://www.w3.org/TR/WCAG22/#timeouts)
+
+ - [Changes of context](https://www.w3.org/TR/WCAG22/#dfn-change-of-context "major changes that, if made without user awareness, can disorient users who are not able to view the entire page simultaneously") are initiated only by user request or a [mechanism](https://www.w3.org/TR/WCAG22/#dfn-mechanism "process or technique for achieving a result") is available to turn off such changes.[:link:Reference](https://www.w3.org/TR/WCAG22/#change-on-request)
+ -  Information about the user's location within a  [set of Web pages](https://www.w3.org/TR/WCAG22/#dfn-set-of-web-pages "collection of web pages that share a common purpose and that are created by the same author, group or organization")  is available. [:link:Reference](https://www.w3.org/TR/WCAG22/#location)
+
+**Level AA**
+ - More than one way is available to locate a [Web page](https://www.w3.org/TR/WCAG22/#dfn-web-page-s "a non-embedded resource obtained from a single URI using HTTP plus any other resources that are used in the rendering or intended to be rendered together with it by a user agent") within a [set of Web pages](https://www.w3.org/TR/WCAG22/#dfn-set-of-web-pages "collection of web pages that share a common purpose and that are created by the same author, group or organization") except where the Web Page is the result of, or a step in, a [process](https://www.w3.org/TR/WCAG22/#dfn-processes "series of user actions where each action is required in order to complete an activity"). [:link:Reference](https://www.w3.org/TR/WCAG22/#multiple-ways)
+ -  The  [human language](https://www.w3.org/TR/WCAG22/#dfn-human-language-s "language that is spoken, written or signed (through visual or tactile means) to communicate with humans")  of each passage or phrase in the content can be  [programmatically determined](https://www.w3.org/TR/WCAG22/#dfn-programmatically-determinable "determined by software from author-supplied data provided in a way that different user agents, including assistive technologies, can extract and present this information to users in different modalities")  except for proper names, technical terms, words of indeterminate language, and words or phrases that have become part of the vernacular of the immediately surrounding text.[:link: Reference](https://www.w3.org/TR/WCAG22/#language-of-parts)
+
+**LEVEL A**
+
+- [Labels](https://www.w3.org/TR/WCAG22/#dfn-labels "text or other component with a text alternative that is presented to a user to identify a component within Web content")  or instructions are provided when content requires user input.[:link:Reference](https://www.w3.org/TR/WCAG22/#labels-or-instructions)
+- Information previously entered by or provided to the user that is required to be entered again in the same  [process](https://www.w3.org/TR/WCAG22/#dfn-processes "series of user actions where each action is required in order to complete an activity")  is either:
+
+  -   auto-populated, or
+  -   available for the user to select.
+
+   Except when:
+
+  -   re-entering the information is  [essential](https://www.w3.org/TR/WCAG22/#dfn-essential "if removed, would fundamentally change the information or functionality of the content, and information and functionality cannot be achieved in another way that would conform"),
+  -   the information is required to ensure the security of the content, or
+  -   previously entered information is no longer valid.
+ 
+  [:link:Reference](https://www.w3.org/TR/WCAG22/#redundant-entry)
+-  When any  [user interface component](https://www.w3.org/TR/WCAG22/#dfn-user-interface-components "a part of the content that is perceived by users as a single control for a distinct function")  receives focus, it does not initiate a  [change of context](https://www.w3.org/TR/WCAG22/#dfn-change-of-context "major changes that, if made without user awareness, can disorient users who are not able to view the entire page simultaneously"). [:link:Reference](https://www.w3.org/TR/WCAG22/#unusual-words)
