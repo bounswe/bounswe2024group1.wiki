@@ -68,4 +68,20 @@ Use automated tools and manual testing to ensure compliance:
 - **User Testing**: If possible, conduct testing with individuals who rely on assistive technologies for direct feedback.
 
 
+## 6. WCAG Levels
+
+WCAG levels help prioritize which guidelines should be met based on legal and usability standards
+- Level A (Minimum Accessibility): This is the most basic web accessibility level and represents the bare minimum requirements that must be met for some users to access content. If these guidelines are not met, certain groups of users with disabilities will find it difficult or impossible to interact with or understand the content. Level A guidelines typically focus on:
+    - Making content perceivable (e.g., text alternatives for non-text content like images).
+    - Basic functionality (e.g., keyboard navigability).
+- Level AA (Recommended Accessibility): Level AA includes a broader range of accessibility requirements that address major barriers to accessibility and usability for individuals with disabilities. Meeting Level AA is often legally required, as it provides a solid level of access for most users. Level AA guidelines include:
+  - Sufficient color contrast for readability.
+  - Descriptive headings and labels.
+  - Providing mechanisms for navigation and location awareness.
+  - Support for keyboard-only navigation and operation.
+- Level AAA (Enhanced Accessibility): This is the highest and most comprehensive level of accessibility. Level AAA guidelines are more advanced and aim to make content accessible to the widest range of users, including those with severe disabilities. However, achieving full AAA compliance is challenging for most sites and applications, so it is generally considered optional unless there’s a specific need. Level AAA guidelines include:
+  - Very high color contrast.
+  - Options for different presentation styles.
+  - Elimination of time limits where possible.
+  - Enhanced requirements for minimizing cognitive load.
 
