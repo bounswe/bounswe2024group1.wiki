@@ -19,6 +19,7 @@
 
 ### 📌 _Action Items_
 1. Each team member will work on the accessibility related tasks.
+2. The tasks will be collected in [PR#475](https://github.com/bounswe/bounswe2024group1/pull/475)
 2. As a domain-specific feature, exercises related to the question will be recommended in question pages.
 
 
