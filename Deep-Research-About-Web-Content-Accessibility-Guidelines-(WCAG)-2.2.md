@@ -85,7 +85,7 @@ WCAG levels help prioritize which guidelines should be met based on legal and us
   - Elimination of time limits where possible.
   - Enhanced requirements for minimizing cognitive load.
 
-### Level Examples
+## 7. Level Examples
 
 **Level AAA**
   -  Users are warned of the duration of any  [user inactivity](https://www.w3.org/TR/WCAG22/#dfn-user-inactivity "any continuous period of time where no user actions occur")  that could cause data loss, unless the data is preserved for more than 20 hours when the user does not take any actions.
