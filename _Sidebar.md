@@ -21,6 +21,7 @@
 * [Software Design Diagrams ✨ ](https://github.com/bounswe/bounswe2024group1/wiki/Software-Design-Diagrams)
 * [Milestone Report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Report-1)
 * [Scenarios & Mockups 🖌️](https://github.com/bounswe/bounswe2024group1/wiki/Scenario-Mockups)
+* [User Stories](https://github.com/bounswe/bounswe2024group1/wiki/User-Stories)
 * [Responsibility Assigment Matrix ☑️ ](https://github.com/bounswe/bounswe2024group1/wiki/Responsibility-Assignment-Matrix)
 
 ### [Guidelines and Resources 🗺️ ](https://github.com/bounswe/bounswe2024group1/wiki/352-Guidlines-and-Resources)
