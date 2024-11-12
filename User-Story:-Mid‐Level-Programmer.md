@@ -1,4 +1,4 @@
-# User Story : Mid-Level Programmer Using the Forum to Solve a Problem
+# User Story: Mid-Level Programmer Using the Forum to Solve a Problem
 
 **Demographics**: Mid-level programmer, aged 25-35, with a few years of experience in web development.
 
