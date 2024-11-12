@@ -192,7 +192,7 @@ Source of truth for this requirements document is [in Google docs](https://docs.
       - 1.5.7.2. All Users shall be able to view “Recent” Questions with a given Tag.
         - 1.5.7.2.1. Recent is defined as reverse chronological order.
       - 1.5.7.3. All Users shall be able to filter the listed questions by their Difficulty Levels when viewing tagged questions.
-      - 1.5.7.4. If the User viewing the questions is a Registered User with Experience Level indicated as “Beginner”, the listed questions with the Difficulty Level “Easy” will be highlighted.
+      - 1.5.7.4. If the User viewing the questions is a Guest or a Registered User with Experience Level indicated as “Beginner”, the listed questions with the Difficulty Level “Easy” will be highlighted.
     - #### 1.5.8. Interaction
 
       - 1.5.8.1. Registered Users shall be able to follow and unfollow a Tag
