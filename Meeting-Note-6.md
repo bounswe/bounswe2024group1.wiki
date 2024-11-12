@@ -23,7 +23,7 @@ Here is the work-load:
 - Tarık will implement ... (Frontend)
 - Atakan will implement ... (Mobile)
 - Efe will implement ... (UX)
-- Enes will implement ... (Backend)
+- Enes will implement asking user experience level when signing-up to later use it in user details (Backend).
 2. The tasks will be collected in ... 
 
 
