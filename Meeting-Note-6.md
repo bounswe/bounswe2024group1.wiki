@@ -22,8 +22,11 @@ Here is the work-load:
 - Nazire and Çağatay will document 2 user stories.
 - Tarık will implement ... (Frontend)
 - Atakan will implement ... (Mobile)
-- Efe will implement ... (UX)
+- Efe will write PR description, implement copy-code button in the code snippets (Frontend), keyboard shortcuts (UX).
 - Enes will implement asking user experience level when signing-up to later use it in user details (Backend).
+
+- The 3 low level difficulty questions will be highlighted for users with beginner experience level. (update requirements)
+
 2. The tasks will be collected in ... 
 
 
