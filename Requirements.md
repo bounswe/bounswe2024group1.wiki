@@ -47,13 +47,15 @@ Source of truth for this requirements document is [in Google docs](https://docs.
 
 - **Difficulty Level**: A property of a question that is set when the question is being created. Possible values are Easy, Medium, and Hard.
 
+- **Experience Level**: A property of a Registered User. Possible values are Beginner, Intermediate, and Advanced.
+
 ## 1. Functional Requirements
 
   - ### 1.1. User Registration and Authentication
 
     - #### 1.1.1. Registration
 
-      - 1.1.1.1. Guests shall be able to register with a Username, email, password, name, surname, country, and experience level (required).
+      - 1.1.1.1. Guests shall be able to register with a Username, email, password, name, surname, country, and Experience Level (required).
     - #### 1.1.2. E-Mail Verification
 
       - 1.1.2.1. Upon registration, a Registered User shall receive a verification email.
@@ -190,6 +192,7 @@ Source of truth for this requirements document is [in Google docs](https://docs.
       - 1.5.7.2. All Users shall be able to view “Recent” Questions with a given Tag.
         - 1.5.7.2.1. Recent is defined as reverse chronological order.
       - 1.5.7.3. All Users shall be able to filter the listed questions by their Difficulty Levels when viewing tagged questions.
+      - 1.5.7.4. If the User viewing the questions is a Registered User with Experience Level indicated as “Beginner”, the listed questions with the Difficulty Level “Easy” will be highlighted.
     - #### 1.5.8. Interaction
 
       - 1.5.8.1. Registered Users shall be able to follow and unfollow a Tag
@@ -243,7 +246,7 @@ Source of truth for this requirements document is [in Google docs](https://docs.
 
   - ### 2.1. Wikidata API
 
-    - #### 2.1.1. The System shall periodically pull data from the Wikidata API to create Tag Pages for Q9143 (programming language), Q271680 (software frameworks), Q116481801 (type of programming language).
+    - #### 2.1.1. The System shall periodically pull data from the Wikidata API to create Tag Pages for Q9143 (programming language), Q188267(programming paradigm), Q66747126(computer science term), Q188860 (software library).
 
     - #### 2.1.2. The System shall periodically pull photos from the Wikimedia API for Tags.
 
