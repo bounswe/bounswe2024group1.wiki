@@ -15,7 +15,13 @@ Source of truth for this requirements document is [in Google docs](https://docs.
 
 - **Programming Language**: Entities as defined in Wikidata: Language for communicating instructions to a machine. (Q9143)
 
-- **Software Framework**: Entities as defined in Wikidata: Type of library that helps structure other software. (Q271680)
+- **Programming Paradigm**: Entities as defined in Wikidata: category of programming languages according to what methodology of designing and implementing programs their features support (Q188267)
+
+- **Computer Science Term**: Entities as defined in Wikidata: technical term; word or phrase that is part of computer science terminology (Q66747126)
+
+- **Software Library**: Entities as defined in Wikidata: collection of non-volatile resources used by computer programs, often for software development (Q188860)
+
+- **User Defined Tag**: A User-created Tag that contains a name, and a description.
 
 - **Tag**: A classification for Questions including Programming Languages, Software Frameworks that is added by Users.
 
@@ -38,6 +44,8 @@ Source of truth for this requirements document is [in Google docs](https://docs.
 - **Code Snippets**: Snippets of executable code included in Questions and Answers.
 
 - **Supported Languages**: The programming languages that are supported for execution inside a code snippet.
+
+- **Difficulty Level**: A property of a question that is set when the question is being created. Possible values are Easy, Medium, and Hard.
 
 ## 1. Functional Requirements
 
@@ -104,6 +112,7 @@ Source of truth for this requirements document is [in Google docs](https://docs.
       - 1.3.3.1. All Users shall be able to search with keywords that match on:
         - 1.3.3.1.1. Questions associated with tags that have the keyword in their name 
         - 1.3.3.1.2. Questions that have the keyword in the title or the description
+      - 1.3.3.2. All Users shall be able to filter the results of their search to retrieve questions with different Difficulty Levels.
     - #### 1.3.4. Profile Search
 
       - 1.3.4.1. All Users shall be able to search for Registered Users with keywords that match on:
@@ -138,26 +147,53 @@ Source of truth for this requirements document is [in Google docs](https://docs.
       - 1.4.4.4. All Users shall be able to filter the Questions in their Feed by Tag.
   - ### 1.5. Tag Page
 
-    - #### 1.5.1. Basics
+    - #### 1.5.1. Tag Types
 
-      - 1.5.1.1. All Users shall be able to view information about the Tag such as;
-        - 1.5.1.1.1. its description in Wikidata,
-        - 1.5.1.1.2. a link to its Wikipedia page if it exists,
-        - 1.5.1.1.3. its file extension if it exists,
-        - 1.5.1.1.4. its photo if it exists,
-        - 1.5.1.1.5. its Author(s) if any,
-        - 1.5.1.1.6. Inception (wikidata data point) if it exists 
-      - 1.5.1.2. All Users shall be able to view an image associated with the Tag.
-        - 1.5.1.2.1. The image is the “logo image” in Wikidata if it exists.
-    - #### 1.5.2. Question Listing
+      - 1.5.1.1. All tags will be one of the following: Programming Language, Programming Paradigm, Computer Science Term, Software Library, or User Defined Tag
+    - #### 1.5.2. Programming Language Tag
 
-      - 1.5.2.1. All Users shall be able to view “Top Rated” Questions for a Tag.
-      - 1.5.2.2. All Users shall be able to view “Recent” Questions for a Tag.
-        - 1.5.2.2.1. Recent is defined as reverse chronological order.
-    - #### 1.5.3. Interaction
+      - 1.5.2.1. All Users shall be able to view information about a Programming Language Tag such as;
+        - 1.5.2.1.1. its description,
+        - 1.5.2.1.2. its Author(s) if any,
+        - 1.5.2.1.3. inception year if available,
+        - 1.5.2.1.4. its file extension if it exists,
+        - 1.5.2.1.5. a link to its official website,
+        - 1.5.2.1.6. its Stack Exchange tag if it exists
+      - 1.5.2.2. All Users shall be able to view an image associated with the Tag.
+        - 1.5.2.2.1. The image is the “logo image” in Wikidata.
+    - #### 1.5.3. Programming Paradigm Tag
 
-      - 1.5.3.1. Registered Users shall be able to follow and unfollow a Tag
-      - 1.5.3.2. Registered Users shall be able to create a new Question linked to the Tag from the Tag Page
+      - 1.5.3.1. All Users shall be able to view information about a Programming Paradigm Tag such as;
+        - 1.5.3.1.1. its description,
+        - 1.5.3.1.2. its Stack Exchange tag if it exists
+    - #### 1.5.4. Computer Science Term Tag
+
+      - 1.5.4.1. All Users shall be able to view information about a Programming Language Tag such as;
+        - 1.5.4.1.1. its description,
+        - 1.5.4.1.2. its Stack Exchange tag if it exists
+    - #### 1.5.5. Software Library Tag
+
+      - 1.5.5.1. All Users shall be able to view information about a Programming Language Tag such as;
+        - 1.5.5.1.1. its description,
+        - 1.5.5.1.2. a link to its official website,
+        - 1.5.5.1.3. its Stack Exchange tag if it exists
+      - 1.5.5.2. All Users shall be able to view an image associated with the Tag.
+        - 1.5.5.2.1. The image is the “logo image” in Wikidata.
+    - #### 1.5.6. Creation
+
+      - 1.5.6.1. Registered Users shall be able to create Tags with:
+        - 1.5.6.1.1. a name
+        - 1.5.6.1.2. a description
+    - #### 1.5.7. Question Listing
+
+      - 1.5.7.1. All Users shall be able to view “Top Rated” Questions tagged with a given Tag.
+      - 1.5.7.2. All Users shall be able to view “Recent” Questions with a given Tag.
+        - 1.5.7.2.1. Recent is defined as reverse chronological order.
+      - 1.5.7.3. All Users shall be able to filter the listed questions by their Difficulty Levels when viewing tagged questions.
+    - #### 1.5.8. Interaction
+
+      - 1.5.8.1. Registered Users shall be able to follow and unfollow a Tag
+      - 1.5.8.2. Registered Users shall be able to create a new Question linked to the Tag from the Tag Page
   - ### 1.6. Question Page
 
     - #### 1.6.1. Creation
@@ -165,8 +201,10 @@ Source of truth for this requirements document is [in Google docs](https://docs.
       - 1.6.1.1. Registered Users shall be able to create Questions with:
         - 1.6.1.1.1. a title
         - 1.6.1.1.2. a description
-        - 1.6.1.1.3. (optional) photos
-        - 1.6.1.1.4. (optional) executable or non-executable code snippets
+        - 1.6.1.1.3. a Difficulty Level
+        - 1.6.1.1.4. (optional) photos
+        - 1.6.1.1.5. (optional) executable or non-executable code snippets
+        - 1.6.1.1.6. (optional) multiple tags 
       - 1.6.1.2. Registered Users shall be able to link a Tag with their Question.
     - #### 1.6.2. Deletion
 
@@ -229,22 +267,28 @@ Source of truth for this requirements document is [in Google docs](https://docs.
       - 2.5.1.1. The Username is unique in the System.
       - 2.5.1.2. The password has at least 8 characters, one lowercase letter, one uppercase letter, and one digit.
       - 2.5.1.3. E-mail, password, and Username consists of at most 25 characters each.
-    - #### 2.5.2. Question Validation: the System shall validate the following conditions and reject a Question create or update if invalid:
+    - #### 2.5.2. Tag Validation: the System shall validate the following conditions and reject a Tag create if invalid:
 
-      - 2.5.2.1. The Question title has at most 200 characters.
-      - 2.5.2.2. The Question title is not empty.
-      - 2.5.2.3. The Question description has at most 100,000 characters.
-      - 2.5.2.4. The Question description is not empty.
-      - 2.5.2.5. The Code Snippets in the question are all from Supported Languages.
-    - #### 2.5.3. Answer Validation: the System shall validate the following conditions and reject an Answer create or update if invalid:
+      - 2.5.2.1. The Tag name has at most 200 characters.
+      - 2.5.2.2. The Tag name is not empty.
+      - 2.5.2.3. The Tag description has at most 100,000 characters.
+      - 2.5.2.4. The Tag description is not empty.
+    - #### 2.5.3. Question Validation: the System shall validate the following conditions and reject a Question create or update if invalid:
 
-      - 2.5.3.1. The Answer has at most 100,000 characters.
-      - 2.5.3.2. The Answer is not empty.
-    - #### 2.5.4. General Limitations
+      - 2.5.3.1. The Question title has at most 200 characters.
+      - 2.5.3.2. The Question title is not empty.
+      - 2.5.3.3. The Question description has at most 100,000 characters.
+      - 2.5.3.4. The Question description is not empty.
+      - 2.5.3.5. The Code Snippets in the question are all from Supported Languages.
+    - #### 2.5.4. Answer Validation: the System shall validate the following conditions and reject an Answer create or update if invalid:
 
-      - 2.5.4.1. The System shall validate all User-provided inputs to not exceed 100,000 characters.
-      - 2.5.4.2. The System shall limit the size of images that can be uploaded for a Question within 10MB.
-      - 2.5.4.3. The System shall limit all uploaded images within 10MB including pictures in the Profile, Question description and Answer.
+      - 2.5.4.1. The Answer has at most 100,000 characters.
+      - 2.5.4.2. The Answer is not empty.
+    - #### 2.5.5. General Limitations
+
+      - 2.5.5.1. The System shall validate all User-provided inputs to not exceed 100,000 characters.
+      - 2.5.5.2. The System shall limit the size of images that can be uploaded for a Question within 10MB.
+      - 2.5.5.3. The System shall limit all uploaded images within 10MB including pictures in the Profile, Question description and Answer.
   - ### 2.6. Personalized Recommendation System
 
     - #### 2.6.1. Recommended Content
@@ -252,16 +296,11 @@ Source of truth for this requirements document is [in Google docs](https://docs.
       - 2.6.1.1. Content recommendation shall be based on: 
         - 2.6.1.1.1. Users that a Registered User follows.
         - 2.6.1.1.2. Questions that a Registered User upvoted. 
-    - #### 2.6.2. Relation Vector Embedding
+    - #### 2.6.2. Relation Index
 
-      - 2.6.2.1. Registered Users shall be assigned a vector embedding, constructed from the title & description of the Questions they liked, and Registered Users that they follow.	
-      - 2.6.2.2. All Questions shall have a vector embedding, constructed from the title & description of the Question.
-    - #### 2.6.3. Relation Index
-
-      - 2.6.3.1. Registered Users shall have a relation index (e.g. cosine similarity) with: 
-        - 2.6.3.1.1. Tags, 1 for followed and 0 for not followed
-        - 2.6.3.1.2. Registered Users, recommended Registered Users shall have relation index close to 1.
-        - 2.6.3.1.3. Questions, recommended Questions shall have a relation index close to 1.
+      - 2.6.2.1. Registered Users shall have a relation index ed and 0 for not followed
+      - 2.6.2.1. Registered Users, recommended Registered Users shall have relation index close to 1.
+      - 2.6.2.1. Questions, recommended Questions shall have a relation index close to 1.
 ## 3. Non-Functional Requirements
 
   - ### 3.1. Security
