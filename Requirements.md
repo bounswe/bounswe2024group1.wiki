@@ -53,7 +53,7 @@ Source of truth for this requirements document is [in Google docs](https://docs.
 
     - #### 1.1.1. Registration
 
-      - 1.1.1.1. Guests shall be able to register with a Username, email, password, name, surname, and country (required).
+      - 1.1.1.1. Guests shall be able to register with a Username, email, password, name, surname, country, and experience level (required).
     - #### 1.1.2. E-Mail Verification
 
       - 1.1.2.1. Upon registration, a Registered User shall receive a verification email.
