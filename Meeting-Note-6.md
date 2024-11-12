@@ -18,16 +18,15 @@
 ### 📌 _Action Items_
 1. Each team member will work on Lab 6 related tasks.
 Here is the work-load:
-- Aslı will write the meeting note for Lab 6, add copy-code button into code snippets (Mobile)
+- Aslı will write the meeting note for Lab 6, add copy-code button into code snippets (Frontend)
 - Nazire and Çağatay will document 2 user stories.
-- Tarık will implement ... (Frontend)
-- Atakan will implement ... (Mobile)
+- Tarık will implement highlighting the 3 low level questions for Beginner experience level user in the tag page (Frontend)
+- Atakan will implement highlighting the 3 low level questions for Beginner experience level user in the tag page  (Mobile)
 - Efe will write PR description, implement copy-code button in the code snippets (Frontend), keyboard shortcuts (UX).
 - Enes will implement asking user experience level when signing-up to later use it in user details (Backend).
+- Nazire will update the requirements for highlighting the 3 low level questions for Beginner experience level user in the tag page.
 
-- The 3 low level difficulty questions will be highlighted for users with beginner experience level. (update requirements)
-
-2. The tasks will be collected in ... 
+2. The tasks will be collected in [PR#492](https://github.com/bounswe/bounswe2024group1/pull/492)
 
 
 ### ➕ _Additional Notes_
