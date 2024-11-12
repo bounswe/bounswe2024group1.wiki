@@ -15,6 +15,8 @@
 * [Lab Report-2  📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Lab-Report-01.10.2024)
 * [Lab Report-3 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Lab-Report-08.10.2024)
 * [Lab Report-4 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Lab-Report-15.10.2024)
+* [Lab Report-6 📝 ]()
+
 
 ### Milestone 1 🎯
 * [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements)
