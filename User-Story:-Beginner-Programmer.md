@@ -1,4 +1,4 @@
-## User Story 2: Group of Interns in a Training Session
+## User Story: Group of Interns in a Training Session
 
 **Demographics**: A group of 3 intern software developers, aged 19-22, participating in a training session. They are familiar with basic programming concepts but still new to forum use.
 
