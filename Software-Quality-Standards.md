@@ -1,5 +1,7 @@
 # General Software Quality Plan
 
+The following are the standards we implement to ensure code quality and adherence to business requirements.
+
 ### CI/CD Workflow
 
 - **Frontend CI**: This workflow is triggered on every push to the `frontend` directory or changes to the CI configuration file. It ensures code quality by doing the following:
