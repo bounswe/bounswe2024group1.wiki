@@ -26,7 +26,7 @@ Here is the work-load:
 - Enes will implement asking user experience level when signing-up to later use it in user details (Backend).
 - Nazire will update the requirements for highlighting the 3 low level questions for Beginner experience level user in the tag page.
 
-2. The tasks will be collected in [PR#492](https://github.com/bounswe/bounswe2024group1/pull/492)
+2. The tasks will be collected in [PR#498](https://github.com/bounswe/bounswe2024group1/pull/498)
 
 
 ### ➕ _Additional Notes_
