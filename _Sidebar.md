@@ -1,6 +1,7 @@
 # [Welcome 🏡](https://github.com/bounswe/bounswe2024group1/wiki)
 
 ### [Meeting Notes 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/451-Meeting-Notes)
+*  [Meeting Note 7 - 19.11.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Note-7)
 *  [Meeting Note 6 - 12.11.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Note-6)
 *  [Meeting Note 5 - 05.11.2024](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Notes-5) 
 *  [Feedback Meeting - 29.10.2024](https://github.com/bounswe/bounswe2024group1/wiki/2024%E2%80%9010%E2%80%9029-%E2%80%90-Meeting-(Feedback-Discussion---Next-Steps))
@@ -16,6 +17,7 @@
 * [Lab Report-3 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Lab-Report-08.10.2024)
 * [Lab Report-4 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Lab-Report-15.10.2024)
 * [Lab Report-6 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Lab-Report-12.11.2024)
+* [Lab Report-7 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Lab-Report-19.11.2024)
 
 
 ### Milestone 1 🎯
