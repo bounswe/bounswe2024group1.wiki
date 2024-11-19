@@ -28,6 +28,10 @@
 * [User Stories](https://github.com/bounswe/bounswe2024group1/wiki/User-Stories)
 * [Responsibility Assigment Matrix ☑️ ](https://github.com/bounswe/bounswe2024group1/wiki/Responsibility-Assignment-Matrix)
 
+### Milestone 2 🎯
+* [Presentation Scenario](https://github.com/bounswe/bounswe2024group1/wiki/Customer-Milestone-2-Presentation-Scenario)
+* [Software Quality Standards](https://github.com/bounswe/bounswe2024group1/wiki/Software-Quality-Standards)
+
 ### [Guidelines and Resources 🗺️ ](https://github.com/bounswe/bounswe2024group1/wiki/352-Guidlines-and-Resources)
 - [Issue Creation Guidlines ❓ ](https://github.com/bounswe/bounswe2024group1/wiki/Issue%E2%80%90Creation%E2%80%90Guidlines)
 - [Wikidata Query Service Guidlines and Resources ❓](https://github.com/bounswe/bounswe2024group1/wiki/Wikidata-API-and-Wikidata-Query-Service-Guidlines)
