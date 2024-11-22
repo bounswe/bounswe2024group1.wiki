@@ -27,6 +27,7 @@
 * [Scenarios & Mockups 🖌️](https://github.com/bounswe/bounswe2024group1/wiki/Scenario-Mockups)
 * [User Stories](https://github.com/bounswe/bounswe2024group1/wiki/User-Stories)
 * [Responsibility Assigment Matrix ☑️ ](https://github.com/bounswe/bounswe2024group1/wiki/Responsibility-Assignment-Matrix)
+* [Class Diagram](class-diagram)
 
 ### Milestone 2 🎯
 * [Presentation Scenario](https://github.com/bounswe/bounswe2024group1/wiki/Customer-Milestone-2-Presentation-Scenario)
