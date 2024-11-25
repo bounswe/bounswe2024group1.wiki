@@ -33,6 +33,7 @@
 ### Milestone 2 🎯
 * [Presentation Scenario](https://github.com/bounswe/bounswe2024group1/wiki/Customer-Milestone-2-Presentation-Scenario)
 * [Software Quality Standards](https://github.com/bounswe/bounswe2024group1/wiki/Software-Quality-Standards)
+* [Data Population Strategy](https://github.com/bounswe/bounswe2024group1/wiki/Data-Population-Strategy)
 
 ### [Guidelines and Resources 🗺️ ](https://github.com/bounswe/bounswe2024group1/wiki/352-Guidlines-and-Resources)
 - [Issue Creation Guidlines ❓ ](https://github.com/bounswe/bounswe2024group1/wiki/Issue%E2%80%90Creation%E2%80%90Guidlines)
