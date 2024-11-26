@@ -1,18 +1,18 @@
 ## User Registration and Authentication ##
  - Sign up with incorrect credentials.
+   - name: Mehmet Efe
+   - surname: Akca
    - username: mmtf1
    - email: mmtf@gmail.com
    - password: password (FAIL: passwords have at least 8 characters, one lowercase letter, one uppercase letter, and one digit)
-   - name: Mehmet Efe
-   - surname: Akca
    - country: Turkiye
    - Experience Level: "Beginner"
  - Sign up with correct credentials.
+   - name: Mehmet Efe
+   - surname: Akca
    - username: mmtf1
    - email: mmtf@gmail.com
    - password: Password1 
-   - name: Mehmet Efe
-   - surname: Akca
    - country: Turkiye
    - Experience Level: "Beginner"
  - Sign in to the newly created account.
