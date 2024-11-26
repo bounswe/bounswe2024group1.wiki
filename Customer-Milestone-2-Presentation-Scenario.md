@@ -29,7 +29,6 @@
 ## Tag Page ##
  - Mention different Tag types
  - Showcase the listed Questions under the Tag. Notice how the "Easy" Questions are highlighted for the Beginner user.
-   - Filter the results: "Medium"
  - Add a Question. 
    - title: "Recursion in Hello World"
    - description: "I have no idea what's going on"
