@@ -22,16 +22,6 @@
    - Add: "Hello World!"
 
 ## Search Page ##
- - Search for Profiles: "nazire"
- - Move to the Profile page of "nazire_33"
-
-## Profile Page (Others)## 
- - Mention the Reputation Points, Follower count, Following count, Question count, and Answer count.
- - Follow the User.
- - Unfollow the User.
- - Navigate to the Search Page
-
-## Search Page ##
  - Mention the Search types, and we will cover them all.
  - Search for Tags: "Recur"
  - Move to the Tag Page of "Recursion"
@@ -54,13 +44,9 @@ def hello():
 hello()
 ```
  - Mention we will see another question page in a minute.
- - Navigate to Search Page.
- 
-## Search Page ## 
- - Search for Questions: "Recursion"
-   - Mention that we can see the newly created question in the results.
-   - Filter the results: "Medium"
- - Move to the Question Page of "Recursion in Python".
+ - Navigate back to the Tag Page of "Python".
+ - Show the newly created question.
+ - Navigate to another question.
 
 ## Question Page ##
  - Upvote the Question.
@@ -69,4 +55,11 @@ hello()
  - Downwote an Answer.
  - Add an Answer to the Question.
    - text: "reboot computer."
+ - Navigate to the author's Profile Page
+
+## Profile Page (Others)## 
+ - Mention the Reputation Points, Follower count, Following count, Question count, and Answer count.
+ - Follow the User.
+ - Unfollow the User.
+ - Navigate to the Search Page
 
