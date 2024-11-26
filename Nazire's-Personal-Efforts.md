@@ -1,7 +1,31 @@
+## Week 8: (19 - 25 November)
+
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| [Fix Use Case Diagrams](https://github.com/bounswe/bounswe2024group1/issues/520) | Documentation| 1 hour         | 1 hour     |
+| [Create Customer Milestone 2 Presentation Scenario](https://github.com/bounswe/bounswe2024group1/issues/515) | Documentation| 1 hour         | 1 hour     |
+| [Implement Question Creation Page](https://github.com/bounswe/bounswe2024group1/issues/502) | Frontend| 4 hours         | 2 days :(   |
+
+## Week 7: (12 - 18 November)
+
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| [Update Requirements](https://github.com/bounswe/bounswe2024group1/issues/494) | Documentation| 1 hour         | 30 mins |
+| [Create User Story](https://github.com/bounswe/bounswe2024group1/issues/493) | Documentation| 1 hour         | 1 hour |
+
+## Week 6: (5 - 11 November)
+
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| [Update Colors to Meet Contrast Requirements of WCAG](https://github.com/bounswe/bounswe2024group1/issues/476) | Design| 1 hours     | 2 hours     |
+
 ## Week 5: (29 October - 4 November)
 
 | Task       | Type     | Estimated Time | Time Taken |
 |------------|----------|----------------|------------|
+| [Create Queries for Software Library](https://github.com/bounswe/bounswe2024group1/issues/461) | Backend| 1 hour         | 30 mins |
+| [Create Queries for Computer Science Term](https://github.com/bounswe/bounswe2024group1/issues/460) | Backend| 1 hour         | 30 mins |
+| [Update Requirements](https://github.com/bounswe/bounswe2024group1/issues/452) | Documentation| 30 mins | 20 mins |
 | [Create SPARQL Queries](https://github.com/bounswe/bounswe2024group1/issues/444) | Backend| 2 hours         | 3 hours     |
 
 ## Week 4: (22 - 28 October)
