@@ -29,7 +29,6 @@
 ## Tag Page ##
  - Mention different Tag types
  - Showcase the listed Questions under the Tag. Notice how the "Easy" Questions are highlighted for the Beginner user.
- - Showcase the different tabs for "Recent" and "Top Rated" Questions. Stay on the "Recent" tab.
    - Filter the results: "Medium"
  - Add a Question. 
    - title: "Recursion in Hello World"
@@ -46,20 +45,35 @@ hello()
  - Mention we will see another question page in a minute.
  - Navigate back to the Tag Page of "Python".
  - Show the newly created question.
- - Navigate to another question.
+ - Navigate to another question: "Factorial Calculator".
 
 ## Question Page ##
  - Upvote the Question.
  - Showcase the Answers listed under the Question.
  - Upvote an Answer.
  - Downwote an Answer.
- - Add an Answer to the Question.
-   - text: "reboot computer."
+ - Add an Answer to the Question:
+```python
+def factorial(n):
+    def helper(n, acc):
+        if n == 0: 
+            return acc
+        return helper(n - 1, acc * n)  # Recursive case with accumulator
+    if n < 0:
+        return "Factorial is not defined for negative numbers"
+    return helper(n, 1)
+number = 5
+print(f"The factorial of {number} is {factorial(number)}")
+```
  - Navigate to the author's Profile Page
 
 ## Profile Page (Others)## 
  - Mention the Reputation Points, Follower count, Following count, Question count, and Answer count.
  - Follow the User.
  - Unfollow the User.
- - Navigate to the Search Page
+
+## Log Out & Log In##
+ - Log out from the current account.
+ - Log in to the account "emreozdemir".
+
 
