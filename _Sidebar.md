@@ -27,6 +27,7 @@
 * [Data Population Strategy](https://github.com/bounswe/bounswe2024group1/wiki/Data-Population-Strategy)
 * [Customer Feedback for Demo](https://github.com/bounswe/bounswe2024group1/wiki/Customer-Feedback-for-Milestone%E2%80%902-Demo)
 * [Standard Implementation Documentation](https://github.com/bounswe/bounswe2024group1/wiki/WCAG-2.2-Implementation-Documentation)
+* [Testing Documentation](https://github.com/bounswe/bounswe2024group1/wiki/Testing-Documentation)
 
 
 ### Milestone 1 🎯
