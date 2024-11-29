@@ -763,6 +763,35 @@ Authorization: Bearer <token>
 5. **Implement Code Execution Service**
    - Created a backend service for executing user-provided code in a safe and controlled environment, enabling dynamic runtime support.  
    - **Pull Request**: [#443](#443)
+**Implemented API: `POST /execute-code`**  
+  - **Description**: This API allows users to execute submitted code snippets in a secure sandbox environment, supporting multiple programming languages. It ensures the safe execution of code while providing detailed output and execution time.  
+  - **Example Call**:  
+    ```http
+    POST /execute-code
+    Authorization: Bearer <token>
+    Content-Type: application/json
+    ```  
+    **Request Body**:  
+    ```json
+    {
+      "code": "print(sorted([5, 1, 9, 3, 5, 6, 4, 3, 5, 2]))",
+      "language": "python",
+      "input": ""
+    }
+    ```  
+    **Response**:  
+    ```json
+    {
+      "status": 200,
+      "data": {
+        "status": "success",
+        "output": "[1, 1, 2, 3, 3, 4, 5, 5, 5, 6, 9]\n",
+        "executionTime": 15
+      }
+    }
+    ```  
+  - **Use Case**: This API is a cornerstone for enabling coding-related features within the application.
+
 
 #### Mobile Contributions
 
