@@ -170,21 +170,6 @@ Consistency fosters familiarity and reduces the learning curve for users transit
   If applicable, include screenshots of tools like Project Libre or GitHub Projects.
 
 
---- 
-
-## Evaluation
-
-### Customer Feedback and Reflections
-- Summarize customer feedback.
-- Reflect on the status of deliverables and their impact on the project plan.
-
-### Status of the Deliverables and their Impacts
--Evaluation of the status of deliverables and their impact on your project plan (reflection)
-
-### Tools and Processes
-- Evaluate tools and processes used for project management.
-
----
 
 ## Individual Contributions
 ### Mehmet Efe Akca
