@@ -23,7 +23,7 @@ The documentation and DevOps teams also updated requirements specification, crea
 - Lessons learned -->
 Based on our customer feedback and team discussions, we plan to make the following changes in our next development phase:
 
-- We plan to implement the recommendation system for feed 
+- We plan to implement the recommendation system for feed
 - We plan to revise the post management system (questions & answers) to include discussions across different programming languages, computational elements for programming language enthusiasts to enjoy the application.
 
 These changes will be prioritized based on technical dependencies and team capacity, with implementation beginning in the next sprint cycle.
@@ -38,16 +38,16 @@ These changes will be prioritized based on technical dependencies and team capac
 During the customer demo, we received valuable feedback and questions about various aspects of our system:
 
 1. **Difficult Level of Questions**
-   - Question: How can user know the difficulty level of his/her question while creating it?  
+   - Question: How can user know the difficulty level of his/her question while creating it?
    - Clarification: For now, we expect from user to decide. For future improvements we may consider to determine the difficulty level based on answers.
 
 2. **Executable Code Snippets**
-   - Question: How can user know that she needs to write `language-exec` for executable code snippets while creating a question?  
-   - Response: It is displayed as the placeholder text in the question creation form's content field.  
+   - Question: How can user know that she needs to write `language-exec` for executable code snippets while creating a question?
+   - Response: It is displayed as the placeholder text in the question creation form's content field.
 It can be seen, and the content will be written according to it.
 
 3. **Programming Languages Enthusiasts Experience**
-   - Question: What improvements can be made for programming language enthusiasts to enjoy the application more?  
+   - Question: What improvements can be made for programming language enthusiasts to enjoy the application more?
    - This sparked an important discussion about the post management
    - Customer suggested allowing discussions across different programming language aspects like comparisons between elements, historical facts
    - Need to establish clear guidelines for discussion posts
@@ -123,7 +123,7 @@ The deployment can be accessed [here](https://programming-languages-forum-ahwzj.
 #### Software Design Diagrams
 - [Software Design Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Software-Design-Diagrams)
 
-### UX Design Decisions 
+### UX Design Decisions
 1. Copy Code Button in Code Snippets:\
 Programmers frequently reuse code snippets, and this feature reduces the effort needed to copy them. So, we introduced a "Copy Code" button for all code snippets, allowing users to easily copy the code without manual selection. We first implemented it for the web platform and then adapted it for the mobile app to maintain consistency.
 
@@ -140,7 +140,7 @@ Consistency fosters familiarity and reduces the learning curve for users transit
 
 
 ### Standards Utilized
-- **Standard Description**  
+- **Standard Description**
   Outline the standards used with examples.
 
 ### API Documentation
@@ -149,10 +149,10 @@ Consistency fosters familiarity and reduces the learning curve for users transit
 
 ## Testing
 
-- **General Test Plan**  
+- **General Test Plan**
   Please refer to our [Software Quality Standards](https://github.com/bounswe/bounswe2024group1/wiki/Software-Quality-Standards) for the details.
-  
-- **Generated Test Reports**  
+
+- **Generated Test Reports**
 
   - Back-end
   - [Front-end](https://github.com/bounswe/bounswe2024group1/wiki/Frontend-Test-Report-&-Coverage)
@@ -166,14 +166,13 @@ Consistency fosters familiarity and reduces the learning curve for users transit
 - Describe any changes made to improve the process and their impacts.
 
 ### Project Plan
-- Link to a detailed project plan in your repository or wiki.  
+- Link to a detailed project plan in your repository or wiki.
   If applicable, include screenshots of tools like Project Libre or GitHub Projects.
 
 
 
 ## Individual Contributions
 ### Mehmet Efe Akca
-### Member: Mehmet Efe Akça (mmtftr)
 
 #### Responsibilities
 - Mobile team lead and developer
@@ -293,22 +292,22 @@ Reviewed:
 - Provided technical guidance to team members on mobile development
 
 ### Nazire Ata
-- **Responsibilities**  
+- **Responsibilities**
   My main responsibility was in the front-end team but I managed to help the back-end team by writing some SPARQL queries. I was also leading the design diagrams part.
 
-- **Main Contributions**  
+- **Main Contributions**
   In the front-end part, I implemented the question creation logic. Unfortunately, I had a lot of problems with Docker throughout the month so I could not have much progress in the coding part. I finally found a way around the problem but lost a lot of time doing so. So, although my contributions to the front-end may look less than what they should be, I allocated a lot of time for reasons that were not in my control.
   For the documentation, I fixed every design diagram based on the feedback from Milestone 1, created [User Stories] to show how our UX design choices improved our domain-specific features, and updated our requirements almost every week to have our newly made decisions properly documented.
   I also helped the backend team by writing some SPARQL queries.
 
-- **API Contributions**  
+- **API Contributions**
   - Endpoint: > POST /api/v1/questions
   - Purpose: To create a new question with associated metadata like tags and difficulty level.
   - Usage: This endpoint is used when a registered user fills out the "Create Question" form on the platform. The form captures the question's title, content, tags, and difficulty level. Upon submission:
 The input is validated using a schema.
 A POST request is made to the backend with the collected data.
 On success, the user is redirected to the newly created question page.
-  - Implementation: 
+  - Implementation:
 ```
 import { useCreateQuestion, useSearchTags } from "@/services/api/programmingForumComponents";
 
@@ -335,7 +334,7 @@ const handleSubmit = async (values) => {
 ```
 
     - Request:
-``` 
+```
 POST /api/v1/questions
 Authorization: Bearer <token>
 Content-Type: application/json
@@ -368,7 +367,7 @@ Content-Type: application/json
 
 
 
-- **Code-Related Significant Issues**  
+- **Code-Related Significant Issues**
   - Issues that resolved
 	* [[Backend] Create SPARQL Queries #444](https://github.com/bounswe/bounswe2024group1/issues/444)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/445)
    	* [[Frontend] Implement Question Creation Page #502](https://github.com/bounswe/bounswe2024group1/issues/502) [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/553)
@@ -381,7 +380,7 @@ Content-Type: application/json
 	* [[Frontend] Add tabbability features #481](https://github.com/bounswe/bounswe2024group1/issues/481)
 
 
-- **Management-Related Significant Issues**  
+- **Management-Related Significant Issues**
 	* [Update Wiki Home Page #575](https://github.com/bounswe/bounswe2024group1/issues/575)
 	* [Fix Use Case Diagrams #520](https://github.com/bounswe/bounswe2024group1/issues/520)
 	* [Fix Sequence Diagrams #519](https://github.com/bounswe/bounswe2024group1/issues/519)
@@ -390,7 +389,7 @@ Content-Type: application/json
 	* [Create User Story #493](https://github.com/bounswe/bounswe2024group1/issues/493)
 
 
-- **Pull Requests**  
+- **Pull Requests**
    - [ **All merged PR links** ](https://github.com/bounswe/bounswe2024group1/pulls?q=is%3Apr+is%3Aclosed+assignee%3ANazireAta+milestone%3A%22451+-+Customer+Milestone+2+--+MVP+Milestone%22)
   - [:link: Added Question Creation Page Structure](https://github.com/bounswe/bounswe2024group1/pull/553)
   - [:link: Create Queries for Software Library and Computer Science Term](https://github.com/bounswe/bounswe2024group1/pull/463)
@@ -398,20 +397,20 @@ Content-Type: application/json
 
 
 ### Çağatay Çolak
-- **Responsibilities**  
+- **Responsibilities**
 <!-- Describe main responsibilities within the team -->
 In the second milestone, I have contributed to the backend development by implementing endpoints and ensuring their functionality with unit tests.
 
-- **Main Contributions**  
+- **Main Contributions**
 <!-- Overview of contributions to the project -->
 My contributions to the project's second milestone include writing endpoints for the backend, documenting research and user stories.
 
 
-- **API Contributions**  
+- **API Contributions**
   - Endpoint: > GET /api/v1/users/search
   - Purpose: This endpoint is utilized in the user search functionality of the platform, enabling users to find other members based on partial matches for names or usernames.
 
-  - Implementation: 
+  - Implementation:
 ```
 public interface UserRepository extends JpaRepository<User, Long> {
      Optional<User> findByUsernameOrEmail(String usernameOrEmail, String usernameOrEmail1);
@@ -424,7 +423,7 @@ public interface UserRepository extends JpaRepository<User, Long> {
 ```
 
     - Request:
-``` 
+```
 GET /api/v1/search/users?q=test
 Authorization: Bearer <token>
 
@@ -454,7 +453,7 @@ Authorization: Bearer <token>
 
 ```
 
-- **Code-Related Significant Issues**  
+- **Code-Related Significant Issues**
 * Implement DELETE questions/{questionId}/deleteUpvote [#469](https://github.com/bounswe/bounswe2024group1/issues/469)
 * Implement DELETE questions/{questionId}/deleteDownvote [#470](https://github.com/bounswe/bounswe2024group1/issues/470)
 * Implement Unit Tests for Backend [#516](https://github.com/bounswe/bounswe2024group1/issues/516)
@@ -462,12 +461,12 @@ Authorization: Bearer <token>
 * Implement Question Search endpoint [#529](https://github.com/bounswe/bounswe2024group1/issues/529)
 * Implement GET /users/{userId}/following [#537](https://github.com/bounswe/bounswe2024group1/issues/537)
 
-- **Non-code related Significant Issues**  
+- **Non-code related Significant Issues**
 * Deep Research About Web Content Accessibility Guidelines (WCAG) 2.2 [#479](https://github.com/bounswe/bounswe2024group1/issues/479)
 * Create Wiki Page About How to Enforce WCAG 2.2 in Practice with Examples [#480](https://github.com/bounswe/bounswe2024group1/issues/480)
 * Documenting User Story [#489](https://github.com/bounswe/bounswe2024group1/issues/489)
 
-- **Pull Requests**  
+- **Pull Requests**
 * [Implement Question Search Endpoint (#555)](https://github.com/bounswe/bounswe2024group1/pull/555)
 * [Implement User Get Followings Endpoint (#554)](https://github.com/bounswe/bounswe2024group1/pull/554)
 * [Implement User Search Endpoint (#552)](https://github.com/bounswe/bounswe2024group1/pull/552)
@@ -477,33 +476,33 @@ Authorization: Bearer <token>
 
 
 ### Member: Example
-- **Responsibilities**  
+- **Responsibilities**
   Provide a general description of assigned responsibilities.
 
-- **Main Contributions**  
+- **Main Contributions**
   Summarize contributions made up to Milestone 2.
 
-- **API Contributions**  
-  Document at least one complex API endpoint (development or usage).  
+- **API Contributions**
+  Document at least one complex API endpoint (development or usage).
   Include:
   - Example call and response.
   - Context or scenario in which the endpoint is used.
 
-- **Code-Related Significant Issues**  
+- **Code-Related Significant Issues**
   Outline significant issues resolved or reviewed.
 
-- **Management-Related Significant Issues**  
+- **Management-Related Significant Issues**
   Highlight issues that contributed to project management.
 
-- **Pull Requests**  
-  Summarize created, merged, or reviewed pull requests.  
+- **Pull Requests**
+  Summarize created, merged, or reviewed pull requests.
   Mention conflicts (if any) and resolution methods.
 
-- **Additional Contributions**  
+- **Additional Contributions**
   List any additional tasks performed.
 ### Enes Başer
 #### Responsibilities
-Generally dealed with backend, Wikidata Query design, database structure & security part of the web. 
+Generally dealed with backend, Wikidata Query design, database structure & security part of the web.
 
 #### Main Contributions
 Reviewed all backend related issues, pull requests and unit tests. Managed backend service flows and database design.
@@ -512,10 +511,10 @@ Reviewed all backend related issues, pull requests and unit tests. Managed backe
 - Contributed all endpoints except CodeExecution endpoint.
 - Request that added below was one of the complex request because it should insert author info, tag info and question related details.
 - Usage Scenario : A user can navigate to spesific question to look for details of that question.
-- Request chosen GET /api/v1/questions/1 
-- Sample Response :   
-	
-	
+- Request chosen GET /api/v1/questions/1
+- Sample Response :
+
+
 	     "status": 200,
 	        "message": "Question created successfully",
 	        "data": {
