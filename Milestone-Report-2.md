@@ -144,6 +144,8 @@ We have utilized WCAG 2.2 Standards. The standard and the implementation is expl
 
 ### API Documentation
 
+You can find the [API documentation](https://github.com/bounswe/bounswe2024group1/tree/main/api-docs). This is automatically generated from the OpenAPI schema. The source of truth is the [OpenAPI schema](https://github.com/bounswe/bounswe2024group1/blob/main/swagger/openapi.yml).
+
 ---
 
 ## Testing
