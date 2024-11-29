@@ -728,6 +728,59 @@ Authorization: Bearer <token>
 - In the scope of testing strategy of frontend development team, I have written unit/integration tests for all components I have implemented in frontend which can be found under my PR links.
 
 
+### Atakan Yaşar
+
+- **Responsibilities**  
+  As a backend and mobile developer, I was responsible for designing, implementing, and maintaining key features across the backend and mobile platforms. My primary focus was to enhance user interaction mechanisms, optimize backend services, and create intuitive mobile interfaces. I also actively participated in collaborative lab tasks and milestone objectives.
+
+- **Main Contributions**  
+  I contributed extensively to both backend and mobile functionalities, including implementing voting mechanisms for questions and answers, enabling users to follow/unfollow tags, and designing mobile-friendly content creation screens. Additionally, I developed APIs to support core features like code execution and dynamic UI updates.
+
+- **Code-Related Significant Issues**  
+  1. **Issue**: Resolving the inconsistency in response structures for voted status in questions and answers.  
+     **Resolution**: Unified the response format across all relevant APIs, ensuring seamless frontend integration.  
+  2. **Issue**: Safe execution of user-submitted code in the backend.  
+     **Resolution**: Developed a secure sandbox environment for running user-provided code, preventing system vulnerabilities.
+
+#### Backend Contributions
+
+1. **Rearrange Question & Answer Related Responses to Show Voted Status**
+   - Enhanced the backend API to include the user's voting status on questions and answers, improving the UI/UX of the application.  
+   - **Pull Request**: [#567](#567)
+
+2. **Add selfVoted for Questions and Answers**
+   - Implemented a feature to indicate whether a user has voted on specific questions and answers, enabling dynamic UI updates.  
+   - **Pull Request**: [#566](#566)
+
+3. **Implement POST/DELETE Tag Follow Endpoint**
+   - Built endpoints allowing users to follow and unfollow tags, increasing personalization and engagement capabilities.  
+   - **Pull Request**: [#566](#566)
+
+4. **Implement POST answers/{answerId}/upvote and answers/{answerId}/downvote**
+   - Designed and implemented APIs for upvoting and downvoting answers, ensuring seamless integration with the voting mechanism.  
+   - **Pull Request**: [#509](#509)
+
+5. **Implement Code Execution Service**
+   - Created a backend service for executing user-provided code in a safe and controlled environment, enabling dynamic runtime support.  
+   - **Pull Request**: [#443](#443)
+
+#### Mobile Contributions
+
+1. **Create Answer Page**
+   - Developed the mobile answer creation page with a clean and intuitive UI, enhancing the content contribution experience.  
+   - **Pull Request**: [#569](#569)
+
+2. **Implement Question Creation Screen**
+   - Designed and implemented a mobile-friendly question creation interface, ensuring a streamlined user workflow.  
+   - **Pull Request**: [#518](#518)
+
+3. **Highlight Beginner Questions**
+   - Added visual indicators for beginner questions in the mobile UI, making the application more user-friendly for new users.  
+   - **Pull Request**: [#487](#487)
+
+4. **Implement Answer Creation Screen**
+   - Built the mobile screen for creating answers, integrating with backend APIs to deliver a seamless user experience.  
+   - **Pull Request**: [#506](#506)
 
 
 ### Member: Example
