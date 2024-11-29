@@ -9,16 +9,16 @@
   | Feature 3   | Completed     | Mention testing and deployment  |
 
 ### UX Design Decisions 
-1. Copy Code Button in Code Snippets
+1. Copy Code Button in Code Snippets:\
 Programmers frequently reuse code snippets, and this feature reduces the effort needed to copy them. So, we introduced a "Copy Code" button for all code snippets, allowing users to easily copy the code without manual selection. We first implemented it for the web platform and then adapted it for the mobile app to maintain consistency.
 
-2. Highlight Low-Level Questions for Beginner Users
+2. Highlight Low-Level Questions for Beginner Users:\
   Beginner users benefit from easier access to relevant content, enhancing their learning experience. Our solution was to highlight three low-level questions (marked as "Easy") on the tag pages for users with a "Beginner" experience level. We developed this feature for the web platform and mirrored it on the mobile app. Also, updated the documentation to reflect this feature.
 
-3. UX-Driven Keyboard Shortcuts
+3. UX-Driven Keyboard Shortcuts:\
    This feature improves efficiency for power users by streamlining frequent actions. We added keyboard shortcuts for common actions like navigating tags, posting questions, and copying code snippets. To achieve this, we developed shortcuts and ensured their accessibility within the web platform.
 
-4. UX Parity Between Web and Mobile Platforms
+4. UX Parity Between Web and Mobile Platforms:\
 Consistency fosters familiarity and reduces the learning curve for users transitioning between devices. So, we ensured UI/UX consistency between the web and mobile platforms. We focused on matching aesthetics and functionality across both platforms.
 
 
