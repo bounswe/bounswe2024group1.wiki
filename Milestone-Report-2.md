@@ -162,7 +162,26 @@ We have utilized WCAG 2.2 Standards. The standard and the implementation is expl
 ## Planning and Team Process
 
 ### Changes Since Milestone 1
-- Describe any changes made to improve the process and their impacts.
+We've implemented some of the changes that we were aiming for:
+  - shifted our attention to planning to give more headroom to each other when working on issues.
+  - improved our CI to include Accessibility tests.
+  - regular code reviews were conducted, pair programming was done over Discord to speed things up.
+
+We failed in some of our planned interventions as well:
+- Our development workflow still needs to be improved.
+  - Due to the new Docker Compose Watch feature, we had some issues on some members' machines with code not reloading correctly inside Docker.
+  - Due to the setup being reliant on this feature, some members lost a lot of time which slowed our progress.
+  - We had some issues with the deployment pipeline because our CI did not include some checks that the CD did.
+
+#### Future Changes
+These failures helped shift our focus. Overall, they brought us to the following steps in terms of DevOps:
+- Simplify the development workflow to use Docker mounts instead of Docker Compose Watch.
+- Improve the deployment pipeline to include all the necessary checks. (in this case `yarn tsc` needs to be added)
+- Design fallback plans for development workflow issues and properly document them.
+
+### Road to Completion
+
+Our plan to complete the project is to finish the remaining deliverables outlined in our requirements and to implement the feedback given by the customer.
 
 ### Project Plan
 - [Project Plan](https://github.com/bounswe/bounswe2024group1/wiki/Project-Plan)
