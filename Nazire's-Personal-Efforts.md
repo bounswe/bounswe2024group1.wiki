@@ -1,3 +1,12 @@
+## Week 9: (26 November - 2 December)
+
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| [Fix Sequence Diagrams](https://github.com/bounswe/bounswe2024group1/issues/519) | Documentation| 30 minutes | 1 hour     |
+| [Update Wiki Home Page](https://github.com/bounswe/bounswe2024group1/issues/575) | Documentation| 30 minutes          | 20 minutes |
+| [Document UX Design Decisions](https://github.com/bounswe/bounswe2024group1/issues/515) | Documentation| 1 hour         | 1 hour     |
+
+
 ## Week 8: (19 - 25 November)
 
 | Task       | Type     | Estimated Time | Time Taken |
