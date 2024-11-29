@@ -595,6 +595,121 @@ My main contributions in the second milestone are improving the accesibilty thro
 - **Additional Contributions**
 * Created the MongoDB Atlas database for question embeddings.
 
+### Aslı Gök 
+- **Responsibilities**  
+
+For the software development aspect of the project, I was a member of frontend team, I was responsible for implementing Tag Creation Page, Tags page which is a page displays all the tags within the system and Feed Page, writing tests for these pages. In the documentation part, I was responsible for creating new mockups for new domain-specific features, documenting the customer feedback during the demo presentations and some of the meeting notes/lab reports during the lab hours.
+
+- **Main Contributions** 
+
+After the first milestone, I have created 3 new mockups for the new domain-specific features according to the customer feedback and team discussion held during the feedback meeting. These are:
+- 1. Tags page that shows all tags, 
+- 2. Computational Term Tag Page,
+- 3. Exercism suggestions within the Tag pages
+
+I have implemented Tags, Tag Creation, Feed pages in the frontend with their tests. 
+ 
+- **API Contributions**  
+  Since I was in the frontend team, I haven't implemented any API end-points. 
+  I will document one API end-point that I have used, as an example :
+
+  Endpoint: > POST api/v1/tags
+
+  Purpose : Create a new tag with its name and description. It allows user-defined tags within the application.
+
+  Usage : I have called this end-point in the Tag Creation Form. Tag creation form expects name and description from the user, then this POST request is sent to backend. If this process is successfully completed, the user is redirected to the newly created Tag page.
+  
+ Implementation: 
+
+```react
+import { useCreateTag } from "@/services/api/programmingForumComponents";
+
+export function CreateTagForm({ onCreateSuccess }: CreateTagFormProps) {
+  const [name, setName] = useState("");
+  const [description, setDescription] = useState("");
+
+  const { mutateAsync: createTag, isPending } = useCreateTag();
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!name.trim() || !description.trim()) return;
+
+    try {
+      await createTag({
+        body: { name, description },
+      });
+      setName("");
+      setDescription("");
+      if (onCreateSuccess) onCreateSuccess();
+      // Optionally refresh the tag list or show a success message
+    } catch (error) {
+      console.error("Failed to create tag:", error);
+    }
+  };
+ ```
+
+- Request:
+
+POST /api/v1/tags
+Authorization: Bearer <token>
+
+```json
+{
+  "name": "Asl",
+  "description": "A new object-oriented programming language"
+}
+````
+
+- Response: Success(201):
+
+```json
+  {
+  "id": "asl",
+  "name": "Asl",
+  "description": "A new object-oriented programming language"
+  }
+```
+
+- Response: Error (201):
+
+```json
+{
+  "error": "Authentication required."
+}
+```
+
+- **Code-Related Significant Issues**  
+  - Resolved issues:
+  - [Add Alt-Text in the Tag Page #477](https://github.com/bounswe/bounswe2024group1/issues/477), [Merged PR 🔗](https://github.com/bounswe/bounswe2024group1/pull/475)
+  - [[Frontend] Add Copy-Code Button to Code Snippets #488](https://github.com/bounswe/bounswe2024group1/issues/488), [Merged PR 🔗](https://github.com/bounswe/bounswe2024group1/pull/498)
+  - [[Frontend] Implement Tag Creation Page #504](https://github.com/bounswe/bounswe2024group1/issues/504), [Merged PR 🔗](https://github.com/bounswe/bounswe2024group1/pull/568)
+  - [[Frontend] Write Integration Test for Tag Page #512](https://github.com/bounswe/bounswe2024group1/issues/512), [Merged PR 🔗](https://github.com/bounswe/bounswe2024group1/pull/513)
+  - [[Frontend] Implement Home Page #571](https://github.com/bounswe/bounswe2024group1/issues/571), [Merged PR 🔗](https://github.com/bounswe/bounswe2024group1/pull/568)
+
+- **Management-Related Significant Issues**  
+  - Resolved issues:
+  - [Create New Mockups #453](https://github.com/bounswe/bounswe2024group1/issues/453)
+  - [Add Meeting Note-6 #490](https://github.com/bounswe/bounswe2024group1/issues/490)
+  - [Document Customer Feedback for Milestone-2 Demo #576](https://github.com/bounswe/bounswe2024group1/issues/576)
+  - [Document Project Status and Deliverables List #579](https://github.com/bounswe/bounswe2024group1/issues/579)
+
+  - Reviewed issues:
+  - [Create Customer Milestone 2 Presentation Scenario #515](https://github.com/bounswe/bounswe2024group1/issues/515)
+  - [Fix Use Case Diagrams #520](https://github.com/bounswe/bounswe2024group1/issues/520)
+  - [Document WCAG 2.2 Standard Implementation Documentation #580](https://github.com/bounswe/bounswe2024group1/issues/580)
+  - [Document Test Plan #581](https://github.com/bounswe/bounswe2024group1/issues/581)
+
+- **Pull Requests**  
+  - [Lab 5 : PR #475](https://github.com/bounswe/bounswe2024group1/pull/475)
+  - [[Lab] Lab 6 PR 3498](https://github.com/bounswe/bounswe2024group1/pull/498)
+  - [[Lab] Lab 7 PR #513](https://github.com/bounswe/bounswe2024group1/pull/513)
+  - [[FE] Implement Tag Create #568](https://github.com/bounswe/bounswe2024group1/pull/568)
+  - [[FE] Implement Feed Page #572](https://github.com/bounswe/bounswe2024group1/pull/572)
+  
+- **Additional Contributions**  
+- In the scope of testing strategy of frontend development team, I have written unit/integration tests for all components I have implemented in frontend which can be found under my PR links.
+
+
 
 
 ### Member: Example
