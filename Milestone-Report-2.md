@@ -166,9 +166,7 @@ Consistency fosters familiarity and reduces the learning curve for users transit
 - Describe any changes made to improve the process and their impacts.
 
 ### Project Plan
-- Link to a detailed project plan in your repository or wiki.
-  If applicable, include screenshots of tools like Project Libre or GitHub Projects.
-
+- [Project Plan](https://github.com/bounswe/bounswe2024group1/wiki/Project-Plan)
 
 
 ## Individual Contributions
