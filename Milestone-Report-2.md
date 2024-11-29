@@ -153,7 +153,7 @@ We have utilized WCAG 2.2 Standards. The standard and the implementation is expl
 
 - **Generated Test Reports**
 
-  - Backend
+  - [Backend](https://github.com/bounswe/bounswe2024group1/wiki/Backend-Test-&-Coverage)
   - [Frontend](https://github.com/bounswe/bounswe2024group1/wiki/Frontend-Test-Report-&-Coverage)
   - Mobile -- N/A
 
