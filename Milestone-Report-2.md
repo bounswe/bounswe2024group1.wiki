@@ -71,8 +71,6 @@ These improvements will be prioritized and discussed in detail during the next t
 
 ## List and Status of Deliverables
 
-### 1.2 List the status of deliverables
-
 | Deliverable | Status |
 | -------- | ------- |
 | [Github Repository](https://github.com/bounswe/bounswe2024group1/releases/tag/customer-milestone-2) | Completed ✔️|
