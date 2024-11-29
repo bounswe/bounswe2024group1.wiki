@@ -140,8 +140,7 @@ Consistency fosters familiarity and reduces the learning curve for users transit
 
 
 ### Standards Utilized
-- **Standard Description**
-  Outline the standards used with examples.
+We have utilized WCAG 2.2 Standards. The standard and the implementation is explained in detail in [Standard Implementation Documentation](https://github.com/bounswe/bounswe2024group1/wiki/WCAG-2.2-Implementation-Documentation)
 
 ### API Documentation
 
@@ -150,12 +149,12 @@ Consistency fosters familiarity and reduces the learning curve for users transit
 ## Testing
 
 - **General Test Plan**
-  Please refer to our [Software Quality Standards](https://github.com/bounswe/bounswe2024group1/wiki/Software-Quality-Standards) for the details.
+  Testing plan is explained in detail in [Testing Documentation](https://github.com/bounswe/bounswe2024group1/wiki/Testing-Documentation)). Please refer to our [Software Quality Standards](https://github.com/bounswe/bounswe2024group1/wiki/Software-Quality-Standards) for the details.
 
 - **Generated Test Reports**
 
-  - Back-end
-  - [Front-end](https://github.com/bounswe/bounswe2024group1/wiki/Frontend-Test-Report-&-Coverage)
+  - Backend
+  - [Frontend](https://github.com/bounswe/bounswe2024group1/wiki/Frontend-Test-Report-&-Coverage)
   - Mobile -- N/A
 
 ---
