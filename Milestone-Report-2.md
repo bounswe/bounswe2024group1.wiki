@@ -396,4 +396,98 @@ Authorization: Bearer <token>
 
 - **Additional Contributions**  
   List any additional tasks performed.
+### Enes Başer
+#### Responsibilities
+Generally dealed with backend, Wikidata Query design, database structure & security part of the web. 
+
+#### Main Contributions
+Reviewed all backend related issues, pull requests and unit tests. Managed backend service flows and database design.
+
+### API Contributions
+- Contributed all endpoints except CodeExecution endpoint.
+- Request that added below was one of the complex request because it should insert author info, tag info and question related details.
+- Usage Scenario : A user can navigate to spesific question to look for details of that question.
+- Request chosen GET /api/v1/questions/1 
+- Sample Response :   
+	
+	
+	     "status": 200,
+	        "message": "Question created successfully",
+	        "data": {
+	            "id": 1,
+	            "title": "Java Serializer",
+	            "content": "What is this explain me please ? ",
+	            "likeCount": 1,
+	            "dislikeCount": 0,
+	            "commentCount": 0,
+	            "selfQuestion": true,
+	            "createdAt": "2024-11-23 11:32:29",
+	            "tags": [
+	                {
+	                    "id": 63,
+	                    "name": "Modula-3"
+	                },
+	                {
+	                    "id": 107,
+	                    "name": "Simul"
+	                },
+	                {
+	                    "id": 339,
+	                    "name": "Open MPI"
+	                }
+	            ],
+	            "updatedAt": "2024-11-23 11:32:29",
+	            "author": {
+	                "id": 1,
+	                "username": "enes",
+	                "reputationPoints": 0,
+	                "profilePicture": null,
+	                "name": "atakan atli"
+	            },
+	            "rating": 0,
+	            "answerCount": 0,
+	            "bookmarked": false
+	        },
+	        "error": null
+	    }
+	    `
+
+#### Code-related significant issues
+- Issues that resolved
+	* [Create Question Entity](https://github.com/bounswe/bounswe2024group1/issues/436)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/441)
+	* [Create Tag Entity](https://github.com/bounswe/bounswe2024group1/issues/437)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/440)
+	* [Create Answer Entity ](https://github.com/bounswe/bounswe2024group1/issues/438)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/442)
+	* [Implement POST questions/{questionId}/upvote](https://github.com/bounswe/bounswe2024group1/issues/448)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/450)
+	* [Implement POST questions/{questionId}/downvote](https://github.com/bounswe/bounswe2024group1/issues/449)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/451)
+	* [Implement Wikidata Service](https://github.com/bounswe/bounswe2024group1/issues/455)[:link: PR](https://github.com/bounswe/bounswe2024group1/pull/458)
+	* [POST /questions Implementation](https://github.com/bounswe/bounswe2024group1/issues/456)[:link: PR](https://github.com/bounswe/bounswe2024group1/pull/464)
+	* [Implement GET tags/{tagId} endpoint](https://github.com/bounswe/bounswe2024group1/issues/457)[:link: PR](https://github.com/bounswe/bounswe2024group1/pull/459)
+	* [Implement POST /questions/{questionId}/bookmark](https://github.com/bounswe/bounswe2024group1/issues/465)[:link: PR](https://github.com/bounswe/bounswe2024group1/issues/465)
+	* [Implement POST /tags Create a new tag](https://github.com/bounswe/bounswe2024group1/issues/467)[:link: PR](https://github.com/bounswe/bounswe2024group1/pull/468)
+	* [[Backend] Add Experience Field for User Entity](https://github.com/bounswe/bounswe2024group1/issues/485)[:link: PR](https://github.com/bounswe/bounswe2024group1/pull/498)
+	* [ [Backend] Implement Get Question with Spesific Tag](https://github.com/bounswe/bounswe2024group1/issues/491)[:link: PR](https://github.com/bounswe/bounswe2024group1/pull/498)
+	* [Implement Unit Tests for Backend](https://github.com/bounswe/bounswe2024group1/issues/516)[:link: PR](https://github.com/bounswe/bounswe2024group1/pull/498)
+	* [Backend - Implement Tag Search endpoint](https://github.com/bounswe/bounswe2024group1/issues/523)[:link: PR](https://github.com/bounswe/bounswe2024group1/pull/530)
+	* [Backend Implement POST answer endpoint](https://github.com/bounswe/bounswe2024group1/issues/524)[:link: PR](https://github.com/bounswe/bounswe2024group1/pull/531)
+	* [Backend Implement Get Question Endpoint](https://github.com/bounswe/bounswe2024group1/issues/526)[:link: PR](https://github.com/bounswe/bounswe2024group1/pull/534)
+	* [Implement Delete an Answer Endpoint](https://github.com/bounswe/bounswe2024group1/issues/532)[:link: PR](https://github.com/bounswe/bounswe2024group1/pull/535)
+	* [Backend Implement PUT Update an answer Endpoint](https://github.com/bounswe/bounswe2024group1/issues/533)[:link: PR](https://github.com/bounswe/bounswe2024group1/pull/536)
+	* [Backend Implement Delete a Question Endpoint](https://github.com/bounswe/bounswe2024group1/issues/538)[:link: PR](https://github.com/bounswe/bounswe2024group1/pull/542)
+	* [Backend Implement Update a question Endpoint](https://github.com/bounswe/bounswe2024group1/issues/539)[:link: PR](https://github.com/bounswe/bounswe2024group1/pull/543)
+	* [Backend Implement GET answers for a question endpoint](https://github.com/bounswe/bounswe2024group1/issues/540)[:link: PR](https://github.com/bounswe/bounswe2024group1/pull/558)
+	* [Backend Fix 404 Not found api path bugfix](https://github.com/bounswe/bounswe2024group1/issues/541)[:link: PR](https://github.com/bounswe/bounswe2024group1/pull/544)
+	* [Backend Double upvote should error](https://github.com/bounswe/bounswe2024group1/issues/546)[:link: PR](https://github.com/bounswe/bounswe2024group1/pull/557)
+	* [Backend Opposite vote should update instead of error](https://github.com/bounswe/bounswe2024group1/issues/547)[:link: PR](https://github.com/bounswe/bounswe2024group1/pull/557)
+	* [Backend DELETE Question should not affect related Tag](https://github.com/bounswe/bounswe2024group1/issues/551)[:link: PR](https://github.com/bounswe/bounswe2024group1/pull/556)
+
+* [:link:Whole commit history link for development for Milestone 2](https://github.com/bounswe/bounswe2024group1/commits/develop?author=EnesBaserr&since=2024-10-25&until=2024-11-26&before=f31a0328609ef311cf7c5e142d7f65635a300b76+35)
+- Issues that reviewed
+	* [:link: All issues reviewed ]( https://github.com/bounswe/bounswe2024group1/issues?q=is%3Aissue+milestone%3A%22451+-+Customer+Milestone+2+--+MVP+Milestone%22+is%3Aclosed+label%3A%22component%3A+backend%22)
+*  [ **All merged PR links** ](https://github.com/bounswe/bounswe2024group1/pulls?q=is%3Apr+is%3Aclosed+milestone%3A%22451+-+Customer+Milestone+2+--+MVP+Milestone%22+assignee%3AEnesBaserr)
+* Also handled merge conflict arised in backend during development.
+* Organized code review session for backend.
+
+#### Non-code related significant issues
+* Reviewing feedbacks from Milestone 1 and discussed about our Milestone-2 plan.
+
 
