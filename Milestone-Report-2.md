@@ -471,33 +471,6 @@ Authorization: Bearer <token>
 * [Implement DELETE bookmark question endpoint (#474)](https://github.com/bounswe/bounswe2024group1/pull/474)
 * [Implement DELETE upvote and downvote endpoints (#471)](https://github.com/bounswe/bounswe2024group1/pull/471)
 
-
-
-### Member: Example
-- **Responsibilities**
-  Provide a general description of assigned responsibilities.
-
-- **Main Contributions**
-  Summarize contributions made up to Milestone 2.
-
-- **API Contributions**
-  Document at least one complex API endpoint (development or usage).
-  Include:
-  - Example call and response.
-  - Context or scenario in which the endpoint is used.
-
-- **Code-Related Significant Issues**
-  Outline significant issues resolved or reviewed.
-
-- **Management-Related Significant Issues**
-  Highlight issues that contributed to project management.
-
-- **Pull Requests**
-  Summarize created, merged, or reviewed pull requests.
-  Mention conflicts (if any) and resolution methods.
-
-- **Additional Contributions**
-  List any additional tasks performed.
 ### Enes Başer
 #### Responsibilities
 Generally dealed with backend, Wikidata Query design, database structure & security part of the web.
@@ -593,3 +566,59 @@ Reviewed all backend related issues, pull requests and unit tests. Managed backe
 * Reviewing feedbacks from Milestone 1 and discussed about our Milestone-2 plan.
 
 
+### Tarık Can Özden
+**Responsibilities**  
+<!-- Describe main responsibilities within the team -->
+In the second milestone, my main responsibility was the accessibility and UX improvements in the frontend and documentation.
+
+**Main Contributions**  
+<!-- Overview of contributions to the project -->
+My main contributions in the second milestone are improving the accesibilty through alt texts, highlighting easy questions for beginners in the frontend, documenting data population strategy and other necessary documentations for the documentations, and question embedding system integration for the backend. I created the MongoDB Atlas database, linked the repository with the database but was unable to complete the recommendation system because of the package version and compatibility issues, which will be completed until the last milestone.
+
+**Code-Related Significant Issues**  
+* Add alt text for profile pictures in profile page for WCAG Accessibility #478
+* Highlight low difficulty questions for Guests and Users with Beginner programming experience level #486
+* Implement personalized recomemndation (WIP) #501
+
+**Issues that reviewed**
+
+* [Frontend] Add Alt-Text in the Tag Page #477
+* [Mobile] Highlight Beginner Questions #487
+* [Documentation] Lab meeting notes #490
+
+**Non-code related Significant Issues**  
+* Data Population Strategy #517
+* Milestone 2 Report #577
+* Accessibility Standard Implementation Documentation #580
+* Test Plan Documentation #581
+
+- **Additional Contributions**
+* Created the MongoDB Atlas database for question embeddings.
+
+
+
+### Member: Example
+- **Responsibilities**
+  Provide a general description of assigned responsibilities.
+
+- **Main Contributions**
+  Summarize contributions made up to Milestone 2.
+
+- **API Contributions**
+  Document at least one complex API endpoint (development or usage).
+  Include:
+  - Example call and response.
+  - Context or scenario in which the endpoint is used.
+
+- **Code-Related Significant Issues**
+  Outline significant issues resolved or reviewed.
+
+- **Management-Related Significant Issues**
+  Highlight issues that contributed to project management.
+
+- **Pull Requests**
+  Summarize created, merged, or reviewed pull requests.
+  Mention conflicts (if any) and resolution methods.
+
+- **Additional Contributions**
+  List any additional tasks performed.
