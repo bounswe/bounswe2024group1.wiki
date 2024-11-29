@@ -593,6 +593,37 @@ In the second milestone, my main responsibility was the accessibility and UX imp
 <!-- Overview of contributions to the project -->
 My main contributions in the second milestone are improving the accesibilty through alt texts, highlighting easy questions for beginners in the frontend, documenting data population strategy and other necessary documentations for the documentations, and question embedding system integration for the backend. I created the MongoDB Atlas database, linked the repository with the database but was unable to complete the recommendation system because of the package version and compatibility issues, which will be completed until the last milestone.
 
+**API Contributions**
+
+Here is an API endpoint I used:
+
+Implementation: 
+
+```react
+export function CreateAnswerForm({ questionId }: CreateAnswerFormProps) {
+  const [content, setContent] = useState("");
+  const [isPreviewMode, setIsPreviewMode] = useState(false);
+
+  const { mutateAsync: createAnswer, isPending } = useCreateAnswer();
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!content.trim()) return;
+
+    try {
+      await createAnswer({
+        pathParams: { questionId },
+        body: { content },
+      });
+      setContent("");
+      // Optionally refresh the answers list or show success message
+    } catch (error) {
+      console.error("Failed to create answer:", error);
+    }
+  };
+ ```
+
+
 **Code-Related Significant Issues**  
 * Add alt text for profile pictures in profile page for WCAG Accessibility [#478](https://github.com/bounswe/bounswe2024group1/issues/478)
 * Highlight low difficulty questions for Guests and Users with Beginner programming experience level [#486](https://github.com/bounswe/bounswe2024group1/issues/486)
