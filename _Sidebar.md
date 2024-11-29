@@ -21,7 +21,7 @@
 * [Lab Report-7 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Lab-Report-19.11.2024)
 
 ### Milestone 2 🎯
-* [Milestone Report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Report-1)
+* [Milestone Report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Report-2)
 * [Presentation Scenario](https://github.com/bounswe/bounswe2024group1/wiki/Customer-Milestone-2-Presentation-Scenario)
 * [Software Quality Standards](https://github.com/bounswe/bounswe2024group1/wiki/Software-Quality-Standards)
 * [Data Population Strategy](https://github.com/bounswe/bounswe2024group1/wiki/Data-Population-Strategy)
