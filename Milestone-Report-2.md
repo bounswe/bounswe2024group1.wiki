@@ -21,6 +21,8 @@ Programmers frequently reuse code snippets, and this feature reduces the effort 
 4. UX Parity Between Web and Mobile Platforms:\
 Consistency fosters familiarity and reduces the learning curve for users transitioning between devices. So, we ensured UI/UX consistency between the web and mobile platforms. We focused on matching aesthetics and functionality across both platforms.
 
+* We also provided [domain-specific user stories](https://github.com/bounswe/bounswe2024group1/wiki/User-Stories) to provide how these design choices improved the experience of our users.
+
 
 ### Standards Utilized
 - **Standard Description**  
