@@ -20,6 +20,12 @@
 * [Lab Report-6 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Lab-Report-12.11.2024)
 * [Lab Report-7 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Lab-Report-19.11.2024)
 
+### Milestone 2 🎯
+* [Milestone Report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Report-1)
+* [Presentation Scenario](https://github.com/bounswe/bounswe2024group1/wiki/Customer-Milestone-2-Presentation-Scenario)
+* [Software Quality Standards](https://github.com/bounswe/bounswe2024group1/wiki/Software-Quality-Standards)
+* [Data Population Strategy](https://github.com/bounswe/bounswe2024group1/wiki/Data-Population-Strategy)
+* [Customer Feedback for Demo](https://github.com/bounswe/bounswe2024group1/wiki/Customer-Feedback-for-Milestone%E2%80%902-Demo)
 
 ### Milestone 1 🎯
 * [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements)
@@ -29,12 +35,6 @@
 * [User Stories](https://github.com/bounswe/bounswe2024group1/wiki/User-Stories)
 * [Responsibility Assigment Matrix ☑️ ](https://github.com/bounswe/bounswe2024group1/wiki/Responsibility-Assignment-Matrix)
 * [Class Diagram](class-diagram)
-
-### Milestone 2 🎯
-* [Presentation Scenario](https://github.com/bounswe/bounswe2024group1/wiki/Customer-Milestone-2-Presentation-Scenario)
-* [Software Quality Standards](https://github.com/bounswe/bounswe2024group1/wiki/Software-Quality-Standards)
-* [Data Population Strategy](https://github.com/bounswe/bounswe2024group1/wiki/Data-Population-Strategy)
-* [Customer Feedback for Demo](https://github.com/bounswe/bounswe2024group1/wiki/Customer-Feedback-for-Milestone%E2%80%902-Demo)
 
 ### [Guidelines and Resources 🗺️ ](https://github.com/bounswe/bounswe2024group1/wiki/352-Guidlines-and-Resources)
 - [Issue Creation Guidlines ❓ ](https://github.com/bounswe/bounswe2024group1/wiki/Issue%E2%80%90Creation%E2%80%90Guidlines)
