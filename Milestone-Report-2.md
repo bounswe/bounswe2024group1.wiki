@@ -150,10 +150,10 @@ Consistency fosters familiarity and reduces the learning curve for users transit
 ## Testing
 
 - **General Test Plan**  
-  Describe the overall testing strategy (e.g., unit tests, integration tests, mock data).
+  Please refer to our [Software Quality Standards](https://github.com/bounswe/bounswe2024group1/wiki/Software-Quality-Standards) for the details.
   
 - **Generated Test Reports**  
-  Attach or link unit test reports for:
+
   - Back-end
   - [Front-end](https://github.com/bounswe/bounswe2024group1/wiki/Frontend-Test-Report-&-Coverage)
   - Mobile -- N/A
