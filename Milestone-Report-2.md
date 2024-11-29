@@ -1,126 +1,12 @@
-# Milestone 2 Report: Group 1
+# Milestone 2 Report: Group <x>
 
-<!-- Add a brief introduction about the milestone and its goals -->
-This milestone was focused on search tags/users/questions, creating questions/answers/tags, follow/unfolllow users, upvote/downvote/bookmark questions/answers, and new domain-specific features like Exercism suggestions to release MVP with the collaboration of backend/frontend/mobile development teams. As we selected "Accessibility" as the web standard for our application, we prioritized the implementation of this standard through features like appropriate color-contrasts in the UI design, alt-texts for images, tab control with keyboard also many keyboard shortcuts to enhance UX. We prioritized showing the demo with the most significant domain-specific features of our application. This allowed us to get feedback from the customer and to set the right direction for the project for the final milestone.
-
-## Project Status
-<!-- Summarize the current state of the project. Include:
-- What has been accomplished
-- What is currently in progress
-- Major challenges encountered
-- Any deviations from original plan -->
-We mainly focused on the software deliverables for this milestone thus; backend, mobile and frontend development. We decided on what to show on our Customer Milestone presentation and focused on developing the features that we wanted to display.
-
-In backend development, we created question/answer/tag entities, SPARQL queries for fetching the tag information from WikiData, implemented API end-points for search(tags/users/questions),tags, questions(GET,POST,DELETE for questions, upvote/downvote, bookmarks), answers(GET, POST, DELETE for answers), code execution service for code snippets in questions/answers, user experience levels. On the frontend, we implemented components including the Feed Page, Question,Answer,Tag Creation Forms, Exercism Suggestion Integration for Tags, Highlighting 3 questions on the Tag Page for beginner users alongside implementing the mobile components for the Profile, Answer, Question, Tag Creations. We have connected backend services to the components in frontend and mobile.
-
-The documentation and DevOps teams also updated requirements specification, created new mockups for new domain-specific features. We also fixed the Design Diagrams(use case, sequence, and activity diagrams) in the light of the feedback we received for the first milestone. Additionally, the team organized the Wiki Home page structure for easy access to the CMPE451 documentation.
-
-### Planned Changes
-<!-- Detail any changes planned for the next phase based on:
-- Technical requirements
-- Customer feedback
-- Team capacity
-- Lessons learned -->
-Based on our customer feedback and team discussions, we plan to make the following changes in our next development phase:
-
-- We plan to implement the recommendation system for feed 
-- We plan to revise the post management system (questions & answers) to include discussions across different programming languages, computational elements for programming language enthusiasts to enjoy the application.
-
-These changes will be prioritized based on technical dependencies and team capacity, with implementation beginning in the next sprint cycle.
-
-## Customer Feedback and Reflections
-<!-- Add the main points from the customer demo:
-- What features were well-received
-- What improvements were suggested
-- Any clarifications provided
-- How this feedback will be incorporated -->
-
-During the customer demo, we received valuable feedback and questions about various aspects of our system:
-
-1. **Difficult Level of Questions**
-   - Question: How can user know the difficulty level of his/her question while creating it?  
-   - Clarification: For now, we expect from user to decide. For future improvements we may consider to determine the difficulty level based on answers.
-
-2. **Executable Code Snippets**
-   - Question: How can user know that she needs to write `language-exec` for executable code snippets while creating a question?  
-   - Response: It is displayed as the placeholder text in the question creation form's content field.  
-It can be seen, and the content will be written according to it.
-
-3. **Programming Languages Enthusiasts Experience**
-   - Question: What improvements can be made for programming language enthusiasts to enjoy the application more?  
-   - This sparked an important discussion about the post management
-   - Customer suggested allowing discussions across different programming language aspects like comparisons between elements, historical facts
-   - Need to establish clear guidelines for discussion posts
-
-The feedback highlighted several key areas for improvement and clarification in our requirements and implementation plans. The team particularly noted the importance of:
-- Determining question difficulty level criteria
-- Implementing discussions for domain-related information
-### **Suggested Improvements**
-
-Based on customer feedback, we have identified several key improvements to be implemented:
-
-1. **Question Difficulty Classification**
-   - The three-level difficulty system for the questions will be the same except that the difficulty level criteria will be determined by the answers
-
-2. **Discussions**
-   - Expand post system to include not only questions and answers but also discussions
-   - Consider comparisons among different programming language elements
-
-These improvements will be prioritized and discussed in detail during the next team meeting to create concrete implementation plans.
-
-
-## List and Status of Deliverables
-
-| Deliverable | Status |
-| -------- | ------- |
-| [Github Repository](https://github.com/bounswe/bounswe2024group1/releases/tag/customer-milestone-2) | Completed ✔️|
-| [Deployed Application](https://programming-languages-forum-ahwzj.ondigitalocean.app/) | Completed ✔️|
-| [Software Design Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Software-Design-Diagrams) | Completed ✔️ |
-| [Meeting Notes](https://github.com/bounswe/bounswe2024group1/wiki/451-Meeting-Notes)| Completed ✔️|
-
-### Addressed Requirements:
-The addressed requirements for this milestone are listed below:
-- User Requirements:
-   - 1.1. User Registration and Authentication:
-       - [1.1.1. Registration](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#111-registration)
-       - [1.1.3.Personal Information](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#113-personal-information)
-       - [1.1.4. Sign in](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#114-sign-in)
-       - [1.1.6. Log out](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#116-logout)
-   - [1.2. Profile Page](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#12-profile-page)
-   - [1.3. Search](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#13-search)
-   - 1.4 Feed :
-      - [1.4.1.1 The Feed shall be shown to all Users upon entry to the System.](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#1411)
-  - [1.5. Tag Page](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#15-tag-page)
-  - [1.6. Question Page](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#16-question-page)
-
-- System Requirements:
-  - [2.1. Wikidata API](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#21-wikidata-api)
-  - [2.2. Feed](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#22-feed)
-  - [2.3. Search](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#21-search)
-  - [2.5. Input Validation](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#25-input-validation)
-
-- Non-functional Requirements:
-  - [3.4. Accessibility](https://github.com/bounswe/bounswe2024group1/wiki/Requirements#34-accessibility)
-
-
-### Software Artifacts
-<!-- List all deliverables and their status. Include:
-- Repository organization
-- Documentation
-- Design documents
-- Test coverage
-- Deployment status -->
-Our [README](https://github.com/bounswe/bounswe2024group1/blob/main/README.md) contains the information about the project structure, deployment instructions, and other relevant information.
-
-Each subdirectory (frontend/mobile/backend) has its own README file that contains information about the directory structure, deployment instructions, and other relevant information. These can be accessed via [backend](https://github.com/bounswe/bounswe2024group1/blob/main/backend/README.md), [frontend](https://github.com/bounswe/bounswe2024group1/blob/main/frontend/README.md), and [mobile](https://github.com/bounswe/bounswe2024group1/blob/main/mobile/README.md).
-
-Our CI runs can be accessed via [Actions](https://github.com/bounswe/bounswe2024group1/actions).
-
-The deployment can be accessed [here](https://programming-languages-forum-ahwzj.ondigitalocean.app/)
-
-#### Software Design Diagrams
-- [Software Design Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Software-Design-Diagrams)
-
+## Requirements Addressed in This Milestone
+## Deliverables 
+  | Deliverable | Status        | Notes                           |
+  |-------------|---------------|----------------------------------|
+  | Feature 1   | Not started   | Add comments as needed          |
+  | Feature 2   | In progress   | Include progress details here   |
+  | Feature 3   | Completed     | Mention testing and deployment  |
 
 ### UX Design Decisions 
 1. Copy Code Button in Code Snippets:\
@@ -291,7 +177,82 @@ Content-Type: application/json
   - [:link: Create SPARQL Queries Flow](https://github.com/bounswe/bounswe2024group1/pull/445)
 
 
- 
+### Çağatay Çolak
+- **Responsibilities**  
+<!-- Describe main responsibilities within the team -->
+In the second milestone, I have contributed to the backend development by implementing endpoints and ensuring their functionality with unit tests.
+
+- **Main Contributions**  
+<!-- Overview of contributions to the project -->
+My contributions to the project's second milestone include writing endpoints for the backend, documenting research and user stories.
+
+
+- **API Contributions**  
+  - Endpoint: > GET /api/v1/users/search
+  - Purpose: This endpoint is utilized in the user search functionality of the platform, enabling users to find other members based on partial matches for names or usernames.
+
+  - Implementation: 
+```
+public interface UserRepository extends JpaRepository<User, Long> {
+     Optional<User> findByUsernameOrEmail(String usernameOrEmail, String usernameOrEmail1);
+
+     @Query("SELECT DISTINCT u FROM User u WHERE " +
+               "LOWER(u.username) LIKE LOWER(CONCAT('%', :query, '%')) OR " +
+               "LOWER(u.firstName) LIKE LOWER(CONCAT('%', :query, '%')) OR " +
+               "LOWER(u.lastName) LIKE LOWER(CONCAT('%', :query, '%'))")
+     Page<User> searchUsers(String query, Pageable pageable);
+```
+
+    - Request:
+``` 
+GET /api/v1/search/users?q=test
+Authorization: Bearer <token>
+
+
+```
+  - Response: 200:
+```
+{
+  {
+    "status": 200,
+    "message": "Users retrieved successfully",
+    "data": {
+        "totalItems": 1,
+        "totalPages": 1,
+        "currentPage": 0,
+        "items": [
+            {
+                "id": 1,
+                "username": "test",
+                "reputationPoints": 0,
+                "experienceLevel": "BEGINNER"
+            }
+        ]
+    },
+    "error": null
+}
+
+```
+
+- **Code-Related Significant Issues**  
+* Implement DELETE questions/{questionId}/deleteUpvote [#469](https://github.com/bounswe/bounswe2024group1/issues/469)
+* Implement DELETE questions/{questionId}/deleteDownvote [#470](https://github.com/bounswe/bounswe2024group1/issues/470)
+* Implement Unit Tests for Backend [#516](https://github.com/bounswe/bounswe2024group1/issues/516)
+* Implement User Search endpoint] [#528](https://github.com/bounswe/bounswe2024group1/issues/528)
+* Implement Question Search endpoint [#529](https://github.com/bounswe/bounswe2024group1/issues/529)
+* Implement GET /users/{userId}/following [#537](https://github.com/bounswe/bounswe2024group1/issues/537)
+
+- **Non-code related Significant Issues**  
+* Deep Research About Web Content Accessibility Guidelines (WCAG) 2.2 [#479](https://github.com/bounswe/bounswe2024group1/issues/479)
+* Create Wiki Page About How to Enforce WCAG 2.2 in Practice with Examples [#480](https://github.com/bounswe/bounswe2024group1/issues/480)
+* Documenting User Story [#489](https://github.com/bounswe/bounswe2024group1/issues/489)
+
+- **Pull Requests**  
+* [Implement Question Search Endpoint (#555)](https://github.com/bounswe/bounswe2024group1/pull/555)
+* [Implement User Get Followings Endpoint (#554)](https://github.com/bounswe/bounswe2024group1/pull/554)
+* [Implement User Search Endpoint (#552)](https://github.com/bounswe/bounswe2024group1/pull/552)
+* [Implement DELETE bookmark question endpoint (#474)](https://github.com/bounswe/bounswe2024group1/pull/474)
+* [Implement DELETE upvote and downvote endpoints (#471)](https://github.com/bounswe/bounswe2024group1/pull/471)
 
 
 
