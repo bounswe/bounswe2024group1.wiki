@@ -187,6 +187,126 @@ Consistency fosters familiarity and reduces the learning curve for users transit
 ---
 
 ## Individual Contributions
+### Mehmet Efe Akca
+### Member: Mehmet Efe Akça (mmtftr)
+
+#### Responsibilities
+- Mobile team lead and developer
+- Frontend developer
+- DevOps and deployment management
+- Documentation coordination
+- Project planning and milestone tracking
+
+#### Main Contributions
+- Led the mobile development effort, implementing core features like the Question Page, Tag Page, and Profile Page
+- Managed deployment pipeline and infrastructure for all components
+- Managed software quality plan for the frontend, ensuring code quality and validation.
+- Coordinated documentation efforts and milestone report preparation
+- Implemented accessibility features in the frontend
+- Integrated Exercism API for question recommendations
+- Bug-fixed the GET Question endpoint
+
+#### API Contributions
+As a frontend/mobile developer, I extensively worked with several complex API endpoints, most notably the Question Details endpoint:
+
+**GET /questions/{questionId}**
+This endpoint is crucial for the Question Page implementation, fetching comprehensive question information including votes, answers, and tags. It's used in multiple key scenarios:
+1. Displaying detailed question view with all metadata
+2. Showing vote status for authenticated users
+3. Loading associated tags for navigation
+4. Checking bookmark status
+
+Example Request:
+```http
+GET /questions/123
+Authorization: Bearer <jwt_token>
+```
+
+Example Response:
+```json
+{
+  "status": 200,
+  "data": {
+    "id": "123",
+    "title": "How to implement quicksort?",
+    "content": "I need help understanding quicksort implementation",
+    "author": {
+      "id": "456",
+      "username": "user123",
+      "reputationPoints": 150,
+      "profilePicture": "https://example.com/pic.jpg"
+    },
+    "tags": [
+      {
+        "id": "789",
+        "name": "algorithms",
+        "questionCount": 42
+      }
+    ],
+    "upvoteCount": 5,
+    "downvoteCount": 1,
+    "selfVoted": 1,
+    "bookmarked": false,
+    "createdAt": "2024-01-01T00:00:00Z"
+  }
+}
+```
+
+This endpoint fulfills several key requirements from our specification:
+- Requirement 1.6.1: Question content display including title, description, and tags
+- Requirement 1.6.3: Vote interaction capabilities
+- Requirement 1.6.5: Content visibility for all users
+- Requirement 2.5.2: Question validation rules
+
+I integrated this endpoint into both mobile and web frontends, implementing proper error handling, loading states, and optimistic updates for voting interactions.
+
+#### Code-related Significant Issues
+1. [#508] Implemented User Profile Screen for mobile
+2. [#503] Implemented Answer Creation Page for frontend
+3. [#497] Added Copy to clipboard button to code snippets
+4. [#496] Implemented experience level field in signup
+5. [#481] Added tabbability features for accessibility
+6. [#482] Added Accessibility tests
+7. [#561] Fixed Question API endpoint
+8. [#484] Fixed color inconsistency in mobile
+
+#### Management-related Significant Issues
+1. [#577] Milestone 2 Report tracking and coordination
+2. [#483] API Schema integration and feedback changes
+3. [#521] Fix Class Diagram
+4. [#514] Documented software quality plan for the frontend
+
+
+#### Pull Requests
+
+Created and Merged:
+- [#473] [Mobile] Question Page & Tag Page
+- [#475] Lab 5: Accessibility Implementation
+- [#498] Lab 6: UX Improvements
+- [#522] [Deploy] Re-Attempt Deployment
+- [#513] Lab 7: Implementation
+- [#545] [FE/Mobile] Synchronize API schema
+- [#549] [Mobile] Create Profile Page
+- [#560] [Frontend] Added Exercism Recommendations Integration
+- [#562] [FE] Implement Answer Create Form
+- [#563-565] Deployment PRs to `main`
+- [#570, #573] Deployment PRs to `main`
+
+Reviewed:
+- [#568] [FE] Implement Tag Create - Resolved conflicts with API schema changes
+- [#569] [Mobile] Create Answer Page - Helped with navigation flow issues
+- [#572] [FE] Implement Feed Page - Resolved styling conflicts
+- [#550] [Mobile] Implement Question Creation Page
+- [#553] [FE] Implement Question Creation Page
+- [#510] Deploy to `main`
+- [#474] Implement DELETE Question endpoint - conflict about API schema conformation
+
+#### Additional Information
+- Coordinated with backend team to ensure API consistency across all platforms
+- Managed deployment infrastructure and resolved various deployment issues
+- Led accessibility implementation efforts across frontend components
+- Provided technical guidance to team members on mobile development
+
 ### Nazire Ata
 - **Responsibilities**  
   My main responsibility was in the front-end team but I managed to help the back-end team by writing some SPARQL queries. I was also leading the design diagrams part.
