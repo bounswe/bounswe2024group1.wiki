@@ -33,7 +33,7 @@ Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot lo
 [INFO] Finished at: 2024-11-29T21:45:32+03:00
 [INFO] ------------------------------------------------------------------------
 
-### Converage report
+### Coverage report
 Report is generated through jaCoCo
 
 ![image](https://github.com/user-attachments/assets/7f93f55b-0136-48d9-9574-b9fe01a234c2)
