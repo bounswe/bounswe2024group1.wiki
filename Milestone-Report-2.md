@@ -576,21 +576,21 @@ In the second milestone, my main responsibility was the accessibility and UX imp
 My main contributions in the second milestone are improving the accesibilty through alt texts, highlighting easy questions for beginners in the frontend, documenting data population strategy and other necessary documentations for the documentations, and question embedding system integration for the backend. I created the MongoDB Atlas database, linked the repository with the database but was unable to complete the recommendation system because of the package version and compatibility issues, which will be completed until the last milestone.
 
 **Code-Related Significant Issues**  
-* Add alt text for profile pictures in profile page for WCAG Accessibility #478
-* Highlight low difficulty questions for Guests and Users with Beginner programming experience level #486
-* Implement personalized recomemndation (WIP) #501
+* Add alt text for profile pictures in profile page for WCAG Accessibility [#478](https://github.com/bounswe/bounswe2024group1/issues/478)
+* Highlight low difficulty questions for Guests and Users with Beginner programming experience level [#486](https://github.com/bounswe/bounswe2024group1/issues/486)
+* Implement personalized recomemndation (WIP) [#501](https://github.com/bounswe/bounswe2024group1/issues/501)
 
 **Issues that reviewed**
 
-* [Frontend] Add Alt-Text in the Tag Page #477
-* [Mobile] Highlight Beginner Questions #487
-* [Documentation] Lab meeting notes #490
+* [Frontend] Add Alt-Text in the Tag Page [#477](https://github.com/bounswe/bounswe2024group1/issues/477)
+* [Mobile] Highlight Beginner Questions [#487](https://github.com/bounswe/bounswe2024group1/issues/487)
+* [Documentation] Lab meeting notes [#490](https://github.com/bounswe/bounswe2024group1/issues/490)
 
 **Non-code related Significant Issues**  
-* Data Population Strategy #517
-* Milestone 2 Report #577
-* Accessibility Standard Implementation Documentation #580
-* Test Plan Documentation #581
+* Data Population Strategy [#517](https://github.com/bounswe/bounswe2024group1/issues/517)
+* Milestone 2 Report [#577](https://github.com/bounswe/bounswe2024group1/issues/577)
+* Accessibility Standard Implementation Documentation [#580](https://github.com/bounswe/bounswe2024group1/issues/580)
+* Test Plan Documentation [#581](https://github.com/bounswe/bounswe2024group1/issues/581)
 
 - **Additional Contributions**
 * Created the MongoDB Atlas database for question embeddings.
