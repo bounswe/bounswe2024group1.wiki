@@ -24,6 +24,7 @@
 
 ### [Lab Documents 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Lab-Documents)
 * [✔️ Primary Features Checklist](https://github.com/bounswe/bounswe2024group1/wiki/Primary-Features-Checklist)
+* [Domain‐Specific Features](https://github.com/bounswe/bounswe2024group1/wiki/Domain%E2%80%90Specific-Features)
 
 ### Milestone 2 🎯
 * [Milestone Report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Report-2)
