@@ -41,8 +41,6 @@ Here is the work-load:
 
 3. The tasks will be collected in [PR#582](https://github.com/bounswe/bounswe2024group1/pull/582)
 
-Note: User experience decisions made in the previous lab were already documented in the previous lab in [PR#498](https://github.com/bounswe/bounswe2024group1/pull/498).
-
 
 ### ➕ _Additional Notes_
 Lab 8 Task description:
