@@ -66,16 +66,6 @@ Our platform implements several unique features specifically designed for the pr
 ![Code Execution](https://github.com/user-attachments/assets/f571417e-b022-4cd7-bbd3-41ad5f0027ae)
 
 
-### 5. Reputation System
-- **Feature Description**: Domain-specific reputation system based on programming contributions
-- **Earning Points**:
-  - Question upvotes
-  - Answer quality
-  - Code snippet usefulness
-- **Benefits**:
-  - Establishes expertise in specific programming areas
-  - Influences content visibility
-  - Enhances user credibility
 
 ### 6. Smart Feed System
 - **Feature Description**: Personalized content delivery based on programming interests
@@ -147,6 +137,16 @@ The specialized tag system and metadata integration with Wikidata provides rich 
 - Users can link related questions and tags using their slugs when creating new content
 - Improves content discoverability and knowledge connection
 - Example usage: `[question:how-to-use-python]` or `[tag:python]`
+
+**Reputation System**:
+- **Feature Description**: Domain-specific reputation system based on programming contributions
+- **Earning Points**:
+  - Question upvotes
+  - Answer upvotes
+- **Benefits**:
+  - Establishes expertise in specific programming areas
+  - Influences content visibility
+  - Enhances user credibility
 
 
 ---
