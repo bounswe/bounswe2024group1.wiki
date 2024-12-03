@@ -67,7 +67,7 @@ Our platform implements several unique features specifically designed for the pr
 
 
 
-### 6. Smart Feed System
+### 5. Smart Feed System
 - **Feature Description**: Personalized content delivery based on programming interests
 - **Feed Types**:
   - Top Rated
