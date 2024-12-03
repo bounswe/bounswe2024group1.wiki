@@ -16,7 +16,7 @@ Our platform implements several unique features specifically designed for the pr
   - Used for content recommendation
   - Affects question visibility and highlighting
   
-![Experience Level Selection](placeholder-for-experience-level-screenshot.png)
+![Experience Level Selection](https://github.com/user-attachments/assets/38f9065d-3128-4f8e-835d-e6786bf924ac)
 
 ### 2. Question Difficulty Tagging
 - **Feature Description**: Questions are tagged with difficulty levels to match user expertise
@@ -28,7 +28,8 @@ Our platform implements several unique features specifically designed for the pr
   - Easy questions are highlighted for beginners
   - Helps users find questions matching their skill level
   
-![Difficulty Level Tagging](placeholder-for-difficulty-level-screenshot.png)
+![Difficulty Level Tagging](https://github.com/user-attachments/assets/8711fa98-4395-40fe-a41f-1cfeb6a62596)
+
 
 ### 3. Specialized Tag System
 - **Feature Description**: Comprehensive tag system specifically designed for programming content
@@ -43,7 +44,8 @@ Our platform implements several unique features specifically designed for the pr
   - Official documentation links
   - Stack Exchange tag integration
   
-![Tag System](placeholder-for-tag-system-screenshot.png)
+![Tag System](https://github.com/user-attachments/assets/60f91c41-791d-471c-aebe-6ada3531a58b)
+
 
 ### 4. Code Execution Environment
 - **Feature Description**: Built-in code execution capability for multiple programming languages
@@ -61,7 +63,8 @@ Our platform implements several unique features specifically designed for the pr
   - Error handling
   - Execution time tracking
   
-![Code Execution](placeholder-for-code-execution-screenshot.png)
+![Code Execution](https://github.com/user-attachments/assets/f571417e-b022-4cd7-bbd3-41ad5f0027ae)
+
 
 ### 5. Reputation System
 - **Feature Description**: Domain-specific reputation system based on programming contributions
