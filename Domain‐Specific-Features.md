@@ -143,6 +143,12 @@ The specialized tag system and metadata integration with Wikidata provides rich 
 - Most voted difficulty level is displayed
 - Helps maintain accurate difficulty classifications
 
+**Question and Tag Linking**:
+- Users can link related questions and tags using their slugs when creating new content
+- Improves content discoverability and knowledge connection
+- Example usage: `[question:how-to-use-python]` or `[tag:python]`
+
+
 ---
 
 This documentation will be continuously updated as new features are implemented and existing ones are enhanced.
