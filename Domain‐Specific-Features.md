@@ -109,9 +109,11 @@ The specialized tag system and metadata integration with Wikidata provides rich 
 
 
 ## Related Commits
-- [Add experience-based user classification](commit-link-1)
-- [Implement code execution environment](commit-link-2)
-- [Create specialized tag system](commit-link-3)
+- [add experience and highlighted questions](https://github.com/bounswe/bounswe2024group1/pull/498/commits/3ece6449785c6874dc2bd24d3ea12365177cbde2)
+- [Experience level implemented and linked with User Entity.](https://github.com/bounswe/bounswe2024group1/pull/498/commits/6f1b8218897e1d1788557edea57b0fc4345e8923)
+- [Implement highlighted questions in the Questions Page](https://github.com/bounswe/bounswe2024group1/pull/498/commits/3f164482485847ecd00beb1b5354e6082b5a4947)
+- [implement code snippets](https://github.com/bounswe/bounswe2024group1/pull/406/commits/18ce1e91ccfa16ee72b93cb9a30f17994b9edd4e)
+
 
 ## Milestone-3 Enhancements
 
