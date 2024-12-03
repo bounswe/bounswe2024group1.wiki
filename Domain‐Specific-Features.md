@@ -31,7 +31,7 @@ Our platform implements several unique features specifically designed for the pr
 ![Difficulty Level Tagging](placeholder-for-difficulty-level-screenshot.png)
 
 ### 3. Specialized Tag System
-- **Feature Description**: Hierarchical tag system specifically designed for programming content
+- **Feature Description**: Comprehensive tag system specifically designed for programming content
 - **Tag Categories**:
   - Programming Languages (e.g., Python, Java)
   - Programming Paradigms (e.g., OOP, Functional)
@@ -87,11 +87,11 @@ Our platform implements several unique features specifically designed for the pr
 
 ## Why These Features Matter
 
-### Experience-Based Matching
-Unlike general Q&A platforms, our system ensures beginners aren't overwhelmed by advanced content while allowing experienced developers to find challenging questions.
+### Beginner-Focused Content Matching
+Our system specifically highlights easy questions for beginner users, ensuring they can find appropriate content for their skill level while building confidence in their programming journey.
 
 ### Code-Centric Approach
-The integrated code execution environment allows users to test and verify solutions directly within the platform, eliminating the need for external IDEs or compilers.
+The integrated code execution environment provides a seamless way to test and verify solutions directly within the platform, enhancing the learning and problem-solving experience.
 
 ### Programming-Specific Knowledge Organization
 The specialized tag system and metadata integration with Wikidata provides rich context about programming concepts, making it easier to navigate and learn about different technologies.
@@ -133,11 +133,12 @@ The specialized tag system and metadata integration with Wikidata provides rich 
 - [Create specialized tag system](commit-link-3)
 
 ## Future Enhancements
-1. AI-powered difficulty level suggestions
-2. Language-specific code linting
-3. Integration with version control systems
-4. Advanced code snippet versioning
-5. Collaborative real-time code editing
+
+**Community Voting**:
+
+- Users can vote on the difficulty of questions
+- Most voted difficulty level is displayed
+- Helps maintain accurate difficulty classifications
 
 ---
 
