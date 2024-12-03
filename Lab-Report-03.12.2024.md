@@ -48,7 +48,7 @@ Note: User experience decisions made in the previous lab were already documented
 Lab 8 Task description:
 - Create a PR dedicated to a checklist where you will link all work related to the checklist status: commits, wiki pages, issues, meeting notes, etc.
 - Specify acceptance criteria and provide examples for each checklist item to ensure clear evaluation.
-- Start the PR with a commit in a new branch and add commits to the branch and document all the work in the PR description and comments. - -- - Ensure that the commits include co-authors, if applicable. The description and comments should include the names of the main contributors related to the linked work.
+- Start the PR with a commit in a new branch and add commits to the branch and document all the work in the PR description and comments. Ensure that the commits include co-authors, if applicable. The description and comments should include the names of the main contributors related to the linked work.
 - Finalize the PR by 8:00 PM today.
 - Checklist items:
    - Primary features (e.g. semantic search, user management),
