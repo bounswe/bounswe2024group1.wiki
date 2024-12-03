@@ -43,5 +43,3 @@
 - 📈 The **Tag Page** and **Home Page** should have a **Recommended Questions Section** that suggests questions based on what the User has **previously upvoted**.  
 
 --- 
-
-✨ **Happy Developing!** 🚀
