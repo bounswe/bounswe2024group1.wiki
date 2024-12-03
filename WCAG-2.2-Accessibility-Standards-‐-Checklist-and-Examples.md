@@ -1,11 +1,11 @@
-# WCAG 2.2 Accessibility Standards - Acceptance Criteria and Evaluation Examples
+# WCAG 2.2 Accessibility Standards - Checklist and Examples
 
 ## Overview
-This document outlines the acceptance criteria for implementing WCAG 2.2 standards and provides examples to ensure clear evaluation. By adhering to these guidelines, we aim to make our project accessible to a wide range of users, including those with disabilities. More information can also be found in [Standard Implementation Documentation](https://github.com/bounswe/bounswe2024group1/wiki/WCAG-2.2-Implementation-Documentation).
+This document outlines the acceptance criteria as a checklist for implementing WCAG 2.2 standards and provides examples to ensure clear evaluation. By adhering to these guidelines, we aim to make our project accessible to a wide range of users, including those with disabilities. More information can also be found in [Standard Implementation Documentation](https://github.com/bounswe/bounswe2024group1/wiki/WCAG-2.2-Implementation-Documentation).
 
 ---
 
-## Acceptance Criteria
+## Checklist & Acceptance Criteria
 
 ### 1. **Perceivable**
 - [X] **Alt Text for Non-Text Content**  
@@ -24,13 +24,22 @@ This document outlines the acceptance criteria for implementing WCAG 2.2 standar
        ++   <p className="line-clamp-3 text-sm font-light text-gray-800">
   ```
 
-- [ ] **Screen Reader**  
-  - Color contrast should ensure that text is legible against its background, particularly for users with visual impairments.
+- [X] **ARIA Labeling for Buttons**
+  - Buttons should have clear labels describing their action.
   - **Example**:
-  Updating text with low contrast 
+  Submit form aria label
+ 
+  ```html
+  <button aria-label="Submit form">Submit</button>
+   ```
+- [ ] **Screen Reader**
+  - Each icon should have a screen reader-only text.
+  - **Example**: sr-only for icons.
   ```javascript
-       --   <p className="line-clamp-3 text-sm font-light text-gray-600">
-       ++   <p className="line-clamp-3 text-sm font-light text-gray-800">
+    <a href="#">
+    <svg><!-- ... --></svg>
+    <span class="sr-only">Links to official website</span>
+    </a>
   ```
 ---
 
