@@ -24,7 +24,7 @@ This document outlines the acceptance criteria for implementing WCAG 2.2 standar
        ++   <p className="line-clamp-3 text-sm font-light text-gray-800">
   ```
 
-- [X] **Screen Reader**  
+- [ ] **Screen Reader**  
   - Color contrast should ensure that text is legible against its background, particularly for users with visual impairments.
   - **Example**:
   Updating text with low contrast 
