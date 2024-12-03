@@ -1,0 +1,1 @@
+ - [Primary features checklist](https://github.com/bounswe/bounswe2024group1/wiki/Primary-Features-Checklist)
