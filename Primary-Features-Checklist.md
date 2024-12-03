@@ -16,7 +16,7 @@
 - ✅ Code execution service for supported languages
 
 ### 🏷️ Tags & Search
-- ✅ Comprehensive search for tags, questions, and users
+- ✅ Comprehensive search for tags
 - ✅ Multiple tag types (Programming Language, Software Library, Computer Science Term)
 - ✅ Tag creation functionality
 
@@ -55,6 +55,7 @@
 - [ ] Home page must show a "Recommended" section based on upvoted questions
 - [ ] Tag pages must show recommended questions related to the tag
 - [ ] Recommendations must update when user upvotes new questions
+
 
 These features are planned for implementation in Milestone 3, with each having specific issues created for tracking progress and ensuring proper integration with existing functionality.
 
