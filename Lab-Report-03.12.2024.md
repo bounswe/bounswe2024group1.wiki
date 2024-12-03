@@ -34,6 +34,7 @@
 1. Each team member will work on Lab 8 related tasks.
 Here is the work-load:
 - Efe and Enes will identify the missing / completed points of the implemented futures.
+- Efe will write the API documentation.
 - Nazire and Çağatay will document the domain specific features.
 - Tarık will document the Web standard (Accessibility).
 - Aslı will write the meeting note and lab report.
