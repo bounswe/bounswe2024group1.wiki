@@ -22,6 +22,9 @@
 * [Lab Report-7 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Lab-Report-19.11.2024)
 * [Lab Report-8 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Lab-Report-03.12.2024)
 
+### [Lab Documents 📝 ]()
+* [✔️ Primary Features Checklist](https://github.com/bounswe/bounswe2024group1/wiki/Primary-Features-Checklist)
+
 ### Milestone 2 🎯
 * [Milestone Report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Report-2)
 * [Presentation Scenario](https://github.com/bounswe/bounswe2024group1/wiki/Customer-Milestone-2-Presentation-Scenario)
