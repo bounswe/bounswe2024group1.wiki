@@ -66,18 +66,6 @@ Our platform implements several unique features specifically designed for the pr
 ![Code Execution](https://github.com/user-attachments/assets/f571417e-b022-4cd7-bbd3-41ad5f0027ae)
 
 
-
-### 5. Smart Feed System
-- **Feature Description**: Personalized content delivery based on programming interests
-- **Feed Types**:
-  - Top Rated
-  - Recommended (for registered users)
-- **Recommendation Factors**:
-  - User's experience level
-  - Previously upvoted questions
-  - Followed tags and users
-  - Programming language preferences
-
 ## Why These Features Matter
 
 ### Beginner-Focused Content Matching
@@ -125,7 +113,7 @@ The specialized tag system and metadata integration with Wikidata provides rich 
 - [Implement code execution environment](commit-link-2)
 - [Create specialized tag system](commit-link-3)
 
-## Future Enhancements
+## Milestone-3 Enhancements
 
 **Community Voting**:
 
@@ -148,7 +136,13 @@ The specialized tag system and metadata integration with Wikidata provides rich 
   - Influences content visibility
   - Enhances user credibility
 
-
----
-
-This documentation will be continuously updated as new features are implemented and existing ones are enhanced.
+**Smart Feed System**:
+- **Feature Description**: Personalized content delivery based on programming interests
+- **Feed Types**:
+  - Top Rated
+  - Recommended (for registered users)
+- **Recommendation Factors**:
+  - User's experience level
+  - Previously upvoted questions
+  - Followed tags and users
+  - Programming language preferences
