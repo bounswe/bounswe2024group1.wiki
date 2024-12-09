@@ -1,3 +1,13 @@
+## Week 10: (3 - 9 December)
+
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| [Add Previews to Questions](https://github.com/bounswe/bounswe2024group1/issues/633) | Frontend| 30 minutes | 30 minutes|
+| [Add Code Snippets to Questions](https://github.com/bounswe/bounswe2024group1/issues/631) | Frontend| 30 minutes | 1 hour     |
+| [Create Scenario to Depict Domain-Specificty](https://github.com/bounswe/bounswe2024group1/issues/629) | Documentation| 30 minutes | 1 hour     |
+| [Implement Question Difficulty Rating UI](https://github.com/bounswe/bounswe2024group1/issues/606) | Frontend| 3 hours       | 3 hours |
+| [Document Domain-Specific Features](https://github.com/bounswe/bounswe2024group1/issues/584) | Documentation| 1 hour         | 1 hour     |
+
 ## Week 9: (26 November - 2 December)
 
 | Task       | Type     | Estimated Time | Time Taken |
