@@ -34,12 +34,7 @@ The final presentation will guide the audience through a user journey that illus
      - 
    - 
 
-4. **Technical Highlights**
-   - Overview of the technology stack and architecture enabling this dual-interface experience.
-   - Challenges and solutions in creating a unified system.
-   - Mention specific issues tackled during development.
-
-5. **Closing**
+4. **Closing**
    - Reiterate the value proposition of the system.
    - Invite questions and feedback from the audience.
 
