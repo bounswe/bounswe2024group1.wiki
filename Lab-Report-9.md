@@ -38,8 +38,8 @@
 1. Tarık and Efe will write the user scenario for the final presentation.
 2. Nazire will get feedback from the instructor for the additional scenarios and mockups during the lab hours.
 3. Aslı will write user tests for the project.
-4. Enes and Çağatay will continue working on backend tasks.
-5. Atakan will implement Home page, tag follow/unfollow , difficulty filtering in the mobile.
+4. Enes and Çağatay will continue working on backend tasks. [Related PR: Lab 9-PR](https://github.com/bounswe/bounswe2024group1/pull/654) , [Related PR : #656](https://github.com/bounswe/bounswe2024group1/pull/656)
+5. Atakan will implement Home page, tag follow/unfollow , difficulty filtering in the mobile. [Related PR: #659](https://github.com/bounswe/bounswe2024group1/pull/659)
 6. Other than these newly opened issues listed below, every member will continue working on the tasks they have been assigned to complete the project on the time for the final milestone.
 
 
