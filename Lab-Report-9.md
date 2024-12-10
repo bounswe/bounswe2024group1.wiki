@@ -101,6 +101,18 @@ This interplay will be emphasized with synchronized data and two user accounts, 
 - Rehearse transitions between web and mobile actions to ensure smooth delivery.
 
 ---
+### Opened Issues
+- [#660 [Mobile] Difficulty Filter For Questions](https://github.com/bounswe/bounswe2024group1/issues/660)
+- [#658 [Documentation] Write Scenario For Final Milestone](https://github.com/bounswe/bounswe2024group1/issues/658)
+- [#657 [Backend] Tag Creation will be limited.](https://github.com/bounswe/bounswe2024group1/issues/657)
+- [#655 [Documentation] Write User Tests for the Project](https://github.com/bounswe/bounswe2024group1/issues/655)
+- [#653 [Backend] Retrieve tags in sorted order based on question count linked to that tag](https://github.com/bounswe/bounswe2024group1/issues/653)
+- [#652 [Frontend] Implement Tag Subtype Display in Tags Page](https://github.com/bounswe/bounswe2024group1/issues/652)
+- [#651 [Mobile] Implement Home Page](https://github.com/bounswe/bounswe2024group1/issues/651)
+- [#650 [Mobile] Follow/Unfollow Tag](https://github.com/bounswe/bounswe2024group1/issues/650)
+- [#649 [Lab 9] Document Final Presentation Plan](https://github.com/bounswe/bounswe2024group1/issues/649)
+
+---
 
 ### Additional Resources
 - [Requirements Page](https://github.com/bounswe/bounswe2024group1/wiki/Requirements) 
