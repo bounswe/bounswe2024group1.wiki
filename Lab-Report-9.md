@@ -1,4 +1,15 @@
 # Lab Report 9: Preparing for the Final Presentation
+## 📅  Date 10.12.2024
+### _Participant List_
+
+- [X] Mehmet Efe AKCA
+- [X] Nazire ATA
+- [X] Enes BASER
+- [X] Cagatay COLAK
+- [X] Aslı GOK
+- [X] Tarık Can Özden
+- [ ] Ahmet Enes Semerci
+- [X] Atakan YASAR
 
 ### Objective
 The primary focus of this lab was to strategize and plan for the final presentation. This includes crafting a coherent narrative that showcases the system's features effectively, highlighting the user journey, and demonstrating how web and mobile interfaces complement each other without redundancy. The aim is to provide a seamless and engaging demo that leaves a lasting impression.
@@ -67,14 +78,3 @@ This lab solidified our approach to the final presentation by integrating user e
 
 ---
 
-## 📅  Date 10.12.2024
-### _Participant List_
-
-- [X] Mehmet Efe AKCA
-- [X] Nazire ATA
-- [X] Enes BASER
-- [X] Cagatay COLAK
-- [X] Aslı GOK
-- [X] Tarık Can Özden
-- [ ] Ahmet Enes Semerci
-- [X] Atakan YASAR
