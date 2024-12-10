@@ -37,7 +37,7 @@ The primary focus of this lab was to strategize and plan for the final presentat
 ### Planning the Final Presentation
 
 #### **Overview**
-The final presentation will guide the audience through a user journey that illustrates the system's practical applications. It will demonstrate the collaboration between web and mobile platforms, emphasizing their distinct yet complementary roles. The scenario will center around a user interacting with the system to solve a question of their own.
+The final presentation will guide the audience through a user journey that illustrates the system's practical applications. It will demonstrate the collaboration between web and mobile platforms, emphasizing their distinct yet complementary roles. The scenario will center around two users, one in the Web and one in the mobile, interacting with the system throughout the demo.
 
 ---
 
@@ -47,21 +47,37 @@ The final presentation will guide the audience through a user journey that illus
    - Brief introduction of the system and its core objectives.
    - Highlight the motivation and the problem it addresses.
 
-2. **User Journey Scenario**
-   - The demo will follow "Alex," a fictional user, as ...
-   - **Scenario Outline**:
-     - **Alex on the Web**: 
-     - **Alex on Mobile**: 
-     - The transitions will illustrate the seamless flow of data and functionality between platforms.
+2. **User Scenario**
+   - User scenario is explained in detail in [Final Milestone Scenario](https://github.com/bounswe/bounswe2024group1/wiki/Final-Milestone-Scenario).
 
 3. **Features to Showcase**
    - **Web Interface**:
-     - 
-     - 
+     - Home Page
+     - Tags
+     - Tag Page
+     - Tag Creation
+     - Question Page
+     - Question Difficulty Voting
+     - Profile Page
+     - Followed Tags
+     - Question Search
+     - Question Creation     
+     - Tag Mentioning in Questions
+     - Popover for Question Creation Guidelines
+     - Glossary
+
    - **Mobile Interface**:
-     - 
-     - 
-   - 
+     - Home Page
+     - Tag Search
+     - Tag Page
+     - Filtering Questions
+     - Upvoting Question
+     - Reputation Points
+     - Answer Creation
+     - Popover for Answer Creation Guidelines
+     - Question Bookmarking
+     - Bookmarked Page
+  
 
 4. **Closing**
    - Reiterate the value proposition of the system.
@@ -71,10 +87,10 @@ The final presentation will guide the audience through a user journey that illus
 
 #### **Web and Mobile Interplay**
 To avoid redundancy, the presentation will focus on tasks tailored to each platform's strengths:
-- **Web**: Ideal for tasks requiring a large screen and detailed input.
-- **Mobile**: Best for time-sensitive, lightweight interactions on the move.
+- **Web**: Ideal for tasks requiring a large screen and detailed input, like question search and question creation.
+- **Mobile**: Best for time-sensitive, lightweight interactions on the move, like question answering, bookmarking questions.
 
-This interplay will be emphasized with synchronized data and a shared user account, demonstrating continuity and reliability.
+This interplay will be emphasized with synchronized data and two user accounts, demonstrating continuity and reliability.
 
 ---
 
@@ -87,8 +103,8 @@ This interplay will be emphasized with synchronized data and a shared user accou
 ---
 
 ### Additional Resources
-- [Project Wiki]() for detailed system documentation.
-- [Issue Tracker]() for a log of resolved issues and development challenges.
+- [Requirements Page](https://github.com/bounswe/bounswe2024group1/wiki/Requirements) 
+- [Milestone 2 Feedback](https://github.com/bounswe/bounswe2024group1/wiki/Customer-Feedback-for-Milestone%E2%80%902-Demo)
 
 ---
 
