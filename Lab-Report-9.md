@@ -69,3 +69,17 @@ This interplay will be emphasized with synchronized data and a shared user accou
 ---
 
 This lab solidified our approach to the final presentation by integrating user experience principles and technical depth. The plan ensures a well-structured, engaging demonstration that highlights the strengths of the system.
+
+---
+
+## 📅  Date 10.12.2024
+### _Participant List_
+
+- [X] Mehmet Efe AKCA
+- [X] Nazire ATA
+- [X] Enes BASER
+- [X] Cagatay COLAK
+- [X] Aslı GOK
+- [X] Tarık Can Özden
+- [ ] Ahmet Enes Semerci
+- [X] Atakan YASAR
