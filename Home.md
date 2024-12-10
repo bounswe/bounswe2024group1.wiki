@@ -25,6 +25,9 @@ Welcome to the bounswe2024group1 wiki!
 * [Lab Report-8 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Lab-Report-03.12.2024)
 * [Lab Report-9 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Lab-Report-9)
 
+### Milestone 3 🎯
+* [Additional Scenario & Mockups](https://github.com/bounswe/bounswe2024group1/wiki/Additional-Scenario-&-Mockups)
+
 ### Milestone 2 🎯
 * [Milestone Report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Report-2)
 * [Presentation Scenario](https://github.com/bounswe/bounswe2024group1/wiki/Customer-Milestone-2-Presentation-Scenario)
