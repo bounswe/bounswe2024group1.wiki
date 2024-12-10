@@ -48,7 +48,7 @@ The final presentation will guide the audience through a user journey that illus
    - Highlight the motivation and the problem it addresses.
 
 2. **User Scenario**
-   - User scenario is explained in detail in [Final Milestone Scenario](https://github.com/bounswe/bounswe2024group1/wiki/Final-Milestone-Scenario).
+   - **User scenario is explained in detail in** [Final Milestone Scenario](https://github.com/bounswe/bounswe2024group1/wiki/Final-Milestone-Scenario).
 
 3. **Features to Showcase**
    - **Web Interface**:
