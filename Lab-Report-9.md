@@ -19,10 +19,10 @@ The final presentation will guide the audience through a user journey that illus
    - Highlight the motivation and the problem it addresses.
 
 2. **User Journey Scenario**
-   - The demo will follow "Alex," a fictional user, as they navigate a real-world task requiring both web and mobile interfaces.
+   - The demo will follow "Alex," a fictional user, as ...
    - **Scenario Outline**:
-     - **Alex on the Web**: Alex uses the web interface for in-depth setup tasks, such as configuring preferences, uploading datasets, or performing detailed analytics.
-     - **Alex on Mobile**: Alex switches to the mobile app for on-the-go features like receiving notifications, approving actions, or monitoring key metrics in real-time.
+     - **Alex on the Web**: 
+     - **Alex on Mobile**: 
      - The transitions will illustrate the seamless flow of data and functionality between platforms.
 
 3. **Features to Showcase**
