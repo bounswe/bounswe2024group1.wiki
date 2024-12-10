@@ -11,6 +11,24 @@
 - [ ] Ahmet Enes Semerci
 - [X] Atakan YASAR
 
+
+### 📑  _Agenda_
+1. Preparation for the Final Presentation
+   - This preparation process consists of a clear plan for the final presentation including the user journey through the demo, the features you will show, and the outline of the presentation.
+2. The instructor feedback for the [additional scenarios and mockups](https://github.com/bounswe/bounswe2024group1/wiki/Additional-Scenario-&-Mockups) will be discussed during the lab hours with the instructor.
+   - After the discussion with the instructor, implementation details and planning regrading new features are decided within the team:
+
+
+ Try to have a scenario where you intertwine the web and mobile interfaces, not doing the same thing on both interfaces but showing how they complement each other.
+
+
+### 📌 _Action Items_
+1.
+2.
+3.
+
+### ➕ _Additional Notes_
+
 ### Objective
 The primary focus of this lab was to strategize and plan for the final presentation. This includes crafting a coherent narrative that showcases the system's features effectively, highlighting the user journey, and demonstrating how web and mobile interfaces complement each other without redundancy. The aim is to provide a seamless and engaging demo that leaves a lasting impression.
 
