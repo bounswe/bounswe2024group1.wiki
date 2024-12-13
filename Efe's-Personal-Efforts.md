@@ -73,3 +73,44 @@ No recorded issues during this period.
 * Final deployments and improvements:
   * [#670](/bounswe/bounswe2024group1/pull/670) - Migrated DigitalOcean account
   * [#671](/bounswe/bounswe2024group1/pull/671) - Test deployment including accessibility fixes and mobile improvements
+
+
+## Reviewed PRs
+
+### Frontend Reviews
+* [#673](/bounswe/bounswe2024group1/pull/673) - Show Execution Time
+  * Suggested using backend's executionTime instead of frontend calculation
+  * Recommended more integrated UI for execution time display
+  * Approved after changes
+
+* [#669](/bounswe/bounswe2024group1/pull/669) - Display Author Field in Tag Page
+  * Identified accessibility issues that needed fixing
+  * Approved after accessibility improvements
+
+* [#640](/bounswe/bounswe2024group1/pull/640) - Bookmarked Questions Page and Bookmark Button
+  * Provided code style feedback
+  * Acknowledged UI improvements
+  * Approved after style fixes
+
+### Mobile Reviews
+* [#665](/bounswe/bounswe2024group1/pull/665) - Filter Questions By Difficulty
+  * Quick review and approval of mobile filtering implementation
+
+### Backend Reviews
+* [#643](/bounswe/bounswe2024group1/pull/643) - Reputation Points Flow
+  * Reviewed and approved implementation of reputation system
+
+* [#637](/bounswe/bounswe2024group1/pull/637) - Add Rating for Level of Difficulty
+  * Quick review and approval of difficulty rating implementation
+
+### Documentation & Feature Reviews
+* [#645](/bounswe/bounswe2024group1/pull/645) - Add Difficulty Rating to Questions
+  * Provided detailed feedback on test failures
+  * Added comments explaining why tests were failing
+  * Approved after test fixes
+
+* [#634](/bounswe/bounswe2024group1/pull/634) - Add Preview to Question
+  * Quick review and approval of preview functionality
+
+* [#632](/bounswe/bounswe2024group1/pull/632) - Add Code Snippets to Question
+  * Reviewed and approved code snippet implementation
