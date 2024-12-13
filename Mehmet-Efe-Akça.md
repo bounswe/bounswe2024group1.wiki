@@ -14,6 +14,10 @@ I've been doing full-stack software engineering including mobile for 4.5 years. 
 
 - React/React-Native
 - TypeScript
+
+## Personal Efforts
+
+My personal efforts page is [here](https://github.com/bounswe/bounswe2024group1/wiki/Efe's-Personal-Efforts)
 - Rust
 - Electron
 - Tauri
