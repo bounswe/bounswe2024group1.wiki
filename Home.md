@@ -1,6 +1,8 @@
 Welcome to the bounswe2024group1 wiki!
 # [Welcome 🏡](https://github.com/bounswe/bounswe2024group1/wiki)
 
+The URL for our production deployment is: https://programming-languages-forum-psrb6.ondigitalocean.app/
+
 ### [Meeting Notes 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/451-Meeting-Notes)
 *  [Meeting Note 9 - 10.12.2024 ](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Note-9)
 *  [Meeting Note 8 - 03.12.2024 ](https://github.com/bounswe/bounswe2024group1/wiki/Meeting-Note-8)
