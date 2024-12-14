@@ -1,3 +1,11 @@
+## Week 11: (10 - 16 December)
+
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| [Add Fallback for Missing Profile Pictures](https://github.com/bounswe/bounswe2024group1/issues/679) | Frontend| 1 hour | 1 hour     |
+| [Fix Accessibility Issues](https://github.com/bounswe/bounswe2024group1/issues/644) | Frontend| 1 hour | 2 hours     |
+| [Implement Edit Question Functionality](https://github.com/bounswe/bounswe2024group1/issues/641) | Frontend| 3 hours       | 5 hours |
+
 ## Week 10: (3 - 9 December)
 
 | Task       | Type     | Estimated Time | Time Taken |
