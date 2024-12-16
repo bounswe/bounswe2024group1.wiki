@@ -19,7 +19,7 @@ Source of truth for this requirements document is [in Google docs](https://docs.
 
 - **Computer Science Term**: Entities as defined in Wikidata: technical term; word or phrase that is part of computer science terminology (Q66747126)
 
-- **Software Library**: Entities as defined in Wikidata: collection of non-volatile resources used by computer programs, often for software development (Q188860)
+- **Software Library**: Entities as defined in Wikidata: a collection of non-volatile resources used by computer programs, often for software development (Q188860)
 
 - **User Defined Tag**: A User-created Tag that contains a name, and a description.
 
@@ -61,7 +61,7 @@ Source of truth for this requirements document is [in Google docs](https://docs.
       - 1.1.2.1. Upon registration, a Registered User shall receive a verification email.
       - 1.1.2.2. A Registered User shall be able to verify their email through the aforementioned verification email.
       - 1.1.2.3. A User must verify their email before signing in.
-      - 1.1.2.4. The Registered User shall be able to resend the verification email upon trying to sign in before verification.
+      - 1.1.2.4. The Registered User shall be able to resend the verification email when trying to sign in before verification.
     - #### 1.1.3. Personal Information
 
       - 1.1.3.1. Registered Users shall be able to add a short Bio of at most 200 characters, specify their gender (male, female, or neither), and add the labels for the Tag(s) they are following.
@@ -87,14 +87,17 @@ Source of truth for this requirements document is [in Google docs](https://docs.
         - 1.2.1.2.3. Following count
         - 1.2.1.2.4. Question count
         - 1.2.1.2.5. Answer count.
+      - 1.2.1.3. If a Registered User does not have a profile picture uploaded, the System shall display a default placeholder profile picture.
+      - 1.2.1.4. Reputation Points shall be calculated as the sum of the Ratings of a Registered User's Questions and Answers. Reputation Points shall be updated in real time as Questions and Answers are rated.
     - #### 1.2.2. Editing
 
       - 1.2.2.1. Profile Owners shall be able to edit their profile pictures by uploading profile pictures.
-      - 1.2.2.2. Profile Owners shall be able to edit the personal information on their profile page including bio.
+      - 1.2.2.2. Profile Owners shall be able to edit their personal information including bio.
     - #### 1.2.3. Content Listing
 
-      - 1.2.3.1. All Users shall be able to see the Questions and Answers by the Profile Owner in reverse chronological order.
-      - 1.2.3.2. Registered Users shall be able to view the respective pages of the Questions and Answers by the Profile Owner through the 
+      - 1.2.3.1. All Users shall be able to view the Questions and Answers by the Profile Owner in reverse chronological order.
+      - 1.2.3.2. Registered Users shall be able to view the respective pages of the Questions and Answers by the Profile Owner.
+      - 1.2.3.3. The System shall provide an API endpoint that returns all Questions and Answers created by a specific Registered User.
     - #### 1.2.4. Interaction
 
       - 1.2.4.1. Registered Users shall be able to follow and unfollow the Profile Owner.
@@ -115,6 +118,7 @@ Source of truth for this requirements document is [in Google docs](https://docs.
         - 1.3.3.1.1. Questions associated with tags that have the keyword in their name 
         - 1.3.3.1.2. Questions that have the keyword in the title or the description
       - 1.3.3.2. All Users shall be able to filter the results of their search to retrieve questions with different Difficulty Levels.
+      - 1.3.3.3. All Users shall be able to filter the results of their search to retrieve Questions with different Difficulty Levels. The Difficulty Levels available are 'Easy', 'Medium', and 'Hard'.
     - #### 1.3.4. Profile Search
 
       - 1.3.4.1. All Users shall be able to search for Registered Users with keywords that match on:
@@ -135,9 +139,11 @@ Source of truth for this requirements document is [in Google docs](https://docs.
       - 1.4.1.1. The Feed shall be shown to all Users upon entry to the System.
       - 1.4.1.2. Registered Users shall be able to choose between two sections of the Feed: Top Rated, or Recommended.
       - 1.4.1.3. Guests shall only be able to see the Top Rated Feed.
+      - 1.4.1.4. All Users shall be able to view Top Rated Questions in reverse Rating order. Additionally, Registered Users shall have the option to sort Questions by 'Recent' or 'Top-Rated' in the Feed.
     - #### 1.4.2. Recommended
 
       - 1.4.2.1. Registered Users shall see recommended Questions based on Questions they previously upvoted and Registered Users that they follow.
+      - 1.4.2.2. The recommended Questions shall also include Questions from Tags and Users followed by the Registered User, sorted by relevance.
     - #### 1.4.3. Top Rated
 
       - 1.4.3.1. Registered Users shall see top rated Questions in reverse Rating order (i.e. most upvoted Question at the top).
@@ -147,6 +153,7 @@ Source of truth for this requirements document is [in Google docs](https://docs.
       - 1.4.4.2. Registered Users shall be able to rate Questions from the Feed.
       - 1.4.4.3. Registered Users shall be able to bookmark Questions from the Feed.
       - 1.4.4.4. All Users shall be able to filter the Questions in their Feed by Tag.
+      - 1.4.4.5. The System shall ensure that a Registered User can bookmark each Question only once.
   - ### 1.5. Tag Page
 
     - #### 1.5.1. Tag Types
@@ -186,6 +193,7 @@ Source of truth for this requirements document is [in Google docs](https://docs.
       - 1.5.6.1. Registered Users shall be able to create Tags with:
         - 1.5.6.1.1. a name
         - 1.5.6.1.2. a description
+      - 1.5.6.2. The System shall limit the creation of Tags to ensure that duplicate or unnecessary Tags are not created. The name of the Tag must be unique within the System.
     - #### 1.5.7. Question Listing
 
       - 1.5.7.1. All Users shall be able to view “Top Rated” Questions tagged with a given Tag.
@@ -196,7 +204,10 @@ Source of truth for this requirements document is [in Google docs](https://docs.
     - #### 1.5.8. Interaction
 
       - 1.5.8.1. Registered Users shall be able to follow and unfollow a Tag
-      - 1.5.8.2. Registered Users shall be able to create a new Question linked to the Tag from the Tag Page
+      - 1.5.8.2. Registered Users shall be able to create a new Question linked to the Tag from the Tag Page.
+      - 1.5.8.3. Users will be redirected to Tag Page upon clicking on Tag Badge.
+      - 1.5.8.4. The System shall ensure that the 'following' status for Tags is accurately returned when retrieving Tag details.
+      - 1.5.8.5. The System shall correctly calculate and display the follower count for each Tag.
   - ### 1.6. Question Page
 
     - #### 1.6.1. Creation
@@ -209,6 +220,8 @@ Source of truth for this requirements document is [in Google docs](https://docs.
         - 1.6.1.1.5. (optional) executable or non-executable code snippets
         - 1.6.1.1.6. (optional) multiple tags 
       - 1.6.1.2. Registered Users shall be able to link a Tag with their Question.
+      - 1.6.1.3. Registered Users shall be able to run snippets in the preview for their questions before posting.
+      - 1.6.1.4. Registered Users shall be able to preview their Question content, including Markdown formatting and executable code snippets, before posting.
     - #### 1.6.2. Deletion
 
       - 1.6.2.1. Registered Users shall be able to delete their Questions.
@@ -240,8 +253,8 @@ Source of truth for this requirements document is [in Google docs](https://docs.
         - 1.6.6.2.5. Java
         - 1.6.6.2.6. JavaScript
         - 1.6.6.2.7. Python 3
-      - 1.6.6.3. Registered Users shall be able to execute executable code snippets inside Question descriptions, Answer descriptions, and their Answer preview.
-      - 1.6.6.4. Registered Users shall be able to run snippets in other answers and through the preview for their own answer.
+      - 1.6.6.3. Registered Users shall be able to run snippets in other answers and through the preview for their own answer.
+      - 1.6.6.4. Registered Users shall be able to write executable code snippets in the descriptions of Questions, Answers, and previews.
 ## 2. System Requirements
 
   - ### 2.1. Wikidata API
@@ -292,6 +305,7 @@ Source of truth for this requirements document is [in Google docs](https://docs.
       - 2.5.5.1. The System shall validate all User-provided inputs to not exceed 100,000 characters.
       - 2.5.5.2. The System shall limit the size of images that can be uploaded for a Question within 10MB.
       - 2.5.5.3. The System shall limit all uploaded images within 10MB including pictures in the Profile, Question description and Answer.
+      - 2.5.5.4. The System shall include predefined mock data for development, testing, and demonstration purposes.
   - ### 2.6. Personalized Recommendation System
 
     - #### 2.6.1. Recommended Content
@@ -330,6 +344,8 @@ Source of truth for this requirements document is [in Google docs](https://docs.
     - #### 3.2.3. The Platform language shall be English.
 
     - #### 3.2.4. The Platform shall support UTF-8 character encoding.
+
+    - #### 3.2.5. The System shall provide a Home Page optimized for mobile platforms, displaying personalized content based on the User's preferences and interactions.
 
   - ### 3.3. Versioning
 
