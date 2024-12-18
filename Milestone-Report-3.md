@@ -168,19 +168,32 @@ Scenarios can be found on the links:
 
 ## Individual Contributions
 
-### Member: <Example>
+### Member: Enes Baser
 - **Responsibilities**:
-  - Summarize key responsibilities.
+  - Worked on backend development & maintenance for the project..
 - **Main Contributions**:
-  - Highlight primary tasks and achievements.
-- **API Contributions**:
-  - Example endpoint with usage, request, and response.
+  - Reviewed all backend related issues, pull requests and unit tests. Managed backend service flows and reviewed new endpoints and maintained quality of previous endpoints..
 - **Code-Related Significant Issues**:
-  - List issues resolved or reviewed.
+  - * [(Backend) Question difficulty rating endpoint](https://github.com/bounswe/bounswe2024group1/issues/590)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/637)
+	* [(Backend) Fix incorrect question count in GET /search/tagst](https://github.com/bounswe/bounswe2024group1/issues/591)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/597)
+	* [ (Backend) Retrieve questions and answers in user profile](https://github.com/bounswe/bounswe2024group1/issues/598)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/599)
+	* [  (Backend) Fix Code Execution results returning 200](https://github.com/bounswe/bounswe2024group1/issues/603)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/625)
+	*  [ (Backend) GET /users/{id}/followed-tags returning tags a user follows](https://github.com/bounswe/bounswe2024group1/issues/604)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/628)
+	* [(Backend) Return difficulty of questions in searchQuestions and getQuestionById](https://github.com/bounswe/bounswe2024group1/issues/611)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/626)
+	* [(Backend) Implement Reputation Point Feature](https://github.com/bounswe/bounswe2024group1/issues/642)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/643)
+	* [(Backend) Retrieve tags in sorted order based on question count linked to that tag](https://github.com/bounswe/bounswe2024group1/issues/653)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/654)
+	* [(Backend) Tag Creation will be limited](https://github.com/bounswe/bounswe2024group1/issues/657)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/654)
 - **Management-Related Significant Issues**:
-  - Outline non-code contributions (e.g., documentation, testing).
-- **Pull Requests**:
-  - List major PRs created and reviewed.
+  - Dealed with testing strategy of backend and tools in order to generate test coverage report.
+- **Pull Requests**: 
+  - Personal Pull Requests linked with related issues above. 
+- **Unit Tests**:
+Unit tests are implemented for the backend services as follows :
+
+  - Authentication Service
+  - User Service
+  - Question Service
+  - Also integrated the test report tool into backend to see visual content of test coverage result in proper format.
 - **Additional Contributions**:
-  - Any extra work worth noting.
+  
 
