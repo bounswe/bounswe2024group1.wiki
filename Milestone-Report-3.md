@@ -6,36 +6,6 @@ This report outlines the progress, achievements, challenges, and reflections fro
 ---
 
 ## Executive Summary
-<!-- Provide a detailed summary of your project status with subheaders -->
-### Project Overview
-- Summarize the project's goals and scope.
-- Highlight how the project aligns with customer requirements and expectations.
-
-### Key Deliverables
-- **Software Package**: Fully developed, tested, and deployed software.
-- **Documentation**: Includes API documentation, manuals, and project reports.
-- **Artifacts**: Software design documents, UML diagrams, and user scenarios.
-
-### Current Status
-- The software has been deployed successfully.
-- All critical requirements have been addressed and tested.
-- Final integration and validation of the system are complete.
-
-### Key Achievements
-- List major accomplishments during this milestone.
-  - Successful deployment.
-  - Completion of user-specific requirements.
-  - Enhanced system stability and performance.
-
-### Remaining Tasks
-- Note any minor pending issues, with plans for resolution.
-
-### Lessons Learned
-- Highlight key lessons learned throughout the project lifecycle.
-
----
-
-## Progress Based on Teamwork
 
 ### Project Status
 <!-- Summarize the current state of the project. -->
@@ -48,6 +18,15 @@ This report outlines the progress, achievements, challenges, and reflections fro
 - **Deviations**:
   - Note any deviations from the original plan and justify them.
 
+### Project Deliverables
+| **Deliverable** | **Status** |
+| --------------- | ---------- |
+| [Github Repository](#) | Completed ✔️ |
+| [Deployed Application](#) | Completed ✔️ |
+| [Software Design Documents](#) | Completed ✔️ |
+| [Meeting Notes](#) | Completed ✔️ |
+| [API Documentation](#) | Completed ✔️ |
+
 ### Final Release Notes
 <!-- Summarize updates and fixes in the final release. -->
 - **Release Version**: `0.9.0`
@@ -57,9 +36,7 @@ This report outlines the progress, achievements, challenges, and reflections fro
 - **Known Issues**:
   - List any known but unresolved issues.
 
----
-
-## Changes to Development Process
+### Changes to the Development Process
 - **Improved API Consistency and Functionality**:
 As the group noticed some API behavior inconsistencies, the backend team focused on refining endpoints to ensure proper alignment with system requirements. These changes significantly reduced API errors and streamlined the frontend and mobile integrations. Examples include:
 
@@ -96,9 +73,7 @@ These process improvements mainly had impact on the listed aspects of the projec
   - Faster Development Cycles: A cleaner workflow and focused documentation minimized delays caused by unclear requirements or technical debt.
 
 
----
-
-## Final Milestone Demo Reflections
+### Final Milestone Demo Reflections
 <!-- Reflect on the demo and lessons learned. -->
 - **What Went Well**:
   - Summarize successful aspects of the demo.
@@ -109,20 +84,22 @@ These process improvements mainly had impact on the listed aspects of the projec
 
 ---
 
-## Deliverables Summary
+## Progress Based on Teamwork
 
-### 1. Project Deliverables
-| **Deliverable** | **Status** |
-| --------------- | ---------- |
-| [Github Repository](#) | Completed ✔️ |
-| [Deployed Application](#) | Completed ✔️ |
-| [Software Design Documents](#) | Completed ✔️ |
-| [Meeting Notes](#) | Completed ✔️ |
-| [API Documentation](#) | Completed ✔️ |
+### Worked Performed by Team Members
 
----
+## Summary of Work Performed by Each Team Member
 
-### 2. Addressed Requirements
+| **Team Member**       | **Group/Subgroup**       | **Responsibilities**                                                                 | **Main Contributions**                                                                                                    | **Pull Requests**                                                                                 | **Significant Issues Addressed**                                                                  | **Unit Tests**                           |
+|-----------------------|--------------------------|------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|-----------------------------------------|
+| Mehmet Efe Akça       | Backend                  | API development, bug fixes, backend testing                                        | - Implemented sorting endpoints<br>- Fixed tag-related bugs ([#667](https://github.com/bounswe/bounswe2024group1/issues/667), [#681](https://github.com/bounswe/bounswe2024group1/issues/681))<br>- Backend reputation point system ([#642](https://github.com/bounswe/bounswe2024group1/issues/642)) | [#630](https://github.com/bounswe/bounswe2024group1/pulls/630)                                  | Resolved API inconsistency, added performance optimizations                                       | Added backend unit tests for API endpoints |
+| Nazire Ata            | Frontend                 | Frontend development, accessibility improvements                                   | - Addressed accessibility standards ([#644](https://github.com/bounswe/bounswe2024group1/issues/644))<br>- Enhanced tag previews and fallback mechanisms ([#633](https://github.com/bounswe/bounswe2024group1/issues/633), [#679](https://github.com/bounswe/bounswe2024group1/issues/679)) | [#679](https://github.com/bounswe/bounswe2024group1/pulls/679)                                  | Improved WCAG compliance, fixed broken UI components                                             | Added unit tests for tag previews and error handling |
+| Atakan Yaşar          | Mobile                   | Mobile UI development, feature additions                                           | - Implemented profile pages and home filters ([#666](https://github.com/bounswe/bounswe2024group1/issues/666), [#650](https://github.com/bounswe/bounswe2024group1/issues/650))<br>- Improved mobile UI elements ([#663](https://github.com/bounswe/bounswe2024group1/issues/663)) | [#650](https://github.com/bounswe/bounswe2024group1/pulls/650)                                  | Addressed UI responsiveness, filter functionality                                               | Added mobile-specific unit tests          |
+| Aslı Gök             | Documentation/Frontend    | Scenario documentation, frontend fixes                                              | - Wrote test scenarios ([#658](https://github.com/bounswe/bounswe2024group1/issues/658))<br>- Fixed frontend UI issues ([#636](https://github.com/bounswe/bounswe2024group1/issues/636))                                     | [#636](https://github.com/bounswe/bounswe2024group1/pulls/636)                                  | Improved UI clarity and tag handling                                                           | Assisted in frontend testing              |
+| Enes Baser            | Backend                  | Backend data handling, feature implementations                                     | - Added backend support for tag sorting ([#653](https://github.com/bounswe/bounswe2024group1/issues/653))<br>- Resolved bookmark bugs ([#638](https://github.com/bounswe/bounswe2024group1/issues/638))                      | [#638](https://github.com/bounswe/bounswe2024group1/pulls/638)                                  | Fixed backend inconsistencies, improved queries                                                | Wrote unit tests for new backend features  |
+| Çağatay Çolak            | Backend                  |   |  |  |  | |
+| Tarık Can Özden            | Backend                  |   |  |  |  | |
+### Addressed Requirements
 
 | **Requirement**                  | **Status**        |
 | -------------------------------- | ----------------- |
@@ -132,7 +109,7 @@ These process improvements mainly had impact on the listed aspects of the projec
 
 ---
 
-### 3. API Endpoints
+### API Endpoints
 <!-- List API endpoints and link to API documentation. -->
 - **API Documentation**: [Link to API Docs](#)
 - **Example Endpoints**:
