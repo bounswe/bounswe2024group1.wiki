@@ -152,8 +152,36 @@ Scenarios can be found on the links:
 
 ### Manuals
 - **User Manual**: Instructions for end-users.
-- **System Manual**: System requirements, installation steps, and emulator usage.
+- **System Manual**: 
+  - **System Requirements**
+	- We have `./frontend`, `./backend` and `./mobile` directories that each contain the respective codebase for the frontend, backend and mobile applications. Prerequisites for running and testing application are as follows :
+	   - **Git**: Ensure that Git is installed on your system to clone the repository.
+	   -  **Docker 2.20.0 or above**: Ensure that Docker is installed on your system to run and test the application.
+	 -  **1. Cloning the Repository**
 
+		-   Open a terminal or command prompt and navigate to the directory where you want to store the project.
+		-   Clone the repository using Git:  
+		    `git clone <repository-url>`  
+		-   After cloning, navigate into the repository root directory:   
+		    `cd <repository-name>` 
+	    
+
+	 -  **2. Installing Docker**
+	
+		-   Download and install Docker Desktop (2.20.0 or above) from the official website: [Docker Official Website](https://www.docker.com/).
+		-   Follow the installation instructions for your operating system.
+		-   Verify the installation by running:   
+		    `docker --version`    
+		-   Ensure Docker is running before proceeding to the next steps.
+	  -  **3. Setting Up and Running the Application**
+
+			-   Navigate to the root folder of the project:   
+			    `cd ./<repository-name>` 
+			    
+			-   Start the application using Docker Compose: 
+			    `docker compose up -d` 
+			    
+			-   This command will build and deploy the containers for the frontend, backend in detached mode.
 ### UI/UX Artifacts
 - **UI Designs**:
   - Link to user interface code and screenshots.
