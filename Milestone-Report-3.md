@@ -128,12 +128,9 @@ These process improvements mainly had impact on the listed aspects of the projec
 We adhered to WCAG 2.2 guidelines, focusing on screen reader support, semantic HTML, and improved contrast ratios. Features include fallback mechanisms for missing assets and enhanced navigation structures.
 
 ### Scenarios
-- **Scenario Overview**: A user navigates the platform to discover, filter, and engage with relevant technical questions.
-  - **Key Features**:
-    - User views trending questions sorted by relevance.
-    - User applies difficulty filters and follows preferred tags.
-    - Code snippets and previews enhance question clarity.
-  - **Outcome**: Seamless user experience that enhances knowledge discovery.
+Scenarios can be found on the links:
+- [Scenario & Mockups](https://github.com/bounswe/bounswe2024group1/wiki/Scenario-Mockups)
+- [Additional Scenario & Mockups](https://github.com/bounswe/bounswe2024group1/wiki/Additional-Scenario-&-Mockups)
 
 ---
 
