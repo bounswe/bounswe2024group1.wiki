@@ -29,6 +29,7 @@
 * [Domain‐Specific Features](https://github.com/bounswe/bounswe2024group1/wiki/Domain%E2%80%90Specific-Features)
 
 ### Milestone 3 🎯
+* [Milestone Report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Report-3)
 * [Additional Scenario & Mockups](https://github.com/bounswe/bounswe2024group1/wiki/Additional-Scenario-&-Mockups)
 * [Final Milestone Presentation Scenario](https://github.com/bounswe/bounswe2024group1/wiki/Final-Milestone-Scenario)
 
