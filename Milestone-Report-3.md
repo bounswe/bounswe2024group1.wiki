@@ -60,11 +60,41 @@ This report outlines the progress, achievements, challenges, and reflections fro
 ---
 
 ## Changes to Development Process
-<!-- Describe improvements or changes to the development process. -->
-- **Changes Made**:
-  - Describe changes implemented based on previous feedback or milestones.
-- **Impact**:
-  - Explain how the changes improved the project.
+- **Improved API Consistency and Functionality**:
+As the group noticed some API behavior inconsistencies, the backend team focused on refining endpoints to ensure proper alignment with system requirements. These changes significantly reduced API errors and streamlined the frontend and mobile integrations. Examples include:
+
+  - Fixing the GetTagDetails endpoint to ensure accurate "following" status (Issue #667).
+  - Resolving issues with user-specific data retrievals, such as bookmarks and follower counts (Issues #630, #681).
+- **Focus on User Experience (UX) and Accessibility**:
+The frontend team prioritized addressing UX and accessibility issues identified during testing and demo sessions. These efforts brought the application closer to compliance with WCAG 2.2 standards, improving user usability. Key improvements include:
+
+  - Adding fallback images for missing profile pictures (Issue #679).
+  - Fixing accessibility-related issues such as tab navigation and image alt text (Issue #644).
+  - Implementing UX enhancements like code snippet previews and a smoother tag badge navigation experience (Issues #631, #687).
+- **Data-Driven Enhancements**:
+To improve user engagement and personalization, the team introduced features leveraging backend capabilities. These changes provided a more tailored and functional user experience during demos:
+
+  - Sorting questions based on top-rated or recent activity (Issue #662).
+  - Implementing personalized question recommendations by prioritizing questions from followed users and tags (Issues #689, #627).
+  - Adding mock data to simulate a realistic user experience (Issue #683).
+
+- **Improved Development and Testing Workflow**:
+The team addressed critical workflow challenges, especially in testing and deployment. These improvements minimized bugs and provided clearer visibility into project status for all stakeholders:
+
+  - Enhanced Test Coverage: Unit, integration, and system-level tests were generated for backend, frontend, and mobile components (Issue #686).
+  - Final Release Notes: A structured process for summarizing updates and known issues was introduced for the final release (Issue #684).
+
+- **Streamlined Documentation**
+The team adopted a more structured approach to documentation to ensure all artifacts were complete and accessible:
+
+  - Documented all UX design decisions and user scenarios to highlight core functionalities (Issues #658, #689).
+- **Comments on Changes:**
+These process improvements mainly had impact on the listed aspects of the project:
+
+  - Reduced Integration Issues: Backend fixes and improved testing reduced friction for frontend and mobile teams.
+  - Enhanced Customer Satisfaction: UX improvements addressed critical customer feedback from the previous demo.
+  - Faster Development Cycles: A cleaner workflow and focused documentation minimized delays caused by unclear requirements or technical debt.
+
 
 ---
 
