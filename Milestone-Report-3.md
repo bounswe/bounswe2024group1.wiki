@@ -115,22 +115,25 @@ These process improvements mainly had impact on the listed aspects of the projec
 - **Example Endpoints**:
   - **POST /api/v1/questions**: Create a question.
   - **GET /api/v1/tags**: Fetch tags.
+## User Interface / User Experience
+### Links to Code
+- [Frontend UI Code](https://github.com/bounswe/bounswe2024group1/tree/main/frontend)
+- [Mobile UI Code](https://github.com/bounswe/bounswe2024group1/tree/main/mobile)
 
----
+### Screenshots of Implemented Interfaces
+![Web Interface Screenshot](link-to-web-screenshot)
+![Mobile Interface Screenshot](link-to-mobile-screenshot)
 
-## Testing and Deployment
+### W3C Standards
+We adhered to WCAG 2.2 guidelines, focusing on screen reader support, semantic HTML, and improved contrast ratios. Features include fallback mechanisms for missing assets and enhanced navigation structures.
 
-### Testing
-- **General Test Plan**: Link to testing plan.
-- **Test Reports**:
-  - [Backend Test Report](#)
-  - [Frontend Test Report](#)
-  - [Mobile Test Report](#)
-
-### Deployment
-- **Deployed Application**: Link to deployed system.
-- **Build Instructions**:
-  - Include Docker instructions and database setup details.
+### Scenarios
+- **Scenario Overview**: A user navigates the platform to discover, filter, and engage with relevant technical questions.
+  - **Key Features**:
+    - User views trending questions sorted by relevance.
+    - User applies difficulty filters and follows preferred tags.
+    - Code snippets and previews enhance question clarity.
+  - **Outcome**: Seamless user experience that enhances knowledge discovery.
 
 ---
 
