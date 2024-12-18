@@ -115,19 +115,33 @@ These process improvements mainly had impact on the listed aspects of the projec
 - **Example Endpoints**:
   - **POST /api/v1/questions**: Create a question.
   - **GET /api/v1/tags**: Fetch tags.
+
+
 ## User Interface / User Experience
 ### Links to Code
 - [Frontend UI Code](https://github.com/bounswe/bounswe2024group1/tree/main/frontend)
 - [Mobile UI Code](https://github.com/bounswe/bounswe2024group1/tree/main/mobile)
 
 ### Screenshots of Implemented Interfaces
-![Web Interface Screenshot](link-to-web-screenshot)
-![Mobile Interface Screenshot](link-to-mobile-screenshot)
+[Web Interface](https://github.com/bounswe/bounswe2024group1/wiki/Additional-Scenario-&-Mockups) can be easily seen in our Mockups.
+Here are the Mobile Interface screenshots:
 
 ### W3C Standards
-We adhered to WCAG 2.2 guidelines, focusing on screen reader support, semantic HTML, and improved contrast ratios. Features include fallback mechanisms for missing assets and enhanced navigation structures.
+Our team placed a strong emphasis on meeting W3C standards, particularly focusing on accessibility and usability to ensure a seamless user experience. Key improvements aligned with WCAG 2.2 guidelines included:
+
+- **Improved Screen Reader Compatibility:**
+All web components now include proper ARIA attributes to enhance accessibility for users relying on assistive technologies. For instance, form inputs and buttons have descriptive labels to ensure navigation clarity.
+- **Keyboard Navigation:**
+The navigation flow has been optimized for keyboard-only users. Users can now efficiently navigate between interactive components using Tab and Shift+Tab without loss of focus.
+- **Color Contrast Adjustments:**
+Text contrast and button designs were adjusted to meet WCAG's minimum contrast ratio requirements. This improves readability for users with visual impairments.
+- **Fallback Mechanisms:**
+Visual content, such as profile pictures and tag badges, includes fallback options (e.g., placeholder images or text alternatives) when primary resources fail to load.
+- **Responsive Design:**
+The UI adheres to responsive design principles, ensuring a consistent and accessible experience across web, mobile, and tablet devices. This includes proper viewport handling and content scaling.
 
 ### Scenarios
+We created many scenarios throughout the semester, The first one was to showcase the functionalities we were planning to implement, and the second document was to showcase the domain-specificity of our application. The scenarios capture the seamless integration of frontend, backend, and mobile components while emphasizing accessibility improvements. Each step was validated with test cases to ensure consistency and performance.
 Scenarios can be found on the links:
 - [Scenario & Mockups](https://github.com/bounswe/bounswe2024group1/wiki/Scenario-Mockups)
 - [Additional Scenario & Mockups](https://github.com/bounswe/bounswe2024group1/wiki/Additional-Scenario-&-Mockups)
