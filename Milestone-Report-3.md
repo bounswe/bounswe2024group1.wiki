@@ -225,3 +225,93 @@ Unit tests are implemented for the backend services as follows :
 - **Additional Contributions**:
   
 
+### Member: Nazire Ata
+### Nazire Ata
+- **Responsibilities**
+  My main responsibility was in the front-end team. I was also responsible for updating most of the documentation to keep up with our decisions.
+
+- **Main Contributions**
+  In the front-end part, I implemented many features in the Question Page, namely the code snippets, previews, difficulty rating, and Question edit functionality. I was also responsible for Accessibility issues in the Web and Mobile application design. I manually checked every page we had, and fixed the related accessibility issues.
+  For the documentation, I added due dates on our project roadmap right when we got the feedback related to it. I created some additional [Scenarios & Mockups] to showcase our domain-specific features and updated our requirements to have our newly made decisions properly documented.
+
+
+- **Code-Related Significant Issues**
+  - Issues that resolved:
+	* [[Frontend] Tag Badge Link Issue #687](https://github.com/bounswe/bounswe2024group1/issues/687)[:link:PR](https://github.com/bounswe/bounswe2024group1/pull/688)
+	* [[Frontend] Add Fallback for Missing Profile Pictures #679](https://github.com/bounswe/bounswe2024group1/issues/679)[:link:PR](https://github.com/bounswe/bounswe2024group1/pull/680)
+    * [[Frontend] Accessibility Issues #644](https://github.com/bounswe/bounswe2024group1/issues/644)[:link:PR](https://github.com/bounswe/bounswe2024group1/pull/648)
+	* [[Frontend] Implement Edit Question Functionality #641](https://github.com/bounswe/bounswe2024group1/issues/641)[:link:PR](https://github.com/bounswe/bounswe2024group1/pull/675)
+	* [[Frontend] Add Preview to Questions #633](https://github.com/bounswe/bounswe2024group1/issues/633)[:link:PR](https://github.com/bounswe/bounswe2024group1/pull/634)
+   	* [[Frontend] Add Code Snippets to Questions #631](https://github.com/bounswe/bounswe2024group1/issues/631)[:link:PR](https://github.com/bounswe/bounswe2024group1/pull/632)	
+	* [[Frontend] Implement Question Difficulty Rating UI #606](https://github.com/bounswe/bounswe2024group1/issues/606)[:link:PR](https://github.com/bounswe/bounswe2024group1/pull/645)
+
+  - Issues that reviewed
+	* [[Backend] Retrieve tags in sorted order based on question count linked to that tag #653](https://github.com/bounswe/bounswe2024group1/issues/653)
+	* [[Frontend] Implement Glossary Page for Tag Subtypes #652](https://github.com/bounswe/bounswe2024group1/issues/652)
+	* [[Frontend] Show Author for Programming Language Tags #636](https://github.com/bounswe/bounswe2024group1/issues/636)
+
+
+- **Management-Related Significant Issues**
+	* [Add Due Dates to Roadmap #690](https://github.com/bounswe/bounswe2024group1/issues/690)
+	* [Create Scenarios to Depict Domain-Specifity #629](https://github.com/bounswe/bounswe2024group1/issues/629)
+	* [Update Requirements #610](https://github.com/bounswe/bounswe2024group1/issues/610)
+	
+
+
+- **Pull Requests**
+   - [ **All merged PR links** ](https://github.com/bounswe/bounswe2024group1/pulls?q=is%3Apr+is%3Aclosed+assignee%3ANazireAta+milestone%3A%22451+-+Customer+Milestone+3+-+Final+Product%22)
+  - [:link: Frontend/feature/fix tag badge routing](https://github.com/bounswe/bounswe2024group1/pull/688)
+  - [:link: Added default profile picture](https://github.com/bounswe/bounswe2024group1/pull/680)
+  - [:link: Implement Question Edit](https://github.com/bounswe/bounswe2024group1/pull/675)
+  - [:link: Fix Accessibility Issues](https://github.com/bounswe/bounswe2024group1/pull/648)
+  - [:link: Add Difficulty Rating to Questions](https://github.com/bounswe/bounswe2024group1/pull/645)
+  - [:link: Add Preview to Question](https://github.com/bounswe/bounswe2024group1/pull/634)
+  - [:link: Add Code Snippets to Question](https://github.com/bounswe/bounswe2024group1/pull/632)
+
+
+
+- **Unit Tests**
+  1. Question Difficulty Voting 
+  - want: updates difficulty counts when voting. Step by step explanation is provided below, for full implementation, see [Related PR](https://github.com/bounswe/bounswe2024group1/pull/645/files#diff-18019bb6d147f881420bfeb99ef57e0b575dfc5360846f5c1a3ab9070b4258c0)
+  - Mock Authentication Store:
+```
+vi.mocked(useAuthStore).mockReturnValue({
+  selfProfile: { id: 2 },
+  token: "mock-token",
+});
+
+```
+Render DifficultyBar Component:
+```
+render(
+  <MemoryRouter initialEntries={["/question/1"]}>
+    <Routes>
+      <Route
+        path="/question/:questionId"
+        element={
+          <DifficultyBar
+            questionId={1}
+            easyCount={5}
+            mediumCount={3}
+            hardCount={2}
+          />
+        }
+      />
+    </Routes>
+  </MemoryRouter>,
+);
+```
+Simulate Voting:
+```
+const mediumButton = screen.getByText("Medium");
+fireEvent.click(mediumButton);
+```
+Verify Updated Counts:
+```
+expect(await screen.findByText("Easy: 0 votes")).toBeInTheDocument();
+expect(await screen.findByText("Medium: 1 votes")).toBeInTheDocument();
+expect(await screen.findByText("Hard: 0 votes")).toBeInTheDocument();
+```
+2. Question Edit  [Related PR](https://github.com/bounswe/bounswe2024group1/pull/645/files#diff-18019bb6d147f881420bfeb99ef57e0b575dfc5360846f5c1a3ab9070b4258c0)
+
+
