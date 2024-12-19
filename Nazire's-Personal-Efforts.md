@@ -1,7 +1,16 @@
+## Week 12: (17 - 20 December)
+
+| Task       | Type     | Estimated Time | Time Taken |
+|------------|----------|----------------|------------|
+| [UI/UX, Standards, Scenarios](https://github.com/bounswe/bounswe2024group1/issues/712) | Documentation| 1 hour       | 1 hour |
+| [Document Changes to Development Process](https://github.com/bounswe/bounswe2024group1/issues/711) | Documentation | 1 hour | 1 hour     |
+
 ## Week 11: (10 - 16 December)
 
 | Task       | Type     | Estimated Time | Time Taken |
 |------------|----------|----------------|------------|
+| [Add Due Dates to Roadmap](https://github.com/bounswe/bounswe2024group1/issues/690) | Documentation| 1 hour | 3 hours     |
+| [Tag Badge Issue](https://github.com/bounswe/bounswe2024group1/issues/687) | Frontend| 30 minutes | 10 minutes     |
 | [Add Fallback for Missing Profile Pictures](https://github.com/bounswe/bounswe2024group1/issues/679) | Frontend| 1 hour | 1 hour     |
 | [Fix Accessibility Issues](https://github.com/bounswe/bounswe2024group1/issues/644) | Frontend| 1 hour | 2 hours     |
 | [Implement Edit Question Functionality](https://github.com/bounswe/bounswe2024group1/issues/641) | Frontend| 3 hours       | 5 hours |
