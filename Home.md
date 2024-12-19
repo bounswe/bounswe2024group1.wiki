@@ -28,6 +28,7 @@ The URL for our production deployment is: https://programming-languages-forum-ps
 * [Lab Report-9 📝 ](https://github.com/bounswe/bounswe2024group1/wiki/Lab-Report-9)
 
 ### Milestone 3 🎯
+* [Milestone Report](https://github.com/bounswe/bounswe2024group1/wiki/Milestone-Report-3)
 * [Additional Scenario & Mockups](https://github.com/bounswe/bounswe2024group1/wiki/Additional-Scenario-&-Mockups)
 * [Final Milestone Presentation Scenario](https://github.com/bounswe/bounswe2024group1/wiki/Final-Milestone-Scenario)
 
