@@ -35,6 +35,7 @@
 * [Requirements](https://github.com/bounswe/bounswe2024group1/wiki/Requirements)
 * [Standard Implementation Documentation](https://github.com/bounswe/bounswe2024group1/wiki/WCAG-2.2-Implementation-Documentation)
 * [Software Design Diagrams ✨ ](https://github.com/bounswe/bounswe2024group1/wiki/Software-Design-Diagrams)
+* [Customer Feedback for Demo](https://github.com/bounswe/bounswe2024group1/wiki/Customer-Feedback-for-the-Milestone%E2%80%903-Demo)
 
 
 ### Milestone 2 🎯
