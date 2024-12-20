@@ -413,15 +413,30 @@ Scenarios can be found on the links:
 			    `docker compose up -d`
 
 			-   This command will build and deploy the containers for the frontend, backend in detached mode.
-### UI/UX Artifacts
-- **UI Designs**:
-  - Link to user interface code and screenshots.
-- **W3C Standards**:
-  - Details on implementing WCAG 2.2 standards.
+
+
+### Software Requirement Specification
+
+The Software Requirement Specification is available in our wiki [here](https://github.com/bounswe/bounswe2024group1/wiki/Requirements)
 
 ### Scenarios
+
+
 <!-- Describe an end-to-end scenario showcasing core features. -->
 - **Scenario**: Describe how a user interacts with the system to achieve a specific goal.
+
+Our initial scenarios and mockups are [here](https://github.com/bounswe/bounswe2024group1/wiki/Scenario-Mockups)
+
+We also have some additional scenarios and mockups [here](https://github.com/bounswe/bounswe2024group1/wiki/Additional-Scenario-&-Mockups)
+
+### Project Plan
+
+The project plan is available in Github Projects but we've also documented it in our wiki [here](https://github.com/bounswe/bounswe2024group1/wiki/Project-Plan)
+
+### Unit Tests
+
+Up-to-date unit test coverage and test report can be found [here](https://github.com/bounswe/bounswe2024group1/wiki/Frontend-Test-Report-&-Coverage)
+
 
 ---
 
