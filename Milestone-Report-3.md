@@ -134,7 +134,7 @@ These process improvements mainly had impact on the listed aspects of the projec
     ![image](https://github.com/user-attachments/assets/ba8ef97f-b41a-4287-a571-12e8ed4091ca)
 
 - **Question Page:**
-    ![image](https://github.com/user-attachments/assets/0f32ab31-0196-44a6-a74c-bf50da50ae93)    
+    ![image](https://github.com/user-attachments/assets/0f32ab31-0196-44a6-a74c-bf50da50ae93)
     ![image](https://github.com/user-attachments/assets/7fe147cb-6bc0-4041-bcc6-edc37bc49d1f)
 
 - **Answering:**
@@ -176,7 +176,7 @@ Scenarios can be found on the links:
 
 ### Manuals
 - **User Manual**: Instructions for end-users.
-- **System Manual**: 
+- **System Manual**:
   - **System Requirements**
 	- We have `./frontend`, `./backend` and `./mobile` directories that each contain the respective codebase for the frontend, backend and mobile applications. Prerequisites for running and testing application are as follows :
 	   - **Git**: Ensure that Git is installed on your system to clone the repository.
@@ -184,27 +184,27 @@ Scenarios can be found on the links:
 	 -  **1. Cloning the Repository**
 
 		-   Open a terminal or command prompt and navigate to the directory where you want to store the project.
-		-   Clone the repository using Git:  
-		    `git clone <repository-url>`  
-		-   After cloning, navigate into the repository root directory:   
-		    `cd <repository-name>` 
-	    
+		-   Clone the repository using Git:
+		    `git clone <repository-url>`
+		-   After cloning, navigate into the repository root directory:
+		    `cd <repository-name>`
+
 
 	 -  **2. Installing Docker**
-	
+
 		-   Download and install Docker Desktop (2.20.0 or above) from the official website: [Docker Official Website](https://www.docker.com/).
 		-   Follow the installation instructions for your operating system.
-		-   Verify the installation by running:   
-		    `docker --version`    
+		-   Verify the installation by running:
+		    `docker --version`
 		-   Ensure Docker is running before proceeding to the next steps.
 	  -  **3. Setting Up and Running the Application**
 
-			-   Navigate to the root folder of the project:   
-			    `cd ./<repository-name>` 
-			    
-			-   Start the application using Docker Compose: 
-			    `docker compose up -d` 
-			    
+			-   Navigate to the root folder of the project:
+			    `cd ./<repository-name>`
+
+			-   Start the application using Docker Compose:
+			    `docker compose up -d`
+
 			-   This command will build and deploy the containers for the frontend, backend in detached mode.
 ### UI/UX Artifacts
 - **UI Designs**:
@@ -237,8 +237,8 @@ Scenarios can be found on the links:
 	* [(Backend) Tag Creation will be limited](https://github.com/bounswe/bounswe2024group1/issues/657)  [:link: PR](https://github.com/bounswe/bounswe2024group1/pull/654)
 - **Management-Related Significant Issues**:
   - Dealed with testing strategy of backend and tools in order to generate test coverage report.
-- **Pull Requests**: 
-  - Personal Pull Requests linked with related issues above. 
+- **Pull Requests**:
+  - Personal Pull Requests linked with related issues above.
 - **Unit Tests**:
 Unit tests are implemented for the backend services as follows :
 
@@ -247,7 +247,7 @@ Unit tests are implemented for the backend services as follows :
   - Question Service
   - Also integrated the test report tool into backend to see visual content of test coverage result in proper format.
 - **Additional Contributions**:
-  
+
 
 ### Member: Nazire Ata
 ### Nazire Ata
@@ -266,7 +266,7 @@ Unit tests are implemented for the backend services as follows :
     * [[Frontend] Accessibility Issues #644](https://github.com/bounswe/bounswe2024group1/issues/644)[:link:PR](https://github.com/bounswe/bounswe2024group1/pull/648)
 	* [[Frontend] Implement Edit Question Functionality #641](https://github.com/bounswe/bounswe2024group1/issues/641)[:link:PR](https://github.com/bounswe/bounswe2024group1/pull/675)
 	* [[Frontend] Add Preview to Questions #633](https://github.com/bounswe/bounswe2024group1/issues/633)[:link:PR](https://github.com/bounswe/bounswe2024group1/pull/634)
-   	* [[Frontend] Add Code Snippets to Questions #631](https://github.com/bounswe/bounswe2024group1/issues/631)[:link:PR](https://github.com/bounswe/bounswe2024group1/pull/632)	
+   	* [[Frontend] Add Code Snippets to Questions #631](https://github.com/bounswe/bounswe2024group1/issues/631)[:link:PR](https://github.com/bounswe/bounswe2024group1/pull/632)
 	* [[Frontend] Implement Question Difficulty Rating UI #606](https://github.com/bounswe/bounswe2024group1/issues/606)[:link:PR](https://github.com/bounswe/bounswe2024group1/pull/645)
 
   - Issues that reviewed
@@ -279,7 +279,7 @@ Unit tests are implemented for the backend services as follows :
 	* [Add Due Dates to Roadmap #690](https://github.com/bounswe/bounswe2024group1/issues/690)
 	* [Create Scenarios to Depict Domain-Specifity #629](https://github.com/bounswe/bounswe2024group1/issues/629)
 	* [Update Requirements #610](https://github.com/bounswe/bounswe2024group1/issues/610)
-	
+
 
 
 - **Pull Requests**
@@ -295,7 +295,7 @@ Unit tests are implemented for the backend services as follows :
 
 
 - **Unit Tests**
-  1. Question Difficulty Voting 
+  1. Question Difficulty Voting
   - want: updates difficulty counts when voting. Step by step explanation is provided below, for full implementation, see [Related PR](https://github.com/bounswe/bounswe2024group1/pull/645/files#diff-18019bb6d147f881420bfeb99ef57e0b575dfc5360846f5c1a3ab9070b4258c0)
   - Mock Authentication Store:
 ```
@@ -350,7 +350,7 @@ Throughout this milestone, I served as a full-stack developer with a strong focu
 - Contributing to frontend development with a focus on search functionality and UX improvements
 - Serving as the lead code reviewer for frontend pull requests, ensuring code quality and consistency
 - Coordinating cross-team efforts by working closely with both backend and frontend teams
-  - In particular, I had a major role in planning for milestone 3. My tasks included coordinating the creation of issues and their completion by team members. Consistently checking the progress of the issues and ensuring that the team was on track for the final product. I have created a major part of the issues for the milestone 3.
+  - In particular, I had a major role in planning for milestone 3. My tasks included coordinating the creation of issues and their completion by team members. Consistently checking the progress of the issues and ensuring that the team was on track for the final product.
 
 I played a crucial role in ensuring our application remained stable and performant while new features were continuously integrated and deployed. My position as the frontend code reviewer helped maintain high standards across our codebase and facilitated knowledge sharing among team members.
 
