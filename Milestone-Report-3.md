@@ -707,6 +707,7 @@ I played a crucial role in ensuring our application remained stable and performa
    - [#647 - [Deploy] Deploy to main](https://github.com/bounswe/bounswe2024group1/pull/647)
    - [#623 - [Deploy] Deploy to Production](https://github.com/bounswe/bounswe2024group1/pull/623)
    - [#616 - [Devops] Add Frontend type checking to CI](https://github.com/bounswe/bounswe2024group1/pull/616)
+   - [#714 - [Devops] Add Frontend Tests, Fix Coverage, Update API Docs](https://github.com/bounswe/bounswe2024group1/pull/714)
 
 2. Backend Implementation
    - [#707 - [Backend] Fix related questions](https://github.com/bounswe/bounswe2024group1/pull/707)
