@@ -314,4 +314,154 @@ expect(await screen.findByText("Hard: 0 votes")).toBeInTheDocument();
 ```
 2. Question Edit  [Related PR](https://github.com/bounswe/bounswe2024group1/pull/645/files#diff-18019bb6d147f881420bfeb99ef57e0b575dfc5360846f5c1a3ab9070b4258c0)
 
+# Individual Contribution Report
+
+## Mehmet Efe Akça
+**Name:** Mehmet Efe Akça
+**Responsibilities:** Backend, DevOps, Frontend
+
+## **Responsibilities**
+Throughout this milestone, I served as a full-stack developer with a strong focus on DevOps. My primary responsibilities included:
+
+- Managing and migrating our deployment infrastructure on DigitalOcean
+- Implementing and maintaining CI/CD pipelines
+- Fixing key backend bugs like missing data in tag details and incorrect data schemas in question-related endpoints
+- Contributing to frontend development with a focus on search functionality and UX improvements
+- Serving as the lead code reviewer for frontend pull requests, ensuring code quality and consistency
+- Coordinating cross-team efforts by working closely with both backend and frontend teams
+  - In particular, I had a major role in planning for milestone 3. My tasks included coordinating the creation of issues and their completion by team members. Consistently checking the progress of the issues and ensuring that the team was on track for the final product. I have created a major part of the issues for the milestone 3.
+
+I played a crucial role in ensuring our application remained stable and performant while new features were continuously integrated and deployed. My position as the frontend code reviewer helped maintain high standards across our codebase and facilitated knowledge sharing among team members.
+
+## **Main Contributions**
+
+### Code-Related Significant Issues
+1. Backend Development
+   - [#667 - GetTagDetails Endpoint Always Returns following false](https://github.com/bounswe/bounswe2024group1/issues/667)
+   - [#619 - Make QuestionDTOs consistent](https://github.com/bounswe/bounswe2024group1/issues/619)
+
+2. Frontend Implementation
+   - [#617 - Implement Question Search](https://github.com/bounswe/bounswe2024group1/issues/617)
+   - [#605 - Add difficulty level display to Question card](https://github.com/bounswe/bounswe2024group1/issues/605)
+   - [#602 - Show followed tags in profile](https://github.com/bounswe/bounswe2024group1/issues/602)
+   - [#601 - Implement Difficulty Level Filter on the Search Page](https://github.com/bounswe/bounswe2024group1/issues/601)
+   - [#600 - Implement Difficulty Filter on the Tag Page](https://github.com/bounswe/bounswe2024group1/issues/600)
+   - [#588 - Improve User Guiding for Code Block Syntax](https://github.com/bounswe/bounswe2024group1/issues/588)
+
+3. DevOps
+   - [#622 - Migrate to new DigitalOcean account](https://github.com/bounswe/bounswe2024group1/issues/622)
+   - [#614 - Run type-checking in CI](https://github.com/bounswe/bounswe2024group1/issues/614)
+
+### Management-Related Significant Issues
+- [#710 - Milestone 3 Report](https://github.com/bounswe/bounswe2024group1/issues/710)
+- [#649 - Document Final Presentation Plan](https://github.com/bounswe/bounswe2024group1/issues/649)
+- [#587 - Document Testing Strategies](https://github.com/bounswe/bounswe2024group1/issues/587)
+- [#583 - Document Primary Features](https://github.com/bounswe/bounswe2024group1/issues/583)
+- [#577 - Milestone 2 Report](https://github.com/bounswe/bounswe2024group1/issues/577)
+
+### **Pull Requests**
+1. Infrastructure & Deployment
+   - [#708 - Deploy](https://github.com/bounswe/bounswe2024group1/pull/708)
+   - [#699 - [Deploy] Test deploy](https://github.com/bounswe/bounswe2024group1/pull/699)
+   - [#678 - [Deploy] Test deploy](https://github.com/bounswe/bounswe2024group1/pull/678)
+   - [#671 - [Deploy] Test deploy](https://github.com/bounswe/bounswe2024group1/pull/671)
+   - [#670 - [DevOps] Migrate DigitalOcean account](https://github.com/bounswe/bounswe2024group1/pull/670)
+   - [#647 - [Deploy] Deploy to main](https://github.com/bounswe/bounswe2024group1/pull/647)
+   - [#623 - [Deploy] Deploy to Production](https://github.com/bounswe/bounswe2024group1/pull/623)
+   - [#616 - [Devops] Add Frontend type checking to CI](https://github.com/bounswe/bounswe2024group1/pull/616)
+
+2. Backend Implementation
+   - [#707 - [Backend] Fix related questions](https://github.com/bounswe/bounswe2024group1/pull/707)
+   - [#682 - [Backend] Fix follower count in Tags](https://github.com/bounswe/bounswe2024group1/pull/682)
+   - [#677 - [Backend] Fix Self Following Field in Tag Details](https://github.com/bounswe/bounswe2024group1/pull/677)
+   - [#676 - fix(backend): fix incompatible question type returned from TagDetails](https://github.com/bounswe/bounswe2024group1/pull/676)
+   - [#620 - [Backend] Fix question DTO field](https://github.com/bounswe/bounswe2024group1/pull/620)
+
+3. Frontend Implementation
+   - [#703 - [Hotfix] Fix some backend/frontend bugs](https://github.com/bounswe/bounswe2024group1/pull/703)
+   - [#698 - [Frontend] Implement some UX improvements](https://github.com/bounswe/bounswe2024group1/pull/698)
+   - [#696 - [Frontend] Fix Bookmarks Page](https://github.com/bounswe/bounswe2024group1/pull/696)
+   - [#646 - [Frontend] Followed tags in profile](https://github.com/bounswe/bounswe2024group1/pull/646)
+   - [#621 - [Frontend] Implement Difficulty Filter in the Question Search Page](https://github.com/bounswe/bounswe2024group1/pull/621)
+   - [#618 - [Frontend] Add Difficulty Level in Question Card](https://github.com/bounswe/bounswe2024group1/pull/618)
+   - [#615 - [Frontend] Implement Question search](https://github.com/bounswe/bounswe2024group1/pull/615)
+   - [#613 - [Frontend] Implement Code Block Popover](https://github.com/bounswe/bounswe2024group1/pull/613)
+   - [#612 - [Frontend] Add difficulty filter to Tag Page](https://github.com/bounswe/bounswe2024group1/pull/612)
+
+4. Documentation
+   - [#582 - [Lab] Lab 8](https://github.com/bounswe/bounswe2024group1/pull/582)
+
+### Unit Tests
+I have implemented comprehensive test suites for several frontend components:
+
+1. Tag Component Tests (`Tag.test.tsx`)
+   - Renders tag information correctly (name, description, logo)
+   - Shows 'See all questions' link with correct href
+   - Shows create question link when authenticated
+   - Hides create question link when not authenticated
+   - Renders image with correct alt and title attributes
+
+2. Tags Page Tests (`Tags.test.tsx`)
+   - Renders tags list correctly
+   - Displays loading state
+   - Displays error state
+   - Shows create tag button
+   - Loads more tags when scrolling
+   - Handles empty tags list
+   - Updates search results when query changes
+
+3. CustomAnchor Component Tests (`CustomAnchor.test.tsx`)
+   - Renders a span when no href is provided
+   - Renders an anchor with correct href when provided
+   - Navigates to tag page when tag link is clicked
+   - Navigates to question page when question link is clicked
+   - Sets correct title for tag links
+   - Sets correct title for question links
+   - Sets loading title for invalid href patterns
+
+4. SearchQuestionsList Component Tests (`SearchQuestionsList.test.tsx`)
+   - Renders search results correctly
+   - Displays loading state
+   - Displays error state
+   - Displays empty state message when no results
+   - Handles difficulty filter change
+
+Each test suite follows best practices:
+- Uses React Testing Library for DOM testing
+- Implements proper mocking of dependencies
+- Tests both success and error states
+- Verifies component behavior in different authentication states
+- Ensures proper rendering of UI elements and user interactions
+
+### Additional Information
+#### Pull Request Reviews
+I served as the main code reviewer for the frontend team during this milestone. The following is a list of PRs I've reviewed:
+
+1. Frontend Improvements
+   - [#706 - [Frontend] UX improvements](https://github.com/bounswe/bounswe2024group1/pull/706)
+   - [#697 - [Frontend] Add loading screen to TagType Page](https://github.com/bounswe/bounswe2024group1/pull/697)
+   - [#694 - [FE] Implement Glossary Page and Tag Type Pages](https://github.com/bounswe/bounswe2024group1/pull/694)
+   - [#692 - [Frontend] Use sr-only text](https://github.com/bounswe/bounswe2024group1/pull/692)
+   - [#688 - Frontend/feature/fix tag badge routing](https://github.com/bounswe/bounswe2024group1/pull/688)
+   - [#686 - [Frontend] Show reputation points in profile page](https://github.com/bounswe/bounswe2024group1/pull/686)
+   - [#684 - [Frontend] Implement Bookmark Page](https://github.com/bounswe/bounswe2024group1/pull/684)
+   - [#680 - Added default profile picture](https://github.com/bounswe/bounswe2024group1/pull/680)
+   - [#675 - Implement Question Edit](https://github.com/bounswe/bounswe2024group1/pull/675)
+   - [#674 - [Frontend] Implement Bookmark button](https://github.com/bounswe/bounswe2024group1/pull/674)
+   - [#673 - [Frontend] Show Execution Time](https://github.com/bounswe/bounswe24group1/pull/673)
+   - [#672 - [Frontend] Follow/Unfollow Tags](https://github.com/bounswe/bounswe2024group1/pull/672)
+   - [#669 - [FE] Display Author Field in the Tag Page](https://github.com/bounswe/bounswe2024group1/pull/669)
+
+2. Mobile Development
+   - [#705 - Enhance New Question and New Answer Screens](https://github.com/bounswe/bounswe2024group1/pull/705)
+   - [#665 - [Mobile] Filter Questions By Difficulty](https://github.com/bounswe/bounswe2024group1/pull/665)
+   - [#640 - [Mobile] Bookmarked Questions Page and Bookmark Button on Questions](https://github.com/bounswe/bounswe2024group1/pull/640)
+
+3. Backend Development
+   - [#685 - [BACKEND] GET users/{userid} should return answers, questions, and followed tags](https://github.com/bounswe/bounswe2024group1/pull/685)
+   - [#656 - GET users/{userid} should return answers, questions, and followed tags](https://github.com/bounswe/bounswe2024group1/pull/656)
+   - [#643 - Implemented reputationPoints flow](https://github.com/bounswe/bounswe2024group1/pull/643)
+   - [#637 - Add rating for level of difficulty of a question](https://github.com/bounswe/bounswe2024group1/pull/637)
+   - [#628 - Add followed tags to users' profile responses](https://github.com/bounswe/bounswe2024group1/pull/628)
+   - [#626 - Fix question related endpoints to retrieve difficulty level](https://github.com/bounswe/bounswe2024group1/pull/626)
 
