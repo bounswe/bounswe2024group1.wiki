@@ -32,9 +32,21 @@ This report outlines the progress, achievements, challenges, and reflections fro
 - **Release Version**: `0.9.0`
 - **Tag Name**: `customer-presentation-3`
 - **Key Changes**:
-  - Highlight major additions, updates, and bug fixes.
-- **Known Issues**:
-  - List any known but unresolved issues.
+  - Added difficulty level filtering and rating for questions
+  - Implemented code block preview and execution with timing information
+  - Added bookmarking functionality and bookmarked questions page
+  - Enhanced profile pages with reputation points, followed tags, questions and answers
+  - Added tag following/unfollowing functionality
+  - Implemented question search and filtering capabilities
+  - Added glossary page and tag type pages
+  - Enhanced question creation with code snippets and previews
+  - Improved accessibility with screen reader support
+  - Added default profile pictures
+  - Implemented question editing functionality
+  - Enhanced mobile experience with home page, profile page and question cards
+  - Added sorting by followed users and recommended order
+  - Fixed various bugs in tag details, bookmarks, and API responses
+  - Improved overall UX with loading states and navigation
 
 ### Changes to the Development Process
 - **Improved API Consistency and Functionality**:
@@ -92,13 +104,14 @@ These process improvements mainly had impact on the listed aspects of the projec
 
 | **Team Member**       | **Group/Subgroup**       | **Responsibilities**                                                                 | **Main Contributions**                                                                                                    | **Pull Requests**                                                                                 | **Significant Issues Addressed**                                                                  | **Unit Tests**                           |
 |-----------------------|--------------------------|------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|-----------------------------------------|
-| Mehmet Efe Akça       | Backend                  | API development, bug fixes, backend testing                                        | - Implemented sorting endpoints<br>- Fixed tag-related bugs ([#667](https://github.com/bounswe/bounswe2024group1/issues/667), [#681](https://github.com/bounswe/bounswe2024group1/issues/681))<br>- Backend reputation point system ([#642](https://github.com/bounswe/bounswe2024group1/issues/642)) | [#630](https://github.com/bounswe/bounswe2024group1/pulls/630)                                  | Resolved API inconsistency, added performance optimizations                                       | Added backend unit tests for API endpoints |
+| Mehmet Efe Akça       | Backend, DevOps, Frontend | Full-stack development, DevOps, code review | - Fixed tag-related bugs ([#667](https://github.com/bounswe/bounswe2024group1/issues/667), [#619](https://github.com/bounswe/bounswe2024group1/issues/619))<br>- Implemented search and filtering ([#617](https://github.com/bounswe/bounswe2024group1/issues/617), [#601](https://github.com/bounswe/bounswe2024group1/issues/601))<br>- Managed deployment infrastructure ([#622](https://github.com/bounswe/bounswe2024group1/issues/622))<br>- Improved frontend UX ([#588](https://github.com/bounswe/bounswe2024group1/issues/588)) | [#708](https://github.com/bounswe/bounswe2024group1/pull/708), [#703](https://github.com/bounswe/bounswe2024group1/pull/703), [#677](https://github.com/bounswe/bounswe2024group1/pull/677), [#615](https://github.com/bounswe/bounswe2024group1/pull/615) | Led milestone planning, fixed critical bugs, improved deployment process | Added comprehensive frontend component tests for Tag, Tags Page, CustomAnchor, and SearchQuestionsList |
 | Nazire Ata            | Frontend                 | Frontend development, accessibility improvements                                   | - Addressed accessibility standards ([#644](https://github.com/bounswe/bounswe2024group1/issues/644))<br>- Enhanced question previews and code snippets ([#633](https://github.com/bounswe/bounswe2024group1/issues/633), [#631](https://github.com/bounswe/bounswe2024group1/issues/631))<br>- Implemented Question Edit([#641](https://github.com/bounswe/bounswe2024group1/issues/641)) | [ **All merged PR links** ](https://github.com/bounswe/bounswe2024group1/pulls?q=is%3Apr+is%3Aclosed+assignee%3ANazireAta+milestone%3A%22451+-+Customer+Milestone+3+-+Final+Product%22) | Improved WCAG compliance, fixed broken UI components, added features to Question Page                                             | Added unit tests for question difficulty rating and question edit |
 | Atakan Yaşar          | Mobile                   | Mobile UI development, feature additions                                           | - Implemented profile pages and home filters ([#666](https://github.com/bounswe/bounswe2024group1/issues/666), [#650](https://github.com/bounswe/bounswe2024group1/issues/650))<br>- Improved mobile UI elements ([#663](https://github.com/bounswe/bounswe2024group1/issues/663)) | [#650](https://github.com/bounswe/bounswe2024group1/pulls/650)                                  | Addressed UI responsiveness, filter functionality                                               | Added mobile-specific unit tests          |
 | Aslı Gök             | Documentation/Frontend    | Scenario documentation, frontend fixes                                              | - Wrote test scenarios ([#658](https://github.com/bounswe/bounswe2024group1/issues/658))<br>- Fixed frontend UI issues ([#636](https://github.com/bounswe/bounswe2024group1/issues/636))                                     | [#636](https://github.com/bounswe/bounswe2024group1/pulls/636)                                  | Improved UI clarity and tag handling                                                           | Assisted in frontend testing              |
 | Enes Baser            | Backend                  | Backend data handling, feature implementations                                     | - Added backend support for tag sorting ([#653](https://github.com/bounswe/bounswe2024group1/issues/653))<br>-  Implemented a question difficulty rating endpoint ([#590](https://github.com/bounswe/bounswe2024group1/issues/590))<br>- Fixed incorrect question count in GET /search/tags ([#591](https://github.com/bounswe/bounswe2024group1/issues/591))<br>- Retrieved questions and answers in user profiles ([#598](https://github.com/bounswe/bounswe2024group1/issues/598))<br>-  Fixed code execution results returning 200 ([#603](https://github.com/bounswe/bounswe2024group1/issues/603))<br>-  GET /users/{id}/followed-tags now returns tags a user follows ([#604](https://github.com/bounswe/bounswe2024group1/issues/604))<br>-  Return difficulty of questions in `searchQuestions` and `getQuestionById` ([#611](https://github.com/bounswe/bounswe2024group1/issues/611))<br>- Implemented reputation point feature ([#642](https://github.com/bounswe/bounswe2024group1/issues/642))<br>-  Retrieved tags in sorted order based on question count linked to the tag ([#653](https://github.com/bounswe/bounswe2024group1/issues/653))<br>-  Limited tag creation ([#657](https://github.com/bounswe/bounswe2024group1/issues/657))                 | [🔗 All merged PR links](https://github.com/bounswe/bounswe2024group1/pulls?q=is%3Apr+assignee%3AEnesBaserr+milestone%3A%22451+-+Customer+Milestone+3+-+Final+Product%22+is%3Aclosed)                                  | Fixed backend inconsistencies, improved queries                                                | Wrote unit tests for new backend features  |
 | Çağatay Çolak            | Backend                  |   |  |  |  | |
 | Tarık Can Özden            | Backend                  |   |  |  |  | |
+
 ### Addressed Requirements
 
 | **Requirement**                  | **Status**        |
@@ -111,11 +124,153 @@ These process improvements mainly had impact on the listed aspects of the projec
 
 ### API Endpoints
 <!-- List API endpoints and link to API documentation. -->
-- **API Documentation**: [Link to API Docs](#)
+- **API Documentation**: [Link to API Docs](https://github.com/bounswe/bounswe2024group1/tree/main/api-docs)
+- **Link to API**: [Link to API](https://programming-languages-forum-psrb6.ondigitalocean.app/api/v1)
 - **Example Endpoints**:
-  - **POST /api/v1/questions**: Create a question.
-  - **GET /api/v1/tags**: Fetch tags.
 
+### Example API Calls
+
+#### 1. User Login
+**Endpoint**: POST /api/v1/auth/login
+**URL**: https://programming-languages-forum-psrb6.ondigitalocean.app/api/v1/auth/login
+**Content-Type**: application/json
+
+**Request Body**:
+```json
+{
+    "usernameOrEmail": "example@mail.com",
+    "password": "yourpassword123"
+}
+```
+
+**Sample Response** (200 OK):
+```json
+{
+    "status": 200,
+    "data": {
+        "token": "eyJhbGciOiJIUzI1NiIs..."
+    }
+}
+```
+
+**How to test**: Using cURL
+```bash
+curl -X POST \
+  https://programming-languages-forum-psrb6.ondigitalocean.app/api/v1/auth/login \
+  -H 'Content-Type: application/json' \
+  -d '{
+    "usernameOrEmail": "example@mail.com",
+    "password": "yourpassword123"
+}'
+```
+
+#### 2. Create a Question
+**Endpoint**: POST /api/v1/questions
+**URL**: https://programming-languages-forum-psrb6.ondigitalocean.app/api/v1/questions
+**Content-Type**: application/json
+**Authorization**: Bearer Token (obtained from login)
+
+**Request Body**:
+```json
+{
+    "title": "How to implement a binary search tree in Python?",
+    "content": "I'm trying to implement a binary search tree in Python but struggling with the insertion method. Can someone explain the basic approach?",
+    "tagIds": [1, 2]  // Tag IDs for relevant topics (e.g., "python", "data-structures")
+}
+```
+
+**Sample Response** (201 Created):
+```json
+{
+  "status": 200,
+  "message": "Question created successfully",
+  "data": {
+    "id": 42,
+    "title": "How to implement a binary search tree in Python?",
+    "content": "Im trying to implement a binary search tree in Python but struggling with the insertion method. Can someone explain the basic approach?",
+    "difficulty": null,
+    "author": {
+      "id": 2,
+      "username": "mmtftr",
+      "reputationPoints": 0,
+      "profilePicture": null,
+      "name": "Mehmet Efe Akca"
+    },
+    "createdAt": "2024-12-20 13:59:31",
+    "updatedAt": "2024-12-20 13:59:31",
+    "tags": [
+      {
+        "id": 1,
+        "name": "Kotlin"
+      },
+      {
+        "id": 2,
+        "name": "Pharo"
+      }
+    ],
+    "upvoteCount": 0,
+    "downvoteCount": 0
+  },
+  "error": null
+}
+```
+
+**How to test**: Using cURL
+```bash
+curl -X POST \
+  https://programming-languages-forum-psrb6.ondigitalocean.app/api/v1/questions \
+  -H 'Content-Type: application/json' \
+  -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIs...' \
+  -d '{
+    "title": "How to implement a binary search tree in Python?",
+    "content": "I'\''m trying to implement a binary search tree in Python but struggling with the insertion method. Can someone explain the basic approach?",
+    "tagIds": [1, 2]
+}'
+```
+
+#### 3. Get Answers for a Question
+**Endpoint**: GET /api/v1/questions/{questionId}/answers
+**URL**: https://programming-languages-forum-psrb6.ondigitalocean.app/api/v1/questions/10/answers
+**Method**: GET
+
+**Sample Response** (200 OK):
+```json
+{
+    "status": 200,
+    "data": {
+        "items": [
+            {
+                "id": 456,
+                "content": "Here's how you can implement a binary search tree...",
+                "createdAt": "2024-03-20T11:00:00Z",
+                "author": {
+                    "id": 789,
+                    "username": "pythonexpert"
+                }
+            }
+        ],
+        "totalPages": 1
+    }
+}
+```
+
+**How to test**: Using cURL
+```bash
+curl -X GET \
+  https://programming-languages-forum-psrb6.ondigitalocean.app/api/v1/questions/10/answers
+```
+
+Note: Replace the following placeholder values with actual data:
+- `example@mail.com` and `yourpassword123` with valid login credentials
+- The Bearer token in the authorization header with the token received from login
+- Question ID (123) with an actual question ID
+- Tag IDs [1, 2] with actual tag IDs from the system
+
+#### Postman Collections
+
+You may find the Postman collections in the backend directory.
+
+- **Link to Documentations**: We have documentation on how to use the collections [here](https://github.com/bounswe/bounswe2024group1/blob/main/backend/src/main/resources/postman_collection/README.md)
 
 ## User Interface / User Experience
 ### Links to Code
