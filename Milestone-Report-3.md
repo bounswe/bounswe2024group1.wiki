@@ -124,6 +124,7 @@ These process improvements mainly had impact on the listed aspects of the projec
 
 ### Screenshots of Implemented Interfaces
 <details><summary>Web Interface</summary>
+Note that not all features are showcased here. For more, visit our digitalocean app.
 - **Home Page:**
     ![image](https://github.com/user-attachments/assets/d311b437-b309-4beb-be0f-f43f1928160c)
 
@@ -145,9 +146,30 @@ These process improvements mainly had impact on the listed aspects of the projec
 
 - **Question Search:**
     ![image](https://github.com/user-attachments/assets/c0605fdf-8abc-4b95-97f5-92f7765262e3)
+</details>
+<details><summary>Mobile Interface</summary>
+Note that not all features are showcased here. For more, download our mobile app.
+
+- **Home Page:**
+    
+![WhatsApp Image 2024-12-20 at 16 38 31_16603331](https://github.com/user-attachments/assets/9491e277-1980-4f33-a297-5dcd4b29a5fa)
+![WhatsApp Image 2024-12-20 at 16 38 30_38bf39ae](https://github.com/user-attachments/assets/17690a05-6a8d-4efc-a3b0-f511854320a9)
 
 
+- **Profile Page:**
+    ![WhatsApp Image 2024-12-20 at 16 38 31_4b74d09f](https://github.com/user-attachments/assets/28afa372-1c81-491f-949a-605d2c93e615)
 
+- **Tag Page**
+    ![WhatsApp Image 2024-12-20 at 16 38 30_6076ec3a](https://github.com/user-attachments/assets/d9a611f3-2e7c-4b17-b374-66ed2ad2198e)
+
+- **Question Page and Answers:**
+    ![WhatsApp Image 2024-12-20 at 16 38 31_283ac127](https://github.com/user-attachments/assets/b58d8d1f-45e8-48b3-9883-193e07c1cfcf)
+
+- **Tag Search:**
+    ![WhatsApp Image 2024-12-20 at 16 38 30_5da8ecfc](https://github.com/user-attachments/assets/63c7f6cf-d609-44eb-9321-137d27fe4a3e)
+
+- **Question Search:**
+    ![image](https://github.com/user-attachments/assets/c0605fdf-8abc-4b95-97f5-92f7765262e3)
 </details>
 
 ### W3C Standards
