@@ -941,3 +941,44 @@ My contributions to the project's third milestone include writing endpoints for 
 
 **Pull Requests**
 * [Implement GET users/{userId}(#685)](https://github.com/bounswe/bounswe2024group1/pull/685)
+
+
+### Atakan Yaşar
+
+#### Main Contributions
+- Developed and enhanced various mobile components, including the New Question and New Answer screens, Profile Page, and Home Page.
+- Designed mobile-specific UI elements, such as the Question Card and Difficulty Filter for Questions.
+- Implemented the Follow/Unfollow Tag feature and the functionality to bookmark questions, ensuring unique bookmarks for each user and question.
+- Enhanced the backend by fixing bugs related to bookmarks and implementing APIs for fetching bookmarked questions.
+- Worked on the sorting of questions in a recommended order for improved user experience.
+- Contributed to the overall customer milestone by delivering key features and optimizations for the mobile app and backend services.
+
+#### Issues
+- [#705 - [Mobile] Enhance New Question and New Answer Screens](https://github.com/bounswe/bounswe2024group1/pull/705)
+- [#700 - [Mobile] Sort Questions in Recommended Order](https://github.com/bounswe/bounswe2024group1/pull/700)
+- [#666 - [Mobile] Create Profile Page](https://github.com/bounswe/bounswe2024group1/pull/666)
+- [#663 - [Mobile] Design Question Card for Mobile](https://github.com/bounswe/bounswe2024group1/pull/663)
+- [#660 - [Mobile] Difficulty Filter For Questions](https://github.com/bounswe/bounswe2024group1/pull/660)
+- [#651 - [Mobile] Implement Home Page](https://github.com/bounswe/bounswe2024group1/pull/651)
+- [#650 - [Mobile] Follow/Unfollow Tag](https://github.com/bounswe/bounswe2024group1/pull/650)
+- [#638 - [Backend] Bookmarks Should Be Unique to User and Question](https://github.com/bounswe/bounswe2024group1/pull/638)
+- [#630 - [Backend] GET /questions/bookmarked - Should Get User's bookmarks](https://github.com/bounswe/bounswe2024group1/pull/630)
+
+#### Pull Requests
+- [#705 - [Mobile] Enhance New Question and New Answer Screens](https://github.com/bounswe/bounswe2024group1/pull/705)
+- [#701 - [Mobile] Sort Recommended Order](https://github.com/bounswe/bounswe2024group1/pull/701)
+- [#695 - [Mobile] Profile Page](https://github.com/bounswe/bounswe2024group1/pull/695)
+- [#668 - [Mobile] Follow/Unfollow Tag](https://github.com/bounswe/bounswe2024group1/pull/668)
+- [#665 - [Mobile] Filter Questions By Difficulty](https://github.com/bounswe/bounswe2024group1/pull/665)
+- [#664 - [Mobile] Design Question Card](https://github.com/bounswe/bounswe2024group1/pull/664)
+- [#659 - [Mobile] Home Page](https://github.com/bounswe/bounswe2024group1/pull/659)
+- [#640 - [Mobile] Bookmarked Questions Page and Bookmark Button on Questions](https://github.com/bounswe/bounswe2024group1/pull/640)
+- [#639 - [BE] Fix/638-bookmark](https://github.com/bounswe/bounswe2024group1/pull/639)
+- [#635 - [BE] Feature/630 get bookmarked questions](https://github.com/bounswe/bounswe2024group1/pull/635)
+
+#### API Contributions
+- [#638 - [Backend] Bookmarks Should Be Unique to User and Question](https://github.com/bounswe/bounswe2024group1/pull/638): Fixed issue with bookmarks being non-unique across users and questions.
+- [#630 - [Backend] GET /questions/bookmarked - Should Get User's bookmarks](https://github.com/bounswe/bounswe2024group1/pull/630): Implemented API to fetch a user's bookmarked questions.
+
+
+
