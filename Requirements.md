@@ -159,6 +159,13 @@ Source of truth for this requirements document is [in Google docs](https://docs.
     - #### 1.5.1. Tag Types
 
       - 1.5.1.1. All tags will be one of the following: Programming Language, Programming Paradigm, Computer Science Term, Software Library, or User Defined Tag
+      - 1.5.1.2. The tag types will have their own dedicated pages.
+      - 1.5.1.3. All Users shall be able to view information about a Tag Type such as:
+        - 1.5.1.3.1. its name,
+        - 1.5.1.3.2. its description,
+        - 1.5.1.3.3. a list of all tags under this category
+      - 1.5.1.4. All Users shall be able to view and navigate to these Tag Type Pages.
+
     - #### 1.5.2. Programming Language Tag
 
       - 1.5.2.1. All Users shall be able to view information about a Programming Language Tag such as;
@@ -255,6 +262,16 @@ Source of truth for this requirements document is [in Google docs](https://docs.
         - 1.6.6.2.7. Python 3
       - 1.6.6.3. Registered Users shall be able to run snippets in other answers and through the preview for their own answer.
       - 1.6.6.4. Registered Users shall be able to write executable code snippets in the descriptions of Questions, Answers, and previews.
+
+ - ### 1.7. Glossary Page
+   - 1.7.1. The Glossary Page shall be accessible from the navigation bar for all Users.
+   - 1.7.2. The page shall display information about Tag Types.
+   - 1.7.3. Each tag type will have the following:
+	- 1.7.3.1. Tag Type Name: The name of the tag type (e.g., Programming Language, Programming Paradigm).
+	- 1.7.3.2. Short Information: A brief description of the tag type.
+	- 1.7.3.3. Tag Count: The total number of tags under this category.
+
+
 ## 2. System Requirements
 
   - ### 2.1. Wikidata API
