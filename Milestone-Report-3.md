@@ -380,40 +380,133 @@ Scenarios can be found on the links:
 ---
 
 ## Project Artifacts
-
 ### Manuals
-- **User Manual**: Instructions for end-users.
-- **System Manual**:
-  - **System Requirements**
-	- We have `./frontend`, `./backend` and `./mobile` directories that each contain the respective codebase for the frontend, backend and mobile applications. Prerequisites for running and testing application are as follows :
-	   - **Git**: Ensure that Git is installed on your system to clone the repository.
-	   -  **Docker 2.20.0 or above**: Ensure that Docker is installed on your system to run and test the application.
-	 -  **1. Cloning the Repository**
 
-		-   Open a terminal or command prompt and navigate to the directory where you want to store the project.
-		-   Clone the repository using Git:
-		    `git clone <repository-url>`
-		-   After cloning, navigate into the repository root directory:
-		    `cd <repository-name>`
+#### User Manual
+The Programming Languages Forum allows users to:
+
+- **Account Management**
+  - Register with username, email, password, name, surname, country and experience level
+  - Verify email through verification link
+  - Sign in with email and password
+  - Reset password through recovery email
+  - Edit profile information including bio and profile picture
+
+- **Content Interaction**
+  - Create questions with title, description, difficulty level, optional photos and code snippets
+  - Answer questions with formatted text and code snippets
+  - Upvote/downvote questions and answers
+  - Follow tags to stay updated on topics
+  - Search questions and tags
+  - View user profiles showing reputation points, followers, questions and answers
+
+- **Code Features**
+  - Write executable code snippets in C and C#
+  - Preview and run code before posting
+  - Copy links to questions
+
+#### System Manual
+
+##### Prerequisites
+**Web Application:**
+- Git for version control
+- Docker Desktop 2.20.0+ (required for both development and production)
+  - Minimum 4GB RAM allocated to Docker
+  - 10GB free disk space
+- Node.js v20.12.1+ (optional, for local development without Docker)
+- DigitalOcean CLI (for deployment)
+
+**Mobile Application:**
+- Node.js v20.12.1+ and npm 10.2.0+
+- Expo CLI (`npm install -g expo-cli`)
+- Android Studio (for Android development)
+  - Minimum 8GB RAM
+  - Android SDK Platform 34
+  - Android SDK Build-Tools 34.0.0
+  - Android Emulator with API 34 image
+- Xcode 15+ (for iOS development, macOS only)
+  - Minimum macOS 13.0+
+  - iOS Simulator 17.0+
+- Expo Go app on physical devices (for testing without emulators)
 
 
-	 -  **2. Installing Docker**
+##### Installation Instructions
 
-		-   Download and install Docker Desktop (2.20.0 or above) from the official website: [Docker Official Website](https://www.docker.com/).
-		-   Follow the installation instructions for your operating system.
-		-   Verify the installation by running:
-		    `docker --version`
-		-   Ensure Docker is running before proceeding to the next steps.
-	  -  **3. Setting Up and Running the Application**
+**Prerequisites Installation:**
+1. Install [Docker Desktop 2.20.0+](https://docs.docker.com/desktop/)
+2. Install [Node.js v20.12.1+](https://nodejs.org/en)
+3. Install [DigitalOcean CLI](https://docs.digitalocean.com/reference/doctl/how-to/install/)
 
-			-   Navigate to the root folder of the project:
-			    `cd ./<repository-name>`
+**Web Application Setup:**
+1. Clone the repository:   ```bash
+   git clone https://github.com/bounswe/bounswe2024group1.git
+   cd bounswe2024group1   ```
 
-			-   Start the application using Docker Compose:
-			    `docker compose up -d`
+2. Development Mode:   ```bash
+   docker compose -f dev.yml up --watch   ```
+   Access the application at http://localhost:5173
 
-			-   This command will build and deploy the containers for the frontend, backend in detached mode.
+3. Production-like Mode:   ```bash
+   docker compose up -d   ```
+   Access the application at http://localhost:80
 
+**Mobile Application Setup:**
+1. Navigate to the mobile directory:   ```bash
+   cd mobile   ```
+
+2. Install dependencies:   ```bash
+   npm install   ```
+
+3. Start the development server:   ```bash
+   npx expo start   ```
+
+4. Choose your preferred method to run the app:
+   - Press 'a' for Android emulator
+   - Press 'i' for iOS simulator (macOS only)
+   - Scan QR code with Expo Go app on your device
+
+##### Emulator Setup Instructions
+
+**Android Emulator Setup:**
+1. Open Android Studio
+2. Go to Tools > Device Manager
+3. Click "Create Device"
+4. Select a device definition (e.g., Pixel 7)
+5. Download and select API 34 system image
+6. Complete the device creation
+7. Launch emulator before running the app
+
+**iOS Simulator Setup:**
+1. Install Xcode from the Mac App Store
+2. Open Xcode > Preferences > Locations
+3. Install Command Line Tools if prompted
+4. Open Simulator app (Xcode > Open Developer Tool > Simulator)
+5. Choose desired iOS device (Hardware > Device)
+
+##### Common Issues and Solutions
+
+1. **Docker Compose Installation Error ("yarn install --immutable")**
+   - Error: "lockfile would have been modified by this install"
+   - Solution: Run `yarn install` in the frontend/ folder
+
+2. **Port Allocation Conflicts**
+   - Error: "port is already allocated"
+   - Solution:
+     - Check running containers with `docker ps`
+     - Stop conflicting services
+     - Required ports: 8081, 8080, 80 (production), 5173 (development)
+
+3. **File Path Issues**
+   - Error: "no such file or directory"
+   - Solution: Ensure all docker compose commands are run from the root folder
+   - Run yarn commands from the frontend folder
+
+##### Additional Resources
+
+- Frontend documentation: [Frontend README](https://github.com/bounswe/bounswe2024group1/blob/main/frontend/README.md)
+- Backend documentation: [Backend README](https://github.com/bounswe/bounswe2024group1/blob/main/backend/README.md)
+- Mobile documentation: [Mobile README](https://github.com/bounswe/bounswe2024group1/blob/main/mobile/README.md)
+- API Documentation: Available at localhost:8081 when running the development setup
 
 ### Software Requirement Specification
 
