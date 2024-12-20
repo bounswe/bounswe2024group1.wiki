@@ -33,11 +33,11 @@ This report outlines the progress, achievements, challenges, and reflections fro
 ### Project Deliverables
 | **Deliverable** | **Status** |
 | --------------- | ---------- |
-| [Github Repository](#) | Completed ✔️ |
-| [Deployed Application](#) | Completed ✔️ |
-| [Software Design Documents](#) | Completed ✔️ |
-| [Meeting Notes](#) | Completed ✔️ |
-| [API Documentation](#) | Completed ✔️ |
+| [Github Repository](https://github.com/bounswe/bounswe2024group1) | Completed ✔️ |
+| [Deployed Application](https://programming-languages-forum-psrb6.ondigitalocean.app/) | Completed ✔️ |
+| [Software Design Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Software-Design-Diagrams) | Completed ✔️ |
+| [Meeting Notes](https://github.com/bounswe/bounswe2024group1/wiki/451-Meeting-Notes) | Completed ✔️ |
+| [API Documentation](https://github.com/bounswe/bounswe2024group1/tree/main/api-docs#readme) | Completed ✔️ |
 
 ### Final Release Notes
 <!-- Summarize updates and fixes in the final release. -->
