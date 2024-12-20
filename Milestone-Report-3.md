@@ -38,6 +38,7 @@ This report outlines the progress, achievements, challenges, and reflections fro
 | [Software Design Diagrams](https://github.com/bounswe/bounswe2024group1/wiki/Software-Design-Diagrams) | Completed ✔️ |
 | [Meeting Notes](https://github.com/bounswe/bounswe2024group1/wiki/451-Meeting-Notes) | Completed ✔️ |
 | [API Documentation](https://github.com/bounswe/bounswe2024group1/tree/main/api-docs#readme) | Completed ✔️ |
+| [Project Plan](https://github.com/orgs/bounswe/projects/73/views/5?query=sort%3Aupdated-desc+is%3Aopen&sortedBy%5Bdirection%5D=&sortedBy%5BcolumnId%5D=)| Completed ✔️ |
 
 ### Final Release Notes
 <!-- Summarize updates and fixes in the final release. -->
@@ -138,7 +139,7 @@ These process improvements mainly had impact on the listed aspects of the projec
 | 1.6 - Question Page | Complete ✅ | Question creation, listing and details pages implemented including markdown preview, code snippet execution, tag linking |
 | 2.1 - Wikidata API | Complete ✅ | Wikidata API integration for tag data and photo retrieval |
 | 2.2 - Feed | Partially Complete 🔄 | Top-rated questions and recent questions implemented |
-| 2.3 - Search | Not Started ❌ | Tag graph search not implemented |
+| 2.3 - Search | Partially Complete 🔄 | Tag graph search not implemented |
 | 2.4 - Communication | Complete ✅ | Sorting by recommended order and top rated questions implemented |
 | 2.5 - Input Validation | Complete ✅ | Sign-up validation, tag validation, question validation implemented |
 | 2.6 - Personalized Recommendation System | Partially Complete 🔄 | Recommendation works but in a different way than planned |
