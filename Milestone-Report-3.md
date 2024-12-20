@@ -98,6 +98,9 @@ These process improvements mainly had impact on the listed aspects of the projec
   - Faster Development Cycles: A cleaner workflow and focused documentation minimized delays caused by unclear requirements or technical debt.
 
 
+### Customer Feedback
+Customer feedback can be reached from [here](https://github.com/bounswe/bounswe2024group1/wiki/Customer-Feedback-for-the-Milestone%E2%80%903-Demo).
+
 ### Final Milestone Demo Reflections
 <!-- Reflect on the demo and lessons learned. -->
 - **What Went Well**:
