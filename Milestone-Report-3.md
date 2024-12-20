@@ -317,6 +317,9 @@ Note that not all features are showcased here. For more, visit our digitalocean 
 - **Glossary Page:**
     ![image](https://github.com/user-attachments/assets/b9103153-fe60-437d-94a7-2dfc8438145a)
 
+- **Tags Page:**
+![image](https://github.com/user-attachments/assets/2aee6425-bc34-439f-9fce-40bc68c6d636)
+
 - **Tag Page**
     ![image](https://github.com/user-attachments/assets/ba8ef97f-b41a-4287-a571-12e8ed4091ca)
 
@@ -332,6 +335,13 @@ Note that not all features are showcased here. For more, visit our digitalocean 
 
 - **Question Search:**
     ![image](https://github.com/user-attachments/assets/c0605fdf-8abc-4b95-97f5-92f7765262e3)
+
+- **Profile Page:**
+![Screenshot 2024-12-20 193733](https://github.com/user-attachments/assets/0fa32efc-62fb-4305-8e65-19dd537d5044)
+
+- **Bookmarks Page:**
+![Screenshot 2024-12-20 193807](https://github.com/user-attachments/assets/9e4affa6-5c2d-4c37-83fb-00ff6cbab14a)
+
 </details>
 <details><summary>Mobile Interface</summary>
 Note that not all features are showcased here. For more, download our mobile app.
