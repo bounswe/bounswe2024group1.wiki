@@ -980,5 +980,8 @@ My contributions to the project's third milestone include writing endpoints for 
 - [#638 - [Backend] Bookmarks Should Be Unique to User and Question](https://github.com/bounswe/bounswe2024group1/pull/638): Fixed issue with bookmarks being non-unique across users and questions.
 - [#630 - [Backend] GET /questions/bookmarked - Should Get User's bookmarks](https://github.com/bounswe/bounswe2024group1/pull/630): Implemented API to fetch a user's bookmarked questions.
 
+#### Unit Tests
+- [#630 Bookmark Test](https://github.com/bounswe/bounswe2024group1/pull/635/commits/eed961e841d91735a23ee4ed509b3bb45d4888ea)
+
 
 
