@@ -123,8 +123,32 @@ These process improvements mainly had impact on the listed aspects of the projec
 - [Mobile UI Code](https://github.com/bounswe/bounswe2024group1/tree/main/mobile)
 
 ### Screenshots of Implemented Interfaces
-[Web Interface](https://github.com/bounswe/bounswe2024group1/wiki/Additional-Scenario-&-Mockups) can be easily seen in our Mockups.
-Here are the Mobile Interface screenshots:
+<details><summary>Web Interface</summary>
+- **Home Page:**
+    ![image](https://github.com/user-attachments/assets/d311b437-b309-4beb-be0f-f43f1928160c)
+
+- **Glossary Page:**
+    ![image](https://github.com/user-attachments/assets/b9103153-fe60-437d-94a7-2dfc8438145a)
+
+- **Tag Page**
+    ![image](https://github.com/user-attachments/assets/ba8ef97f-b41a-4287-a571-12e8ed4091ca)
+
+- **Question Page:**
+    ![image](https://github.com/user-attachments/assets/0f32ab31-0196-44a6-a74c-bf50da50ae93)    
+    ![image](https://github.com/user-attachments/assets/7fe147cb-6bc0-4041-bcc6-edc37bc49d1f)
+
+- **Answering:**
+    ![image](https://github.com/user-attachments/assets/41733848-a0b1-443a-b6bd-6f15193e83f3)
+
+- **Tag Search:**
+    ![image](https://github.com/user-attachments/assets/34d1d79e-d19e-4fe1-9716-0409b5a34365)
+
+- **Question Search:**
+    ![image](https://github.com/user-attachments/assets/c0605fdf-8abc-4b95-97f5-92f7765262e3)
+
+
+
+</details>
 
 ### W3C Standards
 Our team placed a strong emphasis on meeting W3C standards, particularly focusing on accessibility and usability to ensure a seamless user experience. Key improvements aligned with WCAG 2.2 guidelines included:
