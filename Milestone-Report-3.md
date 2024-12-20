@@ -114,11 +114,29 @@ These process improvements mainly had impact on the listed aspects of the projec
 
 ### Addressed Requirements
 
-| **Requirement**                  | **Status**        |
-| -------------------------------- | ----------------- |
-| [Requirement 1.1 - Registration](#) | Completed ✔️      |
-| [Requirement 1.4 - Feed](#)      | Completed ✔️      |
-| ...                              | In Progress ⏳    |
+| **Requirement** | **Status** | **Notes** |
+|----------------|------------|------------|
+| 1.1 - User Authentication | Partially Complete 🔄 | All functionality for registering and logging in works, but email verification and password recovery is not implemented |
+| 1.2.2 - Profile Editing | Partially Complete 🔄 | Basic info editing works, but profile picture upload not implemented |
+| 1.2.3 - Content Listing | Complete ✅ | Basic listing works, but reverse chronological order and API endpoint pending |
+| 1.3.4 - Profile Search | Complete ✅ | Basic search works, but missing some required user information in results |
+| 1.4.4.1 - Feed | Partially Complete 🔄 | Feed is shown to all users upon entry to the system, including recommendations but only one type of Feed is implemented |
+| 1.4.4.3-5 - Bookmarking | Complete ✅ | Question bookmarking and bookmarked questions page functionality implemented |
+| 1.5 - Tags | Complete ✅ | Tag creation, listing and details pages implemented including difficulty level filtering, multiple tag types, follow/unfollow functionality |
+| 1.6 - Question Page | Complete ✅ | Question creation, listing and details pages implemented including markdown preview, code snippet execution, tag linking |
+| 2.1 - Wikidata API | Complete ✅ | Wikidata API integration for tag data and photo retrieval |
+| 2.2 - Feed | Partially Complete 🔄 | Top-rated questions and recent questions implemented |
+| 2.3 - Search | Not Started ❌ | Tag graph search not implemented |
+| 2.4 - Communication | Complete ✅ | Sorting by recommended order and top rated questions implemented |
+| 2.5 - Input Validation | Complete ✅ | Sign-up validation, tag validation, question validation implemented |
+| 2.6 - Personalized Recommendation System | Partially Complete 🔄 | Recommendation works but in a different way than planned |
+| 3.1 - Security | Complete ✅ | Basic security implemented including bcrypt and VPC configuration |
+| 3.2 - Compatibility | Complete ✅ | Android application and web interface supported |
+| 3.3 - Versioning | Complete ✅ | Semantic versioning and staging/production separation implemented |
+| 3.4 - Accessibility | Complete ✅ | WCAG standard's WCAG AA level has been achieved |
+| 3.5 - Performance and Reliability | Complete ✅ | System supports at least 200 registered users and 1000 users actively using it at the same time |
+| 3.6 - Legal and Ethical Issues | Complete ✅ | Any usage of personal information shall comply with GDPR and KVKK |
+
 
 ---
 
@@ -306,7 +324,7 @@ Note that not all features are showcased here. For more, visit our digitalocean 
 Note that not all features are showcased here. For more, download our mobile app.
 
 - **Home Page:**
-    
+
 ![WhatsApp Image 2024-12-20 at 16 38 31_16603331](https://github.com/user-attachments/assets/9491e277-1980-4f33-a297-5dcd4b29a5fa)
 ![WhatsApp Image 2024-12-20 at 16 38 30_38bf39ae](https://github.com/user-attachments/assets/17690a05-6a8d-4efc-a3b0-f511854320a9)
 
