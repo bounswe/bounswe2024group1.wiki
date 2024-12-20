@@ -338,13 +338,10 @@ expect(await screen.findByText("Hard: 0 votes")).toBeInTheDocument();
 ```
 2. Question Edit  [Related PR](https://github.com/bounswe/bounswe2024group1/pull/645/files#diff-18019bb6d147f881420bfeb99ef57e0b575dfc5360846f5c1a3ab9070b4258c0)
 
-# Individual Contribution Report
-
-## Mehmet Efe Akça
-**Name:** Mehmet Efe Akça
+### Member: Mehmet Efe Akça
 **Responsibilities:** Backend, DevOps, Frontend
 
-## **Responsibilities**
+#### **Responsibilities**
 Throughout this milestone, I served as a full-stack developer with a strong focus on DevOps. My primary responsibilities included:
 
 - Managing and migrating our deployment infrastructure on DigitalOcean
@@ -357,9 +354,9 @@ Throughout this milestone, I served as a full-stack developer with a strong focu
 
 I played a crucial role in ensuring our application remained stable and performant while new features were continuously integrated and deployed. My position as the frontend code reviewer helped maintain high standards across our codebase and facilitated knowledge sharing among team members.
 
-## **Main Contributions**
+#### **Main Contributions**
 
-### Code-Related Significant Issues
+##### Code-Related Significant Issues
 1. Backend Development
    - [#667 - GetTagDetails Endpoint Always Returns following false](https://github.com/bounswe/bounswe2024group1/issues/667)
    - [#619 - Make QuestionDTOs consistent](https://github.com/bounswe/bounswe2024group1/issues/619)
@@ -376,14 +373,14 @@ I played a crucial role in ensuring our application remained stable and performa
    - [#622 - Migrate to new DigitalOcean account](https://github.com/bounswe/bounswe2024group1/issues/622)
    - [#614 - Run type-checking in CI](https://github.com/bounswe/bounswe2024group1/issues/614)
 
-### Management-Related Significant Issues
+#### Management-Related Significant Issues
 - [#710 - Milestone 3 Report](https://github.com/bounswe/bounswe2024group1/issues/710)
 - [#649 - Document Final Presentation Plan](https://github.com/bounswe/bounswe2024group1/issues/649)
 - [#587 - Document Testing Strategies](https://github.com/bounswe/bounswe2024group1/issues/587)
 - [#583 - Document Primary Features](https://github.com/bounswe/bounswe2024group1/issues/583)
 - [#577 - Milestone 2 Report](https://github.com/bounswe/bounswe2024group1/issues/577)
 
-### **Pull Requests**
+#### **Pull Requests**
 1. Infrastructure & Deployment
    - [#708 - Deploy](https://github.com/bounswe/bounswe2024group1/pull/708)
    - [#699 - [Deploy] Test deploy](https://github.com/bounswe/bounswe2024group1/pull/699)
@@ -415,7 +412,7 @@ I played a crucial role in ensuring our application remained stable and performa
 4. Documentation
    - [#582 - [Lab] Lab 8](https://github.com/bounswe/bounswe2024group1/pull/582)
 
-### Unit Tests
+#### Unit Tests
 I have implemented comprehensive test suites for several frontend components:
 
 1. Tag Component Tests (`Tag.test.tsx`)
@@ -457,7 +454,7 @@ Each test suite follows best practices:
 - Verifies component behavior in different authentication states
 - Ensures proper rendering of UI elements and user interactions
 
-### Additional Information
+#### Additional Information
 #### Pull Request Reviews
 I served as the main code reviewer for the frontend team during this milestone. The following is a list of PRs I've reviewed:
 
@@ -488,4 +485,3 @@ I served as the main code reviewer for the frontend team during this milestone. 
    - [#637 - Add rating for level of difficulty of a question](https://github.com/bounswe/bounswe2024group1/pull/637)
    - [#628 - Add followed tags to users' profile responses](https://github.com/bounswe/bounswe2024group1/pull/628)
    - [#626 - Fix question related endpoints to retrieve difficulty level](https://github.com/bounswe/bounswe2024group1/pull/626)
-
