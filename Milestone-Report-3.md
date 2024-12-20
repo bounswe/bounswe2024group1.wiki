@@ -10,13 +10,25 @@ This report outlines the progress, achievements, challenges, and reflections fro
 ### Project Status
 <!-- Summarize the current state of the project. -->
 - **Completed Features**:
-  - List completed features here.
-- **In Progress**:
-  - List ongoing tasks and their status.
+  - User authentication and authorization
+  - Question creation, editing, and viewing with code snippets
+  - Tag system with following/unfollowing functionality
+  - Bookmarking questions and bookmarked questions page
+  - Question difficulty rating and filtering
+  - Profile pages with reputation points and activity history
+  - Search and filtering capabilities
+  - Mobile application with core features
+  - Accessibility improvements meeting WCAG AA standards
+  - Deployment infrastructure with CI/CD pipelines
 - **Challenges**:
-  - Outline major technical or project-related challenges faced.
+  - API inconsistencies between frontend and backend requiring significant refactoring
+  - Performance optimization for large datasets and concurrent users
+  - Mobile-web feature parity maintenance
 - **Deviations**:
-  - Note any deviations from the original plan and justify them.
+  - Simplified recommendation system implementation due to time constraints
+  - Postponed email verification to focus on core functionality
+  - Modified feed implementation to focus on top-rated and recent content
+  - Adjusted tag system to include basic Wikidata integration instead of full semantic search
 
 ### Project Deliverables
 | **Deliverable** | **Status** |
