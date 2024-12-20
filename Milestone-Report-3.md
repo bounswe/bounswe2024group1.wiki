@@ -383,22 +383,24 @@ Scenarios can be found on the links:
 ### Manuals
 
 #### User Manual
-The Programming Languages Forum allows users to:
+The Programming Languages Forum usage guide is as follows:
 
 - **Account Management**
-  - Register with username, email, password, name, surname, country and experience level
-  - Verify email through verification link
-  - Sign in with email and password
-  - Reset password through recovery email
-  - Edit profile information including bio and profile picture
+  - Register with username, email, password, name, surname, country and experience level [here](https://programming-languages-forum-psrb6.ondigitalocean.app/signup)
+  - Sign in with email and password [here](https://programming-languages-forum-psrb6.ondigitalocean.app/login)
+  - Edit profile information including bio and profile picture in [your profile page](https://programming-languages-forum-psrb6.ondigitalocean.app/users/me)
+
+- **Listings**
+  - Browse the home page [here](https://programming-languages-forum-psrb6.ondigitalocean.app/) with recommended questions, tags and exercises
+  - Browse the glossary [here](https://programming-languages-forum-psrb6.ondigitalocean.app/glossary) for information on tag types
+  - Search questions and tags in [search page](https://programming-languages-forum-psrb6.ondigitalocean.app/search) (also accessible from the navbar)
+  - View user profiles showing reputation points, followers, questions and answers in [user profile page](https://programming-languages-forum-psrb6.ondigitalocean.app/users/5)
 
 - **Content Interaction**
-  - Create questions with title, description, difficulty level, optional photos and code snippets
-  - Answer questions with formatted text and code snippets
-  - Upvote/downvote questions and answers
-  - Follow tags to stay updated on topics
-  - Search questions and tags
-  - View user profiles showing reputation points, followers, questions and answers
+  - Create questions with title, description, difficulty level, optional photos and code snippets in [create question page](https://programming-languages-forum-psrb6.ondigitalocean.app/questions/new)
+  - Answer questions with formatted text and code snippets in [the question page](https://programming-languages-forum-psrb6.ondigitalocean.app/question/10)
+  - Upvote/downvote questions and answers in [the question page](https://programming-languages-forum-psrb6.ondigitalocean.app/question/10)
+  - Follow tags to stay updated on topics in [the tag page](https://programming-languages-forum-psrb6.ondigitalocean.app/tag/170)
 
 - **Code Features**
   - Write executable code snippets in C and C#
