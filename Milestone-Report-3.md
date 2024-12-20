@@ -983,5 +983,142 @@ My contributions to the project's third milestone include writing endpoints for 
 #### Unit Tests
 - [See the commit for #630](https://github.com/bounswe/bounswe2024group1/pull/635/commits/eed961e841d91735a23ee4ed509b3bb45d4888ea)
 
+### Tarik Can Ozden
+**Responsibilities:** Backend & Frontend
+
+Throughout this milestone, I worked on backend and frontend. My primary responsibilities were:
+
+- Implementing personal recommendation in backend through search queries
+- Implementing new or missing features in frontend
+- Fixing and improving frontend compontents.
+- Documenting reports, feedbacks and scenarios.
+
+
+#### **Main Contributions**
+
+##### Code-Related Significant Issues
+1. Backend Development
+   - [#689 - [Backend] Sort Questions by Users Followed for Personal Recommendation](https://github.com/bounswe/bounswe2024group1/issues/689)
+
+2. Frontend Development
+   - [#609 - [Frontend] Accessibility: Use-sr only text on non-interactive elements](https://github.com/bounswe/bounswe2024group1/issues/609)
+   - [#596 - [Frontend] Implement Tag Follow/Unfollow](https://github.com/bounswe/bounswe2024group1/issues/596)
+   - [#595 - [Frontend] Implement Bookmark button](https://github.com/bounswe/bounswe2024group1/issues/595)
+   - [#594 - [Frontend] Implement Bookmark page](https://github.com/bounswe/bounswe2024group1/issues/594)
+   - [#593 - [Frontend] Show execution time in Code Execution block](https://github.com/bounswe/bounswe2024group1/issues/593)
+   - [#592 - [Frontend] Show reputation points in Profile](https://github.com/bounswe/bounswe2024group1/issues/592)
+
+#### Noncode-Related Significant Issues
+- [#710 - Milestone 3 Report](https://github.com/bounswe/bounswe2024group1/issues/710)
+- [#709 - [Documentation] Customer Feedback for Final Milestone](https://github.com/bounswe/bounswe2024group1/issues/710)
+- [#661 - [Documentation] Lab 9 Report](https://github.com/bounswe/bounswe2024group1/issues/661)
+- [#658 - Scenario for Final Milestone](https://github.com/bounswe/bounswe2024group1/issues/658)
+- [#586 - Document Project Standards](https://github.com/bounswe/bounswe2024group1/issues/586)
+
+#### **Pull Requests**
+1. Backend Implementation
+   - [#691 - [Frontend] Sort Questions by Followed Users](https://github.com/bounswe/bounswe2024group1/pull/691)
+
+2. Frontend Implementation
+   - [#706 - [Frontend] UX Improvements](https://github.com/bounswe/bounswe2024group1/pull/706)
+   - [#697 - [Frontend] Add loading screen to TagType Page](https://github.com/bounswe/bounswe2024group1/pull/697)
+   - [#692 - [Frontend] Use sr-only text](https://github.com/bounswe/bounswe2024group1/pull/692)
+   - [#686 - [Frontend] Show reputation points in profile page](https://github.com/bounswe/bounswe2024group1/pull/686)
+   - [#684 - [Frontend] Implement Bookmark Page](https://github.com/bounswe/bounswe2024group1/pull/684)
+   - [#674 - [Frontend] Implement Bookmark button](https://github.com/bounswe/bounswe2024group1/pull/674)
+   - [#673 - [Frontend] Show Execution Time](https://github.com/bounswe/bounswe2024group1/pull/673)
+   - [#672 - [Frontend] Follow/Unfollow Tags](https://github.com/bounswe/bounswe2024group1/pull/672)
+
+
+#### Unit Tests
+I have implemented unit tests for several frontend components:
+
+1. Follow Button Test (`Tag.test.tsx`)
+   - Renders follow button for authenticated users:
+```
+    it("renders 'Follow' button for authenticated users", () => {
+    vi.mocked(useAuthStore).mockReturnValue({
+      selfProfile: { id: 1, username: "testuser", profilePicture: "test.jpg" },
+      token: "mock-token",
+    });
+
+     render(
+       <MemoryRouter initialEntries={["/tag/javascript"]}>
+         <Routes>
+           <Route path="/tag/:tagName" element={<TagPage />} />
+         </Routes>
+       </MemoryRouter>,
+     );
+
+     expect(screen.getByRole("button", { name: /follow/i })).toBeInTheDocument();
+   });
+```
+
+2. Bookmark Button Test (`question.test.tsx`)
+   - Renders bookmark button for authenticated users:
+```
+   it("renders bookmark button", () => {
+    vi.mocked(useAuthStore).mockReturnValue({
+      selfProfile: { id: 1},
+      token: "mock-token",
+    });
+    render(
+      <MemoryRouter initialEntries={["/question/1"]}>
+        <Routes>
+          <Route path="/question/:questionId" element={<QuestionPage />} />
+        </Routes>
+      </MemoryRouter>,
+    );
+
+    expect(screen.getByRole("button", { name: /bookmark/i })).toBeInTheDocument();
+  });
+```
+
+3. Bookmarks Page Tests (`bookmarks.test.tsx`)
+   - Renders bookmarked questions
+   - No accessibility violations
+```
+   it("should have no accessibility violations", async () => {
+      const router = createMemoryRouter(routeConfig, {
+        initialEntries: ["/bookmarks"],
+      });
+
+      await testAccessibility(<RouterProvider router={router} />);
+    });
+
+    it("renders bookmarked questions correctly", () => {
+      vi.mocked(useGetBookmarkedQuestions).mockReturnValue({
+        isLoading: false,
+        error: null,
+        data: {
+          data: { items: mockQuestions, totalItems: mockQuestions.length },
+        },
+      } as QueryObserverSuccessResult<unknown, GetBookmarkedQuestionsError>);
+
+      render(
+        <MemoryRouter initialEntries={["/bookmarks"]}>
+          <Routes>
+            <Route path="/bookmarks" element={<BookmarkedQuestions />} />
+          </Routes>
+        </MemoryRouter>,
+      );
+
+      expect(
+        screen.getByText(`You have ${mockQuestions.length} bookmarked questions.`),
+      ).toBeInTheDocument();
+
+      mockQuestions.forEach((question) => {
+        expect(screen.getByText(question.title)).toBeInTheDocument();
+      });
+    });
+```
+
+#### Additional Information
+#### Pull Request Reviews
+
+- [#708 - Deploy](https://github.com/bounswe/bounswe2024group1/pull/708)
+- [#703 - [Hotfix] Fix some backend/frontend bugs](https://github.com/bounswe/bounswe2024group1/pull/703)
+- [#698 - [Frontend] Implement some UX improvements](https://github.com/bounswe/bounswe2024group1/pull/698)
+
 
 
