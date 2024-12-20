@@ -1,3 +1,16 @@
+## Week 11: (3 December - 10 December)
+
+| Task                                   | Type     | Estimated Time | Time Taken |
+|----------------------------------------|----------|----------------|------------|
+| Implementing GET users/{userId} should return answer, questions for that user [#627](https://github.com/bounswe/bounswe2024group1/issues/627)
+| Backend  | 1.5 hours        | 2 hours  |
+
+## Week 10: (26 November - 3 December)
+
+| Task                                   | Type     | Estimated Time | Time Taken |
+|----------------------------------------|----------|----------------|------------|
+| Documenting domain specific features [#584](https://github.com/bounswe/bounswe2024group1/issues/584)| Documenting  | 1 hour        | 1 hour  |
+
 ## Week 9: (19 November - 26 November)
 
 | Task                                   | Type     | Estimated Time | Time Taken |
