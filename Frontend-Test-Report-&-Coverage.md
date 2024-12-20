@@ -1,18 +1,85 @@
 ## Frontend Test Reports
 
 ### Vitest UI Report
-Ran on commit `f31a032`
+Ran on commit `ed4682`
 ```
- ✓ src/App.test.tsx (1)
+  ✓ src/App.test.tsx (1)
    ✓ welcome test is shown
+ ✓ src/routes/bookmarks.test.tsx (2)
+   ✓ BookmarkedQuestions component (2)
+     ✓ should have no accessibility violations
+     ✓ renders bookmarked questions correctly
+ ✓ src/routes/create-question.test.tsx (4)
+   ✓ QuestionCreationPage (4)
+     ✓ renders the form correctly
+     ✓ shows validation errors for empty fields
+     ✓ loads tags from URL parameters
+     ✓ toggles preview mode
+ ✓ src/routes/glossary.test.tsx (3)
+   ✓ GlossaryPage (3)
+     ✓ renders glossary title correctly
+     ✓ renders tag counts and descriptions correctly
+     ✓ renders error alert when there is an error
+ ✓ src/routes/home.test.tsx (2)
+   ✓ should have no accessibility violations
+   ✓ home route renders
+ ✓ src/routes/login.test.tsx (3)
+   ✓ should have no accessibility violations
+   ✓ login calls service
+   ✓ log in button goes to /login
+ ✓ src/routes/profile.test.tsx (5)
+   ✓ Profile component (5)
+     ✓ should have no accessibility violations
+     ✓ renders loading state
+     ✓ displays user data correctly
+     ✓ allows editing and updating profile
+     ✓ shows error message on profile fetch error
+ ✓ src/routes/question.test.tsx (6) 524ms
+   ✓ QuestionPage (6) 524ms
+     ✓ should have no accessibility violations 372ms
+     ✓ renders question details correctly
+     ✓ does not render delete button for non-author
+     ✓ renders delete button for author
+     ✓ renders bookmark button
+     ✓ updates difficulty counts when voting
+ ✓ src/routes/search.test.tsx (5)
+   ✓ Search component (5)
+     ✓ should have no accessibility violations
+     ✓ renders loading state
+     ✓ renders tags correctly
+     ✓ renders no results message
+     ✓ renders error state
+ ✓ src/routes/signup.test.tsx (4) 838ms
+   ✓ should have no accessibility violations
+   ✓ signup calls service
+   ✓ signup with invalid email shows validation error
+   ✓ signup with invalid password shows validation error
+ ✓ src/routes/tag.test.tsx (2)
+   ✓ TagPage (2)
+     ✓ renders tag details correctly
+     ✓ renders 'Follow' button for authenticated users
+ ✓ src/components/AnswerCard.test.tsx (4)
+   ✓ AnswerCard (4)
+     ✓ renders answer card with correct content
+     ✓ renders author profile picture
+     ✓ renders default profile picture when author picture is not provided
+     ✓ contains correct navigation links
  ✓ src/components/Answers.test.tsx (4)
    ✓ Answers (4)
      ✓ renders answers correctly
      ✓ does not show vote buttons for unauthorized users
      ✓ shows vote buttons for authorized users
      ✓ calls upvoteAnswer when authorized user votes
- ✓ src/components/CreateAnswerForm.test.tsx (7)
-   ✓ CreateAnswerForm (7)
+ ✓ src/components/CodeSnippet.test.tsx (6)
+   ✓ CodeSnippet (6)
+     ✓ renders code snippet with correct language
+     ✓ handles code execution
+     ✓ shows loading state during execution
+     ✓ shows success output after execution
+     ✓ shows error message on execution failure
+     ✓ copies code to clipboard when copy button is clicked
+ ✓ src/components/CreateAnswerForm.test.tsx (8)
+   ✓ CreateAnswerForm (8)
      ✓ renders form elements correctly
      ✓ toggles between write and preview modes
      ✓ preview/write buttons do not submit the form
@@ -20,6 +87,7 @@ Ran on commit `f31a032`
      ✓ disables submit button when content is empty
      ✓ shows loading state while submitting
      ✓ clears textarea after successful submission
+     ✓ renders popover content when info button is clicked
  ✓ src/components/CreateTagForm.test.tsx (6)
    ✓ CreateTagForm (6)
      ✓ renders form elements correctly
@@ -36,62 +104,66 @@ Ran on commit `f31a032`
      ✓ enables the submit button when fields are filled
      ✓ displays loading state while submitting
      ✓ clears the input fields after successful submission
+ ✓ src/components/CustomAnchor.test.tsx (7)
+   ✓ CustomAnchor (7)
+     ✓ renders a span when no href is provided
+     ✓ renders an anchor with correct href when provided
+     ✓ navigates to tag page when tag link is clicked
+     ✓ navigates to question page when question link is clicked
+     ✓ sets correct title for tag links
+     ✓ sets correct title for question links
+     ✓ sets loading title for invalid href patterns
+ ✓ src/components/ExerciseCard.test.tsx (4)
+   ✓ ExerciseCard (4)
+     ✓ renders exercise card with correct content
+     ✓ renders all tags correctly
+     ✓ contains correct exercism link
+     ✓ displays difficulty label correctly
  ✓ src/components/FilterCheckbox.test.tsx (2)
    ✓ label renders text with label
    ✓ clicking on the label triggers onChange
- ✓ src/components/SearchBar.test.tsx (5) 332ms
-   ✓ SearchBar (5) 331ms
+ ✓ src/components/SearchBar.test.tsx (6) 313ms
+   ✓ SearchBar (6) 312ms
      ✓ shows tooltip on first load and hides after 3 seconds
      ✓ shows tooltip on focus after first load
      ✓ focuses search input when '/' is pressed
      ✓ focuses search input when Cmd+K is pressed
      ✓ doesn't trigger shortcuts when typing in input
- ✓ src/routes/home.test.tsx (2)
-   ✓ should have no accessibility violations
-   ✓ home route renders
- ✓ src/routes/login.test.tsx (3)
-   ✓ should have no accessibility violations
-   ✓ login calls service
-   ✓ log in button goes to /login
- ✓ src/routes/profile.test.tsx (5) 429ms
-   ✓ Profile component (5) 428ms
-     ✓ should have no accessibility violations
-     ✓ renders loading state
-     ✓ displays user data correctly
-     ✓ allows editing and updating profile
-     ✓ shows error message on profile fetch error
- ✓ src/routes/question.test.tsx (4) 482ms
-   ✓ QuestionPage (4) 481ms
-     ✓ should have no accessibility violations 402ms
-     ✓ renders question details correctly
-     ✓ does not render delete button for non-author
-     ✓ renders delete button for author
- ✓ src/routes/search.test.tsx (5)
-   ✓ Search component (5)
-     ✓ should have no accessibility violations
-     ✓ renders loading state
-     ✓ renders tags correctly
-     ✓ renders no results message
-     ✓ renders error state
- ✓ src/routes/signup.test.tsx (4) 792ms
-   ✓ should have no accessibility violations 422ms
-   ✓ signup calls service
-   ✓ signup with invalid email shows validation error
-   ✓ signup with invalid password shows validation error
- ✓ src/routes/tag.test.tsx (2)
-   ✓ TagPage (2)
-     ✓ renders tag details correctly
-     ✓ does not render 'Follow' button for unauthenticated users
+     ✓ switches search type when dropdown option is clicked
+ ✓ src/components/SearchQuestionsList.test.tsx (5)
+   ✓ SearchQuestionsList (5)
+     ✓ renders search results correctly
+     ✓ displays loading state
+     ✓ displays error state
+     ✓ displays empty state message when no results
+     ✓ handles difficulty filter change
+ ✓ src/components/Tag.test.tsx (5)
+   ✓ Tag (5)
+     ✓ renders tag information correctly
+     ✓ shows 'See all questions' link
+     ✓ shows create question link when authenticated
+     ✓ does not show create question link when not authenticated
+     ✓ renders image with correct alt and title attributes
+ ✓ src/components/Tags.test.tsx (7)
+   ✓ TagsPage (7)
+     ✓ renders tags list correctly
+     ✓ displays loading state
+     ✓ displays error state
+     ✓ shows create tag button
+     ✓ loads more tags when scrolling
+     ✓ handles empty tags list
+     ✓ updates search results when query changes
  ✓ src/components/ui/tabs.test.tsx (3)
    ✓ Tabs Accessibility (3)
      ✓ should have no accessibility violations
      ✓ should be keyboard navigable
      ✓ should have proper ARIA attributes
 
- Test Files  15 passed (15)
-      Tests  59 passed (59)
-   Start at  20:44:41
-   Duration  3.81s (transform 995ms, setup 5.95s, collect 10.22s, tests 3.64s, environment 4.74s, prepare 947ms)
+ Test Files  25 passed (25)
+      Tests  110 passed (110)
+   Start at  16:17:05
+   Duration  5.64s (transform 1.30s, setup 10.44s, collect 14.90s, tests 4.56s, environment 7.66s, prepare 1.74s)
+
 ```
 ### Coverage Report from v8
 The following is the coverage report from v8 for the frontend.
