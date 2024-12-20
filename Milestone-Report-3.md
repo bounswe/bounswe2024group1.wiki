@@ -869,3 +869,75 @@ In the documentation part, I have written user tests, some parts of the mileston
     - shows loading state while creating the tag
     - clears form inputs after successful submission
     - does not submit if fields are empty
+
+### Çağatay Çolak
+**Responsibilities:** Backend
+
+* In the third milestone, I have contributed to the backend development by implementing endpoints and ensuring their functionality with unit tests.
+
+**Main Contributions**
+My contributions to the project's third milestone include writing endpoints for the backend, documenting Domain-Specific Features for the project.
+
+
+**API Contributions**
+  - Endpoint: > GET /api/v1/users/{userid}
+  - Purpose: Improve the GET users/{userid} endpoint to return answers, questions, and followed tags for the related user.
+
+  - Implementation:
+```
+@GetMapping(value = EndpointConstants.UserEndpoints.USER_ID)
+        public ResponseEntity<GenericApiResponse<UserProfileResponseDto>> getUserById(
+                        @PathVariable(name = "id") Long id) {
+                Optional<User> user = userService.getUserById(id);
+                if (user.isPresent()) {
+                        UserProfileResponseDto userProfileResponseDto = modelMapper.map(user.get(),
+                                        UserProfileResponseDto.class);
+                        userProfileResponseDto.setReputationPoints(userService.calculateReputation(user.get()));
+                        userProfileResponseDto.setSelfFollowing(userService.selfFollowing(user.get()));
+                        List<QuestionSummaryDto> questions = questionService.findByAuthorId(id);
+                        userProfileResponseDto.setQuestions(questions);
+                        userProfileResponseDto.setQuestionCount((long) questions.size());
+                        List<GetAnswerDtoForProfile> answers = answerService.findByAnsweredBy(id);
+                        userProfileResponseDto.setAnswers(answers);
+                        userProfileResponseDto.setAnswerCount((long) answers.size());
+                        userProfileResponseDto.setFollowedTags(tagService.getFollowedTags(id));
+
+                        GenericApiResponse<UserProfileResponseDto> response = ApiResponseBuilder.buildSuccessResponse(
+                                        userProfileResponseDto.getClass(),
+                                        "User retrieved successfully",
+                                        HttpStatus.OK.value(),
+                                        userProfileResponseDto);
+                        return buildResponse(response, HttpStatus.valueOf(response.getStatus()));
+
+                } else {
+                        ErrorResponse errorResponse = ErrorResponse.builder()
+                                        .errorMessage("User not found")
+                                        .build();
+                        GenericApiResponse<UserProfileResponseDto> response = ApiResponseBuilder.buildErrorResponse(
+                                        UserProfileResponseDto.class,
+                                        "User not found",
+                                        HttpStatus.NOT_FOUND.value(),
+                                        errorResponse);
+                        return buildResponse(response, HttpStatus.valueOf(response.getStatus()));
+                }
+
+        }
+```
+
+**Code-Related Significant Issues**
+* Implement GET 627 users/{userid} [#627](https://github.com/bounswe/bounswe2024group1/issues/627)
+
+**Management-Related Significant Issues**
+* Documenting Domain-Specific Features [#584](https://github.com/bounswe/bounswe2024group1/issues/584)
+
+**Non-code related Significant Issues**
+* Documenting Domain-Specific Features [#584](https://github.com/bounswe/bounswe2024group1/issues/584)
+
+**Unit Tests**
+* Vote Service
+* Tag Service
+* Bookmark Service
+* Customer User Details Service
+
+**Pull Requests**
+* [Implement GET users/{userId}(#685)](https://github.com/bounswe/bounswe2024group1/pull/685)
