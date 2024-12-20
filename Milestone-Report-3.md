@@ -803,3 +803,58 @@ I served as the main code reviewer for the frontend team during this milestone. 
    - [#637 - Add rating for level of difficulty of a question](https://github.com/bounswe/bounswe2024group1/pull/637)
    - [#628 - Add followed tags to users' profile responses](https://github.com/bounswe/bounswe2024group1/pull/628)
    - [#626 - Fix question related endpoints to retrieve difficulty level](https://github.com/bounswe/bounswe2024group1/pull/626)
+
+### Member: Aslı Gök
+**Responsibilities:** Frontend
+
+I was a member of frontend team, I was responsible for implementing Glossary page, Tag Type pages, a custom react markdown component for references of tags and questions during question and answer creations, fixing some bugs within frontend, writing unit tests for these components. In the documentation part, I was responsible for writing user tests, updating the requirements for ensuring the consistency between the SRS and application, writing some parts of the Milestone 3 report.
+
+#### **Main Contributions**
+
+For the final milestone I focused on the implementation of newly requested domain-specific features of the application, those requests were made by customer after the 2nd milestone presentation, @NazireAta created new scenarios & mockups for these features and we clarified them together with the instructor during lab 8 hours, then I implemented these new features in frontend with the guidance of @mmtftr. 
+These were :
+    i. Glossary page that displays the tag types (fetched from Wikidata in the backend) within the application
+    ii. Tag type pages that display the description and tags belonging to that tag type
+    iii. A custom component for referencing tags and questions in the question/answer creation forms
+I have also written tests for these components.
+
+In the documentation part, I have written user tests, some parts of the milestone 3 report. After @ozdentarikcan and @mmtftr created the scenarios for the final presentation, we worked on the content that will be shown before the presentation.
+
+#### Code-Related Significant Issues
+  - [[Frontend] References to Tags and Questions #589](https://github.com/bounswe/bounswe2024group1/issues/589), [Merged PR 🔗](https://github.com/bounswe/bounswe2024group1/pull/624)
+  - [[Frontend] Show Author for Programming Language Tags #636](https://github.com/bounswe/bounswe2024group1/issues/636), [Merged PR 🔗](https://github.com/bounswe/bounswe2024group1/pull/669)
+  - [[Frontend] Implement Glossary Page for Tag Subtypes #652](https://github.com/bounswe/bounswe2024group1/issues/652), [Merged PR 🔗](https://github.com/bounswe/bounswe2024group1/pull/694)
+  
+#### Management-Related Significant Issues
+  - [[Documentation] Lab 9 Report #661](https://github.com/bounswe/bounswe2024group1/issues/661)
+  - [[Documentation] Document Customer Feedback for Final Milestone Demo Presentation #709](https://github.com/bounswe/bounswe2024group1/issues/709)
+  - [[Documentation] Write User Tests for the Project #655](https://github.com/bounswe/bounswe2024group1/issues/655)
+  - [Milestone 3 Report #710](https://github.com/bounswe/bounswe2024group1/issues/710)
+
+#### **Pull Requests**
+  - [[FE] Implement Tag and Question References for Answer Creation #624](https://github.com/bounswe/bounswe2024group1/pull/624)
+  - [[FE] Display Author Field in the Tag Page #669](https://github.com/bounswe/bounswe2024group1/pull/669)
+  - [[FE] Implement Glossary Page and Tag Type Pages #694](https://github.com/bounswe/bounswe2024group1/pull/694)
+
+#### Unit Tests
+- Unit tests check the listed conditions for that component under the specified file names. I have 2 examples here :
+
+  - glossary.test.tsx :
+    - renders glossary title correctly
+    - renders tag counts and descriptions for tag types correctly
+    - renders error alert when there is an error
+
+  - CreateTagForm.test.tsx :
+    - renders form elements correctly
+    - submits form with valid data when 'Create Tag' is clicked
+    ```
+    // Simulate user input
+    fireEvent.change(nameInput, { target: { value: "NewTag" } });
+    fireEvent.change(descriptionInput, {
+      target: { value: "A description for NewTag" },
+    });
+    ```
+    - disables submit button when form is empty
+    - shows loading state while creating the tag
+    - clears form inputs after successful submission
+    - does not submit if fields are empty
